@@ -67,7 +67,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 ## 시작 전
 
-1. `AGENTS.md`, `README.md`, `ARCHITECTURE.md`를 먼저 확인합니다.
+1. `README.md`, `ARCHITECTURE.md`를 먼저 확인합니다.
 2. 버전과 스크립트의 기준은 각 `package.json`과 잠금 파일입니다.
 3. 관련 파일만 좁게 탐색하고 기존 패턴을 확인한 뒤 수정합니다.
 4. 기능 변경은 검증 가능한 완료 조건을 먼저 정합니다.
@@ -172,6 +172,7 @@ L0 core, config
 | E2E | `pnpm test:e2e` |
 
 - 커밋 전 최소 검증은 `pnpm typecheck && pnpm lint && pnpm test`입니다.
+- PR은 초안(draft)이 아니라 바로 리뷰할 수 있는 상태로 엽니다.
 - `pnpm check:size`는 명시적으로 요청받지 않으면 로컬에서 실행하지 않습니다.
 - SSR 검증 시 빌드 성공만 보지 말고 응답 HTML의 실제 콘텐츠를 확인합니다.
 - 배포가 범위에 포함되면 CI, Worker 배포 상태, 실제 도메인을 각각 확인합니다.
@@ -199,34 +200,10 @@ L0 core, config
 | 변경 | 수정한 내용 |
 | 효과 | 확인된 결과 |
 
-## 토큰 절약
-
-- 넓은 디렉터리 전체 읽기보다 `rg`, 대상 파일, 심볼 검색을 우선합니다.
-- 대규모 탐색은 `explore` 또는 `find` skill을 사용해 요약만 가져옵니다.
-- 빌드 산출물, 캐시, 잠금 파일, 대형 데이터는 `.claudeignore`를 따릅니다.
-- 긴 로그는 파일로 남기고 오류 요약과 마지막 관련 부분만 확인합니다.
-- 이미 확인한 파일을 반복해서 전부 읽지 않습니다.
-- 임시 문서를 추가하기보다 기존 문서 한 곳을 최신 상태로 유지합니다.
-
 ## 기술 기준
 
-- 앱: Astro 7, React 19, Cloudflare Workers SSR
-- 스타일: Tailwind CSS 4
-- 앱 TypeScript: 6.0.3
-- 공유 패키지 TypeScript: 7.0.2
-- 패키지 관리자: pnpm 11
 - Worker compatibility flags: `nodejs_compat`, `fetch_iterable_type_support`
-
-버전이 바뀔 수 있는 판단은 기억에 의존하지 말고 현재 `package.json`, 잠금 파일,
-Astro와 Cloudflare의 공식 문서를 확인합니다.
-
-## 참고 문서
-
-- `README.md`: 앱과 명령 개요
-- `ARCHITECTURE.md`: 레이어와 SSR 구조
-- `CONTRIBUTING.md`: 기여 절차
-- `package.json`: 실제 명령과 도구 버전
-- `.github/workflows/`: CI와 배포 기준
+- 버전은 기억에 의존하지 말고 현재 `package.json`, 잠금 파일, Astro와 Cloudflare 공식 문서를 확인합니다.
 
 ## 답변 형식
 
