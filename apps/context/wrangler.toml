@@ -1,5 +1,8 @@
 name = "context"
 main = "@astrojs/cloudflare/entrypoints/server"
+# Serve only on the custom domain: no *.workers.dev or preview URLs (zone security rules apply there only).
+workers_dev = false
+preview_urls = false
 compatibility_date = "2026-01-22"
 compatibility_flags = ["nodejs_compat", "fetch_iterable_type_support"]
 
