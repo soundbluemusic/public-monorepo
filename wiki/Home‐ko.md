@@ -34,7 +34,6 @@
 | L2 | i18n | URL 라우팅, Paraglide | [/packages/i18n/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/i18n) |
 | L2 | search | MiniSearch 래퍼 | [/packages/search/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/search) |
 | L2 | seo | 메타 태그, 사이트맵 | [/packages/seo/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/seo) |
-| L2 | pwa | 서비스 워커 | [/packages/pwa/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/pwa) |
 | L3 | features | 설정, 토스트, 미디어 | [/packages/features/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/features) |
 | L3 | ui | React 컴포넌트 | [/packages/ui/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/ui) |
 

@@ -116,7 +116,6 @@
     "turbo": "^2.11.11",
     "vite": "^8.3.8",
     "vitest": "5.1.0",
-    "workbox-build": "^7.4.1",
     "zod": "^4.6.7"
   },
   "engines": {

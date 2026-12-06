@@ -63,16 +63,17 @@ export default defineConfig({
             href: '/public-monorepo/apple-touch-icon.png',
           },
         },
-        // Service Worker registration
+        // Offline mode was removed: unregister any old service worker and delete its caches
         {
           tag: 'script',
           content: `
             if ('serviceWorker' in navigator) {
-              window.addEventListener('load', () => {
-                navigator.serviceWorker.register('/public-monorepo/sw.js')
-                  .then(reg => console.log('SW registered'))
-                  .catch(err => console.log('SW registration failed:', err));
-              });
+              navigator.serviceWorker.getRegistrations()
+                .then((rs) => rs.forEach((r) => r.unregister()))
+                .catch(() => {});
+              if ('caches' in window) {
+                caches.keys().then((ks) => ks.forEach((k) => caches.delete(k))).catch(() => {});
+              }
             }
           `,
         },

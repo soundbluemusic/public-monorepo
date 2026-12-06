@@ -28,7 +28,6 @@
     { "path": "./packages/i18n/tsconfig.json" },
     { "path": "./packages/search/tsconfig.json" },
     { "path": "./packages/seo/tsconfig.json" },
-    { "path": "./packages/pwa/tsconfig.json" },
     { "path": "./packages/features/tsconfig.json" },
     { "path": "./packages/ui/tsconfig.json" }
   ],

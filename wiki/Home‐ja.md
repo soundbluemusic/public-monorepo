@@ -32,7 +32,6 @@
 | L2 | i18n | URLルーティング、Paraglide | [/packages/i18n/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/i18n) |
 | L2 | search | MiniSearchラッパー | [/packages/search/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/search) |
 | L2 | seo | メタタグ、サイトマップ | [/packages/seo/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/seo) |
-| L2 | pwa | サービスワーカー | [/packages/pwa/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/pwa) |
 | L3 | features | 設定、トースト、メディア | [/packages/features/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/features) |
 | L3 | ui | Reactコンポーネント | [/packages/ui/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/ui) |
 

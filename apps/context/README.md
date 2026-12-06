@@ -166,7 +166,6 @@ SSR 모드에서 사이트맵은 D1에서 **실시간 동적 생성**됩니다:
 | Feature | Implementation |
 |:--------|:---------------|
 | 🔍 Search | MiniSearch via `@soundblue/search` |
-| 📱 PWA | Service Worker (`@soundblue/pwa`) |
 | 🌙 Dark Mode | localStorage + CSS variables |
 | 🌐 i18n | URL-based (`/ko/*`) via Astro `i18n` config |
 | 💾 Favorites | IndexedDB (Dexie via `@soundblue/platform`) |

@@ -34,7 +34,6 @@ Quick navigation to source code and live sites.
 | L2 | i18n | URL routing, Paraglide | [/packages/i18n/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/i18n) |
 | L2 | search | MiniSearch wrapper | [/packages/search/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/search) |
 | L2 | seo | Meta tags, sitemap | [/packages/seo/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/seo) |
-| L2 | pwa | Service worker | [/packages/pwa/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/pwa) |
 | L3 | features | Settings, toast, media | [/packages/features/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/features) |
 | L3 | ui | React components | [/packages/ui/](https://github.com/soundbluemusic/public-monorepo/tree/main/packages/ui) |
 

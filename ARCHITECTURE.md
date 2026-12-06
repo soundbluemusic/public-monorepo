@@ -258,7 +258,6 @@ Layer 3 (Apps + UI)     ┌─────────────────�
                                             ▼
 Layer 2 (Domain)        ┌─────────────────────────────────────────────┐
                         │  @soundblue/i18n     @soundblue/search      │
-                        │  @soundblue/pwa                             │
                         └─────────────────────────────────────────────┘
                                             │
                                             ▼
@@ -350,9 +349,6 @@ MiniSearch 래퍼, 검색 워커.
 import { generateBreadcrumbSchema, generateSoftwareApplicationSchema } from '@soundblue/seo/structured-data';
 import { generateSitemaps } from '@soundblue/seo/sitemap';
 ```
-
-#### @soundblue/pwa
-서비스 워커, 오프라인 인디케이터 (Context 앱에서만 사용).
 
 ---
 
@@ -481,7 +477,7 @@ sitemap.xml (index)
 ```
 apps/context ─────────┬─── @soundblue/ui
 apps/roots ───────────┤    @soundblue/features
-apps/permissive ──────┘    @soundblue/pwa
+apps/permissive ──────┘
                            │
                            ▼
                       @soundblue/i18n

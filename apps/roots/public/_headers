@@ -73,10 +73,6 @@
   Cache-Control: public, max-age=0, must-revalidate
   Content-Type: application/javascript; charset=utf-8
 
-/workbox-*.js
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: application/javascript; charset=utf-8
-
 # =============================================================================
 # Icons Directory - Long-term caching
 # =============================================================================

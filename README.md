@@ -113,7 +113,6 @@ public-monorepo/
 | **i18n** | Astro built-in `i18n` config (`/ko/*`) | [astro.config.mjs](apps/context/astro.config.mjs) |
 | **SEO** | Meta Factory | [packages/seo/](packages/seo) |
 | **Storage** | IndexedDB (Dexie) | [packages/platform/](packages/platform) |
-| **PWA** | Service Worker (Context only) | [packages/pwa/](packages/pwa) |
 | **UI** | Components | [packages/ui/](packages/ui) |
 | **Hosting** | Cloudflare Workers | — |
 | **Build** | Astro + Turborepo | [turbo.json](turbo.json) |

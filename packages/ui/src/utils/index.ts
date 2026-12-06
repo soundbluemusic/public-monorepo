@@ -34,3 +34,4 @@ export {
   preloadScript,
   preloadStyle,
 } from './preload';
+export { SERVICE_WORKER_CLEANUP_SCRIPT } from './service-worker-cleanup';

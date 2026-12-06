@@ -26,7 +26,6 @@
     "@soundblue/features": "workspace:*",
     "@soundblue/i18n": "workspace:*",
     "@soundblue/platform": "workspace:*",
-    "@soundblue/pwa": "workspace:*",
     "@soundblue/search": "workspace:*",
     "@soundblue/seo": "workspace:*",
     "@soundblue/ui": "workspace:*",
