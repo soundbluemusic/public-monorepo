@@ -12,7 +12,6 @@ on:
       - 'apps/docs/**'
       - 'README.md'
       - 'ARCHITECTURE.md'
-      - 'CLAUDE.md'
       - '.github/workflows/deploy-docs.yml'
   workflow_dispatch:
 
