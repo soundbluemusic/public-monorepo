@@ -68,11 +68,12 @@ export default defineConfig({
           tag: 'script',
           content: `
             if ('serviceWorker' in navigator) {
+              // github.io is shared with other projects: touch only this project's worker and caches
               navigator.serviceWorker.getRegistrations()
-                .then((rs) => rs.forEach((r) => r.unregister()))
+                .then((rs) => rs.filter((r) => r.scope.includes('/public-monorepo/')).forEach((r) => r.unregister()))
                 .catch(() => {});
               if ('caches' in window) {
-                caches.keys().then((ks) => ks.forEach((k) => caches.delete(k))).catch(() => {});
+                caches.keys().then((ks) => ks.filter((k) => k.startsWith('sb-docs-')).forEach((k) => caches.delete(k))).catch(() => {});
               }
             }
           `,
