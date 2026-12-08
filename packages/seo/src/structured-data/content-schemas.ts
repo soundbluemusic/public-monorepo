@@ -22,7 +22,7 @@ import type {
  *   name: '안녕',
  *   description: 'Hello - Korean greeting',
  *   termCode: 'annyeong',
- *   url: 'https://context.soundbluemusic.com/entry/annyeong',
+ *   url: 'https://context.offline.observer/entry/annyeong',
  *   inLanguage: 'ko',
  *   educationalLevel: 'beginner',
  * });

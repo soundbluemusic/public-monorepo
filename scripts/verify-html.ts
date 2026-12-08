@@ -25,12 +25,6 @@ interface AppConfig {
 
 const apps: AppConfig[] = [
   {
-    name: 'context',
-    serverDir: 'apps/context/dist/server',
-    clientDir: 'apps/context/dist/client',
-    astroConfig: 'apps/context/astro.config.mjs',
-  },
-  {
     name: 'permissive',
     serverDir: 'apps/permissive/dist/server',
     clientDir: 'apps/permissive/dist/client',

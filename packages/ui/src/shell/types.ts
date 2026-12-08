@@ -50,7 +50,7 @@ export interface NavigationItem {
 export interface RootShellConfig {
   /** App name for structured data */
   appName: string;
-  /** Base URL (e.g., 'https://context.soundbluemusic.com') */
+  /** Base URL (e.g., 'https://context.offline.observer') */
   baseUrl: string;
   /** Theme color for meta tag */
   themeColor: string;

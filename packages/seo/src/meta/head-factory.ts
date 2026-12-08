@@ -280,7 +280,7 @@ export function headFactory(
  *       ko: { title: `${data.entry.korean} - Context`, description: data.entry.description },
  *       en: { title: `${data.entry.english} - Context`, description: data.entry.description },
  *     }),
- *     'https://context.soundbluemusic.com',
+ *     'https://context.offline.observer',
  *   ),
  *   component: EntryPage,
  * });

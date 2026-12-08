@@ -10,14 +10,14 @@
 
 | 앱 | 설명 | 코드 | 라이브 사이트 |
 |-----|------|------|-------------|
-| **Context** | 한국어 사전 (SSR + D1) | [/apps/context/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/context) | [context.soundbluemusic.com](https://context.soundbluemusic.com) |
+| **Context** | 한국어 사전 (SSR + D1) | [/apps/context/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/context) | [context.offline.observer](https://context.offline.observer) |
 | **Permissive** | 웹개발 자료 (SSR) | [/apps/permissive/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/permissive) | [permissive.soundbluemusic.com](https://permissive.soundbluemusic.com) |
 | **Roots** | 수학 문서 (SSR) | [/apps/roots/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/roots) | [roots.soundbluemusic.com](https://roots.soundbluemusic.com) |
 | **Docs** | 문서 사이트 | [/apps/docs/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/docs) | [soundbluemusic.github.io/public-monorepo](https://soundbluemusic.github.io/public-monorepo) |
 
 ## 🔗 빠른 링크
 
-**Context** — [탐색](https://context.soundbluemusic.com) · [대화](https://context.soundbluemusic.com/conversations) · [학습 기록](https://context.soundbluemusic.com/my-learning) · [다운로드](https://context.soundbluemusic.com/download)
+**Context** — [탐색](https://context.offline.observer) · [대화](https://context.offline.observer/conversations) · [학습 기록](https://context.offline.observer/my-learning) · [다운로드](https://context.offline.observer/download)
 
 **Roots** — [탐색](https://roots.soundbluemusic.com/browse) · [상수](https://roots.soundbluemusic.com/constants) · [즐겨찾기](https://roots.soundbluemusic.com/favorites) · [검색](https://roots.soundbluemusic.com/search)
 

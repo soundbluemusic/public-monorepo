@@ -84,7 +84,7 @@ export function generateSEOMeta({
  * - 한국어: /ko/entry/xxx
  *
  * @param pathname - 현재 페이지 경로 (예: /entry/hello 또는 /ko/entry/hello)
- * @param baseUrl - 사이트 기본 URL (예: https://context.soundbluemusic.com)
+ * @param baseUrl - 사이트 기본 URL (예: https://context.offline.observer)
  * @returns canonical + hreflang link 태그 배열
  */
 export function generateHreflangLinks(pathname: string, baseUrl: string): LinkDescriptor[] {

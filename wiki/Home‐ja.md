@@ -8,14 +8,14 @@
 
 | アプリ | 説明 | コード | ライブサイト |
 |--------|------|--------|--------------|
-| Context | 韓国語辞書 (SSR + D1) | [/apps/context/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/context) | [context.soundbluemusic.com](https://context.soundbluemusic.com) |
+| Context | 韓国語辞書 (SSR + D1) | [/apps/context/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/context) | [context.offline.observer](https://context.offline.observer) |
 | Permissive | Web開発リソース (SSR) | [/apps/permissive/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/permissive) | [permissive.soundbluemusic.com](https://permissive.soundbluemusic.com) |
 | Roots | 数学ドキュメント (SSR) | [/apps/roots/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/roots) | [roots.soundbluemusic.com](https://roots.soundbluemusic.com) |
 | Docs | ドキュメントサイト | [/apps/docs/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/docs) | [soundbluemusic.github.io/public-monorepo](https://soundbluemusic.github.io/public-monorepo) |
 
 ## 🔗 クイックリンク
 
-**Context** — [ブラウズ](https://context.soundbluemusic.com) · [会話](https://context.soundbluemusic.com/conversations) · [学習記録](https://context.soundbluemusic.com/my-learning) · [ダウンロード](https://context.soundbluemusic.com/download)
+**Context** — [ブラウズ](https://context.offline.observer) · [会話](https://context.offline.observer/conversations) · [学習記録](https://context.offline.observer/my-learning) · [ダウンロード](https://context.offline.observer/download)
 
 **Roots** — [ブラウズ](https://roots.soundbluemusic.com/browse) · [定数](https://roots.soundbluemusic.com/constants) · [お気に入り](https://roots.soundbluemusic.com/favorites) · [検索](https://roots.soundbluemusic.com/search)
 

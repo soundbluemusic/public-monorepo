@@ -28,7 +28,7 @@ export const FAMILY_APPS = [
     nameKo: 'Context',
     description: 'Korean Dictionary',
     descriptionKo: '한국어 사전',
-    url: 'https://context.soundbluemusic.com',
+    url: 'https://context.offline.observer',
     icon: 'book-open',
     category: 'learning' as AppCategory,
   },

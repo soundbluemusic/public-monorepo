@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 const apps = [
   {
     name: 'context',
-    baseURL: process.env.PLAYWRIGHT_BASE_URL_CONTEXT ?? 'https://context.soundbluemusic.com',
+    baseURL: process.env.PLAYWRIGHT_BASE_URL_CONTEXT ?? 'https://context.offline.observer',
     samplePath: '/entry/annyeong',
   },
   {

@@ -18,10 +18,10 @@ import type {
  * ```typescript
  * const schema = generateSiteNavigationSchema({
  *   name: 'Main Navigation',
- *   url: 'https://context.soundbluemusic.com',
+ *   url: 'https://context.offline.observer',
  *   navigationItems: [
- *     { name: 'Home', url: 'https://context.soundbluemusic.com/' },
- *     { name: 'Browse', url: 'https://context.soundbluemusic.com/browse' },
+ *     { name: 'Home', url: 'https://context.offline.observer/' },
+ *     { name: 'Browse', url: 'https://context.offline.observer/browse' },
  *   ],
  * });
  * ```
@@ -56,10 +56,10 @@ export function generateSiteNavigationSchema(config: SiteNavigationSchema): Site
  * ```typescript
  * const schema = generateItemListSchema({
  *   name: 'Categories',
- *   url: 'https://context.soundbluemusic.com/',
+ *   url: 'https://context.offline.observer/',
  *   items: categories.map(c => ({
  *     name: c.name.en,
- *     url: `https://context.soundbluemusic.com/category/${c.id}`,
+ *     url: `https://context.offline.observer/category/${c.id}`,
  *   })),
  * });
  * ```

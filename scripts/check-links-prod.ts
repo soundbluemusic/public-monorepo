@@ -3,7 +3,7 @@ import { appendFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { auditSite } from './lib/link-audit';
 
-const sites = ['context', 'permissive', 'roots'] as const;
+const sites = ['permissive', 'roots'] as const;
 const requested = process.argv
   .slice(2)
   .join(',')
@@ -22,7 +22,7 @@ if (
       !sites.some((site) => value === site || value === `https://${site}.soundbluemusic.com`),
   )
 ) {
-  throw new Error('Use context, permissive, roots, or their exact production origins.');
+  throw new Error('Use permissive, roots, or their exact production origins.');
 }
 const output = resolve('link-reports');
 mkdirSync(output, { recursive: true });

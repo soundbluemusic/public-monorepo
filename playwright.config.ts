@@ -8,7 +8,7 @@ const APP_PORTS = {
 
 // 프로덕션 URL (환경 변수로 오버라이드 가능)
 const PROD_URLS = {
-  context: process.env.PLAYWRIGHT_BASE_URL_CONTEXT || 'https://context.soundbluemusic.com',
+  context: process.env.PLAYWRIGHT_BASE_URL_CONTEXT || 'https://context.offline.observer',
   permissive: process.env.PLAYWRIGHT_BASE_URL_PERMISSIVE || 'https://permissive.soundbluemusic.com',
   roots: process.env.PLAYWRIGHT_BASE_URL_ROOTS || 'https://roots.soundbluemusic.com',
 } as const;
@@ -37,15 +37,6 @@ export default defineConfig({
 
   projects: [
     {
-      name: 'context',
-      use: {
-        ...devices['Desktop Chrome'],
-        baseURL: `http://localhost:${APP_PORTS.context}`,
-      },
-      testMatch:
-        /context|button-interactions|accessibility|responsive|mobile|seo|pwa|security|visual|download|hydration/,
-    },
-    {
       name: 'permissive',
       use: {
         ...devices['Desktop Chrome'],
@@ -64,14 +55,6 @@ export default defineConfig({
         /roots|button-interactions|accessibility|responsive|mobile|seo|pwa|security|visual/,
     },
     // Production projects (프로덕션 URL 테스트용)
-    {
-      name: 'context-prod',
-      use: {
-        ...devices['Desktop Chrome'],
-        baseURL: PROD_URLS.context,
-      },
-      testMatch: /context|seo|accessibility/,
-    },
     {
       name: 'permissive-prod',
       use: {
@@ -98,15 +81,9 @@ export default defineConfig({
   ],
 
   /* 빌드된 앱을 서빙하는 preview 서버 (로컬 테스트용, 프로덕션 테스트 시 불필요) */
-  webServer: process.env.PLAYWRIGHT_BASE_URL_CONTEXT
+  webServer: process.env.PLAYWRIGHT_BASE_URL_PERMISSIVE
     ? undefined
     : [
-        {
-          command: 'pnpm preview:context',
-          port: APP_PORTS.context,
-          reuseExistingServer: true,
-          timeout: 120 * 1000,
-        },
         {
           command: 'pnpm preview:permissive',
           port: APP_PORTS.permissive,

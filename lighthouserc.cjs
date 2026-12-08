@@ -9,7 +9,7 @@
 const app = process.env.APP || 'roots';
 
 const PROD_URLS = {
-  context: 'https://context.soundbluemusic.com',
+  context: 'https://context.offline.observer',
   permissive: 'https://permissive.soundbluemusic.com',
   roots: 'https://roots.soundbluemusic.com',
 };

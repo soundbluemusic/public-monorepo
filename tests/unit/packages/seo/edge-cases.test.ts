@@ -161,7 +161,7 @@ describe('Unicode and Multilingual Support', () => {
         title: '안녕하세요 - 한국어 인사말 배우기 | Context 사전',
         description:
           '한국어로 "안녕하세요"는 정중한 인사말입니다. 발음과 사용법을 배워보세요.',
-        url: 'https://context.soundbluemusic.com/entry/annyeonghaseyo',
+        url: 'https://context.offline.observer/entry/annyeonghaseyo',
         locale: 'ko_KR',
       });
 
@@ -180,7 +180,7 @@ describe('Unicode and Multilingual Support', () => {
       const schema = generateDefinedTermSchema({
         name: '감사합니다',
         description: 'Thank you in Korean - 한국어로 고마움을 표현하는 말',
-        url: 'https://context.soundbluemusic.com/entry/gamsahamnida',
+        url: 'https://context.offline.observer/entry/gamsahamnida',
         termCode: 'gamsahamnida',
         inLanguage: 'ko',
       });
@@ -223,7 +223,7 @@ describe('Unicode and Multilingual Support', () => {
         title: '안녕 (Annyeong) - Hello in Korean | Context Dictionary',
         description:
           'Learn the Korean word 안녕 (annyeong) meaning hello or goodbye in casual situations.',
-        url: 'https://context.soundbluemusic.com/entry/annyeong',
+        url: 'https://context.offline.observer/entry/annyeong',
         locale: 'en_US',
       });
 
@@ -587,9 +587,9 @@ describe('App-Specific SEO Scenarios', () => {
         title: '안녕 - Hi / Bye | Context Korean Dictionary',
         description:
           '안녕 (annyeong): A casual Korean greeting meaning "hi" or "bye" used among friends.',
-        url: 'https://context.soundbluemusic.com/entry/annyeong',
+        url: 'https://context.offline.observer/entry/annyeong',
         locale: 'en_US',
-        image: 'https://context.soundbluemusic.com/og-image.png',
+        image: 'https://context.offline.observer/og-image.png',
       });
 
       expect(meta.find((m) => 'title' in m)).toBeDefined();
@@ -601,7 +601,7 @@ describe('App-Specific SEO Scenarios', () => {
       const schema = generateDefinedTermSchema({
         name: '감사합니다',
         description: 'Thank you - Formal Korean expression of gratitude',
-        url: 'https://context.soundbluemusic.com/entry/gamsahamnida',
+        url: 'https://context.offline.observer/entry/gamsahamnida',
         termCode: 'gamsahamnida',
         inDefinedTermSet: 'Korean Vocabulary',
         inLanguage: 'ko',

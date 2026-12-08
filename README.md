@@ -30,7 +30,7 @@
 
 | | |
 |---|---|
-| **Live** | [context.soundbluemusic.com](https://context.soundbluemusic.com) |
+| **Live** | [context.offline.observer](https://context.offline.observer) |
 | **Source** | [apps/context/](apps/context) · [README](apps/context/README.md) · [config](apps/context/astro.config.mjs) |
 | **Database** | Cloudflare D1 (`context-db`) |
 | **Features** | 16394 entries, 52 categories, 53 conversations |

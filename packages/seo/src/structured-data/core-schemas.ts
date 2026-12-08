@@ -29,7 +29,7 @@ import type {
  * ```typescript
  * const schema = generateWebsiteSchema({
  *   name: 'Context - Korean Dictionary',
- *   url: 'https://context.soundbluemusic.com',
+ *   url: 'https://context.offline.observer',
  * });
  * // 결과: { "@context": "https://schema.org", "@type": "WebSite", ... }
  * ```
@@ -38,11 +38,11 @@ import type {
  * ```typescript
  * const schema = generateWebsiteSchema({
  *   name: 'Context',
- *   url: 'https://context.soundbluemusic.com',
+ *   url: 'https://context.offline.observer',
  *   description: '한국어 학습자를 위한 맥락 기반 사전',
  *   inLanguage: ['en', 'ko'],
  *   potentialAction: {
- *     target: 'https://context.soundbluemusic.com/search?q={search_term_string}',
+ *     target: 'https://context.offline.observer/search?q={search_term_string}',
  *     queryInput: 'required name=search_term_string',
  *   },
  * });
@@ -149,9 +149,9 @@ export function generateOrganizationSchema(config: OrganizationSchema): Organiza
  * @example 기본 사용법
  * ```typescript
  * const schema = generateBreadcrumbSchema([
- *   { name: 'Home', url: 'https://context.soundbluemusic.com' },
- *   { name: 'Categories', url: 'https://context.soundbluemusic.com/categories' },
- *   { name: 'Greetings', url: 'https://context.soundbluemusic.com/category/greetings' },
+ *   { name: 'Home', url: 'https://context.offline.observer' },
+ *   { name: 'Categories', url: 'https://context.offline.observer/categories' },
+ *   { name: 'Greetings', url: 'https://context.offline.observer/category/greetings' },
  * ]);
  * ```
  *
@@ -161,9 +161,9 @@ export function generateOrganizationSchema(config: OrganizationSchema): Organiza
  * export async function loader({ params }: Route.LoaderArgs) {
  *   const entry = getEntryById(params.entryId);
  *   const breadcrumbs = generateBreadcrumbSchema([
- *     { name: 'Home', url: 'https://context.soundbluemusic.com' },
- *     { name: entry.category, url: `https://context.soundbluemusic.com/category/${entry.categoryId}` },
- *     { name: entry.korean, url: `https://context.soundbluemusic.com/entry/${entry.id}` },
+ *     { name: 'Home', url: 'https://context.offline.observer' },
+ *     { name: entry.category, url: `https://context.offline.observer/category/${entry.categoryId}` },
+ *     { name: entry.korean, url: `https://context.offline.observer/entry/${entry.id}` },
  *   ]);
  *   return { entry, breadcrumbs };
  * }
@@ -204,7 +204,7 @@ export function generateBreadcrumbSchema(items: BreadcrumbItem[]): BreadcrumbLis
  * const schema = generateArticleSchema({
  *   headline: '한국어 조사 "은/는"과 "이/가"의 차이',
  *   description: '주제 표지 조사와 주격 조사의 사용법을 예문과 함께 설명합니다.',
- *   url: 'https://context.soundbluemusic.com/entry/topic-markers',
+ *   url: 'https://context.offline.observer/entry/topic-markers',
  *   datePublished: '2025-01-01',
  *   author: '홍길동',
  * });
@@ -215,14 +215,14 @@ export function generateBreadcrumbSchema(items: BreadcrumbItem[]): BreadcrumbLis
  * const schema = generateArticleSchema({
  *   headline: '한국어 인사말 완벽 가이드',
  *   description: '상황별 한국어 인사말 사용법을 배워보세요.',
- *   url: 'https://context.soundbluemusic.com/entry/greetings-guide',
+ *   url: 'https://context.offline.observer/entry/greetings-guide',
  *   datePublished: '2025-06-01',
  *   dateModified: '2025-12-15',
  *   author: {
  *     name: 'SoundBlue Music',
  *     url: 'https://soundbluemusic.com',
  *   },
- *   image: 'https://context.soundbluemusic.com/og/greetings-guide.png',
+ *   image: 'https://context.offline.observer/og/greetings-guide.png',
  *   inLanguage: 'ko',
  * });
  * ```
@@ -342,7 +342,7 @@ export function generateFAQSchema(items: FAQItem[]): FAQPageJsonLd {
  * ```typescript
  * const schema = generateWebsiteSchema({
  *   name: 'Context',
- *   url: 'https://context.soundbluemusic.com',
+ *   url: 'https://context.offline.observer',
  * });
  * const json = serializeSchema(schema);
  * // '{"@context":"https://schema.org","@type":"WebSite","name":"Context",...}'
@@ -368,7 +368,7 @@ export function serializeSchema(schema: JsonLdSchema): string {
  * // entry.server.tsx 또는 root.tsx에서
  * const websiteSchema = generateWebsiteSchema({
  *   name: 'Context',
- *   url: 'https://context.soundbluemusic.com',
+ *   url: 'https://context.offline.observer',
  * });
  * const scriptTag = generateJsonLdScript(websiteSchema);
  * // <script type="application/ld+json">{"@context":"https://schema.org",...}</script>
