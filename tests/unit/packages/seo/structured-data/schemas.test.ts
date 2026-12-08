@@ -294,7 +294,7 @@ describe('generateDefinedTermSchema', () => {
     const schema = generateDefinedTermSchema({
       name: '안녕',
       description: 'Hello - Korean greeting',
-      url: 'https://context.soundbluemusic.com/entry/annyeong',
+      url: 'https://context.offline.observer/entry/annyeong',
     });
 
     expect(schema).toMatchObject({
@@ -302,7 +302,7 @@ describe('generateDefinedTermSchema', () => {
       '@type': 'DefinedTerm',
       name: '안녕',
       description: 'Hello - Korean greeting',
-      url: 'https://context.soundbluemusic.com/entry/annyeong',
+      url: 'https://context.offline.observer/entry/annyeong',
     });
   });
 
@@ -310,7 +310,7 @@ describe('generateDefinedTermSchema', () => {
     const schema = generateDefinedTermSchema({
       name: '안녕',
       description: 'Hello - Korean greeting',
-      url: 'https://context.soundbluemusic.com/entry/annyeong',
+      url: 'https://context.offline.observer/entry/annyeong',
       termCode: 'annyeong',
     });
 
@@ -321,7 +321,7 @@ describe('generateDefinedTermSchema', () => {
     const schema = generateDefinedTermSchema({
       name: '안녕',
       description: 'Hello - Korean greeting',
-      url: 'https://context.soundbluemusic.com/entry/annyeong',
+      url: 'https://context.offline.observer/entry/annyeong',
       inDefinedTermSet: 'Korean Greetings',
     });
 
@@ -332,7 +332,7 @@ describe('generateDefinedTermSchema', () => {
     const schema = generateDefinedTermSchema({
       name: '안녕',
       description: 'Hello - Korean greeting',
-      url: 'https://context.soundbluemusic.com/entry/annyeong',
+      url: 'https://context.offline.observer/entry/annyeong',
       inLanguage: 'ko',
     });
 
@@ -343,7 +343,7 @@ describe('generateDefinedTermSchema', () => {
     const schema = generateDefinedTermSchema({
       name: '안녕',
       description: 'Hello - Korean greeting',
-      url: 'https://context.soundbluemusic.com/entry/annyeong',
+      url: 'https://context.offline.observer/entry/annyeong',
       educationalLevel: 'beginner',
     });
 
@@ -354,7 +354,7 @@ describe('generateDefinedTermSchema', () => {
     const schema = generateDefinedTermSchema({
       name: '감사합니다',
       description: 'Thank you in Korean',
-      url: 'https://context.soundbluemusic.com/entry/gamsahamnida',
+      url: 'https://context.offline.observer/entry/gamsahamnida',
       termCode: 'gamsahamnida',
       inDefinedTermSet: 'Korean Phrases',
       inLanguage: 'ko',
@@ -366,7 +366,7 @@ describe('generateDefinedTermSchema', () => {
       '@type': 'DefinedTerm',
       name: '감사합니다',
       description: 'Thank you in Korean',
-      url: 'https://context.soundbluemusic.com/entry/gamsahamnida',
+      url: 'https://context.offline.observer/entry/gamsahamnida',
       termCode: 'gamsahamnida',
       inDefinedTermSet: 'Korean Phrases',
       inLanguage: 'ko',

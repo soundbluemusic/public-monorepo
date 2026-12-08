@@ -18,7 +18,6 @@
     "noImplicitReturns": true
   },
   "references": [
-    { "path": "./apps/context/tsconfig.json" },
     { "path": "./apps/permissive/tsconfig.json" },
     { "path": "./apps/roots/tsconfig.json" },
     { "path": "./packages/core/tsconfig.json" },

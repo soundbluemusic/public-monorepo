@@ -21,7 +21,7 @@ export const APP_METADATA = {
       categories: 52,
       conversations: 53,
     },
-    url: 'https://context.soundbluemusic.com',
+    url: 'https://context.offline.observer',
     devPort: 3003,
     mode: 'SSR + D1' as const,
     icon: 'open-book',

@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       urls:
-        description: 'context, permissive, roots 또는 정확한 사이트 주소 (쉼표 구분, 비우면 전체)'
+        description: 'permissive, roots 또는 정확한 사이트 주소 (쉼표 구분, 비우면 전체)'
         required: false
         default: ''
 

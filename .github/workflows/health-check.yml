@@ -11,43 +11,6 @@ jobs:
     name: Production Health Check
     runs-on: ubuntu-latest
     steps:
-      - name: Check Context App
-        run: |
-          echo "🔍 Checking Context App..."
-          FAILED=0
-
-          # Homepage
-          HTTP_CODE=$(curl -sL -o /dev/null -w "%{http_code}" "https://context.soundbluemusic.com/")
-          if [ "$HTTP_CODE" != "200" ]; then
-            echo "❌ Context homepage returned HTTP $HTTP_CODE"
-            FAILED=1
-          else
-            echo "✅ Context homepage: HTTP 200"
-          fi
-
-          # Entry page (D1 query)
-          HTTP_CODE=$(curl -sL -o /dev/null -w "%{http_code}" "https://context.soundbluemusic.com/entry/annyeong")
-          if [ "$HTTP_CODE" != "200" ]; then
-            echo "❌ Context entry page returned HTTP $HTTP_CODE"
-            FAILED=1
-          else
-            echo "✅ Context entry page: HTTP 200"
-          fi
-
-          # SSR content check
-          HTML=$(curl -sL "https://context.soundbluemusic.com/entry/annyeong")
-          if ! echo "$HTML" | grep -q '안녕'; then
-            echo "❌ Context SSR content missing (D1 query failed)"
-            FAILED=1
-          else
-            echo "✅ Context SSR content present"
-          fi
-
-          if [ "$FAILED" -eq 1 ]; then
-            echo "::error::Context App health check failed"
-            exit 1
-          fi
-
       - name: Check Permissive App
         run: |
           echo "🔍 Checking Permissive App..."
@@ -109,7 +72,6 @@ jobs:
           echo "🔍 Checking response times..."
 
           for URL in \
-            "https://context.soundbluemusic.com/" \
             "https://permissive.soundbluemusic.com/" \
             "https://roots.soundbluemusic.com/"
           do

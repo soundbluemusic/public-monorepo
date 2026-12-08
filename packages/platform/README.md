@@ -11,7 +11,7 @@ This package is part of a monorepo powering three learning apps:
 
 | App | Description | Live |
 |:----|:------------|:-----|
-| **Context** | Korean dictionary (16,394 entries) | [context.soundbluemusic.com](https://context.soundbluemusic.com) |
+| **Context** | Korean dictionary (16,394 entries) | [context.offline.observer](https://context.offline.observer) |
 | **Permissive** | Web dev resources (110 libraries) | [permissive.soundbluemusic.com](https://permissive.soundbluemusic.com) |
 | **Roots** | Math documentation (438 concepts) | [roots.soundbluemusic.com](https://roots.soundbluemusic.com) |
 

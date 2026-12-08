@@ -39,7 +39,7 @@ const checks: CheckConfig[] = [
     command: 'tsx',
     args: ['scripts/verify-html.ts'],
     precondition: () => {
-      const builtDirs = ['apps/context/dist', 'apps/permissive/dist', 'apps/roots/dist'];
+      const builtDirs = ['apps/permissive/dist', 'apps/roots/dist'];
       const missing = builtDirs.filter((d) => !existsSync(d));
       return missing.length === 0
         ? { ok: true, reason: '' }

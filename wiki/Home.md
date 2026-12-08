@@ -10,14 +10,14 @@ Quick navigation to source code and live sites.
 
 | App | Description | Code | Live Site |
 |-----|-------------|------|-----------|
-| **Context** | Korean Dictionary (SSR + D1) | [/apps/context/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/context) | [context.soundbluemusic.com](https://context.soundbluemusic.com) |
+| **Context** | Korean Dictionary (SSR + D1) | [/apps/context/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/context) | [context.offline.observer](https://context.offline.observer) |
 | **Permissive** | Web Dev Resources (SSR) | [/apps/permissive/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/permissive) | [permissive.soundbluemusic.com](https://permissive.soundbluemusic.com) |
 | **Roots** | Math Documentation (SSR) | [/apps/roots/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/roots) | [roots.soundbluemusic.com](https://roots.soundbluemusic.com) |
 | **Docs** | Documentation Site | [/apps/docs/](https://github.com/soundbluemusic/public-monorepo/tree/main/apps/docs) | [soundbluemusic.github.io/public-monorepo](https://soundbluemusic.github.io/public-monorepo) |
 
 ## 🔗 Quick Links
 
-**Context** — [Browse](https://context.soundbluemusic.com) · [Conversations](https://context.soundbluemusic.com/conversations) · [My Learning](https://context.soundbluemusic.com/my-learning) · [Download](https://context.soundbluemusic.com/download)
+**Context** — [Browse](https://context.offline.observer) · [Conversations](https://context.offline.observer/conversations) · [My Learning](https://context.offline.observer/my-learning) · [Download](https://context.offline.observer/download)
 
 **Roots** — [Browse](https://roots.soundbluemusic.com/browse) · [Constants](https://roots.soundbluemusic.com/constants) · [Favorites](https://roots.soundbluemusic.com/favorites) · [Search](https://roots.soundbluemusic.com/search)
 

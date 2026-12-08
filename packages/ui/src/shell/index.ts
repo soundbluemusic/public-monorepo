@@ -11,7 +11,7 @@
  *
  * export const shellConfig: RootShellConfig = {
  *   appName: 'Context - Korean Dictionary',
- *   baseUrl: 'https://context.soundbluemusic.com',
+ *   baseUrl: 'https://context.offline.observer',
  *   themeColor: '#7c5cff',
  *   // ...
  * };

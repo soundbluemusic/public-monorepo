@@ -2,7 +2,7 @@
 # https://lychee.cli.rs/
 
 # 프로덕션 URL 검사용 설정
-# 사용법: lychee --config .lychee.toml https://context.soundbluemusic.com
+# 사용법: lychee --config .lychee.toml https://context.offline.observer
 
 # 캐시 설정 (반복 실행 시 속도 향상)
 cache = true

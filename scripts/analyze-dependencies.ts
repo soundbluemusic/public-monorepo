@@ -22,7 +22,7 @@ interface DependencyInfo {
   type: 'runtime' | 'dev' | 'peer';
 }
 
-const apps = ['context', 'permissive', 'roots'];
+const apps = ['permissive', 'roots'];
 const packages = ['shared', 'shared-react'];
 
 function loadPackageJson(type: 'apps' | 'packages', name: string): PackageJson {

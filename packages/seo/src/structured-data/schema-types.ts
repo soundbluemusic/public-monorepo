@@ -22,11 +22,11 @@
  * ```typescript
  * const config: WebsiteSchema = {
  *   name: 'Context - Korean Dictionary',
- *   url: 'https://context.soundbluemusic.com',
+ *   url: 'https://context.offline.observer',
  *   description: '한국어 학습자를 위한 맥락 기반 사전',
  *   inLanguage: ['en', 'ko'],
  *   potentialAction: {
- *     target: 'https://context.soundbluemusic.com/search?q={search_term_string}',
+ *     target: 'https://context.offline.observer/search?q={search_term_string}',
  *     queryInput: 'required name=search_term_string',
  *   },
  * };
@@ -140,11 +140,11 @@ export interface BreadcrumbItem {
  * const config: ArticleSchema = {
  *   headline: '한국어 조사 "은/는"과 "이/가"의 차이',
  *   description: '주제 표지 조사와 주격 조사의 사용법을 예문과 함께 설명합니다.',
- *   url: 'https://context.soundbluemusic.com/entry/topic-markers',
+ *   url: 'https://context.offline.observer/entry/topic-markers',
  *   datePublished: '2025-01-01',
  *   dateModified: '2025-12-15',
  *   author: 'SoundBlue Music',
- *   image: 'https://context.soundbluemusic.com/og/topic-markers.png',
+ *   image: 'https://context.offline.observer/og/topic-markers.png',
  *   inLanguage: 'ko',
  * };
  * ```
@@ -297,11 +297,11 @@ export interface NavigationItem {
  * ```typescript
  * const config: SiteNavigationSchema = {
  *   name: 'Main Navigation',
- *   url: 'https://context.soundbluemusic.com',
+ *   url: 'https://context.offline.observer',
  *   navigationItems: [
- *     { name: 'Home', url: 'https://context.soundbluemusic.com/' },
- *     { name: 'Browse', url: 'https://context.soundbluemusic.com/browse' },
- *     { name: 'Categories', url: 'https://context.soundbluemusic.com/categories' },
+ *     { name: 'Home', url: 'https://context.offline.observer/' },
+ *     { name: 'Browse', url: 'https://context.offline.observer/browse' },
+ *     { name: 'Categories', url: 'https://context.offline.observer/categories' },
  *   ],
  * };
  * ```
@@ -356,10 +356,10 @@ export interface ItemListItem {
  * const config: ItemListSchema = {
  *   name: 'Korean Dictionary Categories',
  *   description: '52 categories of Korean vocabulary',
- *   url: 'https://context.soundbluemusic.com/',
+ *   url: 'https://context.offline.observer/',
  *   items: [
- *     { name: 'Greetings', url: 'https://context.soundbluemusic.com/category/greetings' },
- *     { name: 'Food', url: 'https://context.soundbluemusic.com/category/food' },
+ *     { name: 'Greetings', url: 'https://context.offline.observer/category/greetings' },
+ *     { name: 'Food', url: 'https://context.offline.observer/category/food' },
  *   ],
  * };
  * ```
@@ -412,7 +412,7 @@ export interface ItemListJsonLd extends JsonLdSchema {
  *   description: 'Hello - Korean greeting used in informal situations',
  *   termCode: 'annyeong',
  *   inDefinedTermSet: 'Korean Vocabulary',
- *   url: 'https://context.soundbluemusic.com/entry/annyeong',
+ *   url: 'https://context.offline.observer/entry/annyeong',
  *   inLanguage: 'ko',
  * };
  * ```

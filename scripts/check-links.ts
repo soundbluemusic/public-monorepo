@@ -3,7 +3,6 @@ import { resolve } from 'node:path';
 import { auditSite } from './lib/link-audit';
 
 for (const [site, port] of [
-  ['context', 3003],
   ['permissive', 3004],
   ['roots', 3005],
 ] as const) {

@@ -141,6 +141,6 @@ pnpm verify:ssr
 grep -r "params\.locale" apps/*/app/routes/
 
 # Context SSR HTML 검증
-curl -s https://context.soundbluemusic.com/entry/annyeong | head -50
+curl -s https://context.offline.observer/entry/annyeong | head -50
 # 기대값: <title>안녕 | Context</title>, 본문 콘텐츠 포함
 ```

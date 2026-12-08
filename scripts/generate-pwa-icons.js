@@ -4,7 +4,7 @@ import path from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
 import sharp from 'sharp';
 
-const apps = ['context', 'permissive'];
+const apps = ['permissive'];
 const sizes = [192, 512];
 
 async function generateIcons() {
