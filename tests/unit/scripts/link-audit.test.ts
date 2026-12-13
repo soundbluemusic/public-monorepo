@@ -16,6 +16,13 @@ describe('link audit evidence', () => {
     const report = parseLycheeOutput(JSON.stringify({total: 2, errors: 2, error_map: {page: [{url: 'https://example.com/missing', status: {code: 404}}]}, timeout_map: {page: [{url: 'https://example.com/timeout', status: {text: 'Timeout'}}]}}), 2, '');
     expect(report.failures.map(item => item.kind)).toEqual(['broken', 'network']);
   });
+  it('reports remapped links by the URL found on the site', () => {
+    const report = parseLycheeOutput(JSON.stringify({total: 1, errors: 1, error_map: {page: [{
+      url: 'https://registry.npmjs.org/missing-pkg', status: {code: 404},
+      remap: {original: {url: 'https://www.npmjs.com/package/missing-pkg'}, new: {url: 'https://registry.npmjs.org/missing-pkg'}},
+    }]}}), 2, '');
+    expect(report.failures).toEqual([expect.objectContaining({url: 'https://www.npmjs.com/package/missing-pkg', kind: 'broken'})]);
+  });
   it('never turns invalid config or absent JSON into broken-link counts', () => {
     const report = parseLycheeOutput('', 1, 'invalid value Compact');
     expect(report.failures).toEqual([]);

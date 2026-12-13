@@ -19,6 +19,8 @@ export interface LinkReport {
 interface LycheeLink {
   url: string;
   status: { code?: number; text?: string; details?: string };
+  // Present when .lychee.toml remaps a link to another URL for checking.
+  remap?: { original?: { url?: string } };
 }
 
 export function classifyFailure(status: number): FailureKind {
@@ -48,7 +50,8 @@ export function parseLycheeOutput(stdout: string, exitCode: number, stderr: stri
       links.map((link) => {
         const status = link.status.code ?? 0;
         return {
-          url: link.url,
+          // Report the link as it appears on the site, not the URL it was checked through.
+          url: link.remap?.original?.url ?? link.url,
           parent,
           status,
           kind: classifyFailure(status),
