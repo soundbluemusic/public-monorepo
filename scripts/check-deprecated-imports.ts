@@ -67,7 +67,6 @@ const DEPRECATED_PATTERNS: DeprecatedPattern[] = [
  * 검사할 파일 패턴
  */
 const FILE_PATTERNS = [
-  'apps/context/app/**/*.{ts,tsx}',
   'apps/roots/app/**/*.{ts,tsx}',
   'apps/permissive/app/**/*.{ts,tsx}',
   'packages/**/src/**/*.{ts,tsx}',
@@ -180,7 +179,7 @@ async function main() {
   console.log('  1. lightEntries → fetch("/data/browse/alphabetical/*.json") 사용');
   console.log('  2. allEntries → createServerFn + D1 쿼리 사용 (SSR)');
   console.log('  3. 직접 import → fetch 기반 로딩으로 변경');
-  console.log('\n참고: apps/context/app/components/my-learning/useMyLearningData.ts\n');
+  console.log('');
 
   // 에러가 있으면 실패
   if (errors.length > 0) {

@@ -25,16 +25,6 @@
 
 ## 🚀 Apps
 
-### 📖 Context — Korean Dictionary
-> **학습자를 위한 한국어 사전** | SSR + Cloudflare D1
-
-| | |
-|---|---|
-| **Live** | [context.offline.observer](https://context.offline.observer) |
-| **Source** | [apps/context/](apps/context) · [README](apps/context/README.md) · [config](apps/context/astro.config.mjs) |
-| **Database** | Cloudflare D1 (`context-db`) |
-| **Features** | 16394 entries, 52 categories, 53 conversations |
-
 ### 🔧 Permissive — Web Dev Resources
 > **오픈 웹개발 리소스** | SSR
 
@@ -65,7 +55,6 @@ git clone https://github.com/soundbluemusic/public-monorepo.git
 cd public-monorepo && pnpm install
 
 # Run any app
-pnpm dev:context     # → http://localhost:3003
 pnpm dev:permissive  # → http://localhost:3004
 pnpm dev:roots       # → http://localhost:3005
 ```
@@ -78,8 +67,7 @@ pnpm dev:roots       # → http://localhost:3005
 
 ```
 public-monorepo/
-├── apps/                → 3 applications
-│   ├── context/         → Korean dictionary (SSR + D1)
+├── apps/                → 2 applications (+ docs site)
 │   ├── permissive/      → Web dev resources (SSR)
 │   └── roots/           → Math documentation (SSR)
 ├── packages/            → 10 shared packages
@@ -105,12 +93,11 @@ public-monorepo/
 
 | Category | Technology | Source |
 |:---------|:-----------|:-------|
-| **Framework** | Astro 7 (SSR) | [apps/*/src/pages/](apps/context/src/pages) |
+| **Framework** | Astro 7 (SSR) | [apps/*/src/pages/](apps/permissive/src/pages) |
 | **Language** | TypeScript 6.0.3 (apps) / 7.0.2 (shared packages) | [tsconfig.json](tsconfig.json) |
 | **Styling** | Tailwind CSS v4 | [packages/config/](packages/config) |
-| **Database** | Cloudflare D1 (Context only) | [apps/context/wrangler.toml](apps/context/wrangler.toml) |
 | **Search** | MiniSearch | [packages/search/](packages/search) |
-| **i18n** | Astro built-in `i18n` config (`/ko/*`) | [astro.config.mjs](apps/context/astro.config.mjs) |
+| **i18n** | Astro built-in `i18n` config (`/ko/*`) | [astro.config.mjs](apps/permissive/astro.config.mjs) |
 | **SEO** | Meta Factory | [packages/seo/](packages/seo) |
 | **Storage** | IndexedDB (Dexie) | [packages/platform/](packages/platform) |
 | **PWA** | Service Worker (Context only) | [packages/pwa/](packages/pwa) |
@@ -127,7 +114,6 @@ public-monorepo/
 
 | Command | Description |
 |:--------|:------------|
-| `pnpm dev:context` | Run Context → http://localhost:3003 |
 | `pnpm dev:permissive` | Run Permissive → http://localhost:3004 |
 | `pnpm dev:roots` | Run Roots → http://localhost:3005 |
 
@@ -136,7 +122,6 @@ public-monorepo/
 | Command | Description |
 |:--------|:------------|
 | `pnpm build` | Build all apps ([Turborepo](turbo.json) cached) |
-| `pnpm build:context` | Build Context → `dist/client` |
 | `pnpm build:permissive` | Build Permissive → `dist/client` |
 | `pnpm build:roots` | Build Roots → `dist/client` |
 

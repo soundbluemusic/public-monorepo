@@ -14,7 +14,7 @@
     },
     {
       "label": "Keep Astro apps on the latest TypeScript supported by astro check",
-      "packages": ["context", "permissive", "roots"],
+      "packages": ["permissive", "roots"],
       "dependencies": ["typescript"],
       "dependencyTypes": ["dev"],
       "pinVersion": "^6.0.3"

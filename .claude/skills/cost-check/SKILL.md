@@ -12,15 +12,11 @@ R2 비용 최적화 규칙 준수 여부를 검사하는 스킬입니다.
 **이 스킬이 호출되면 즉시 다음을 수행하세요:**
 
 1. `turbo.json` 파일 읽기 → `remoteCache.enabled` 값 확인
-2. `.github/workflows/deploy-context-r2.yml` 확인 → rclone 사용 여부
-3. 결과 출력
+2. 결과 출력
 
 ```bash
 # 1. turbo.json에서 remoteCache 설정 확인
 grep -A 2 '"remoteCache"' turbo.json
-
-# 2. R2 동기화 워크플로우에서 rclone 사용 확인
-grep -E "(rclone|wrangler r2)" .github/workflows/deploy-context-r2.yml
 ```
 
 ## 검사 규칙
@@ -122,7 +118,6 @@ grep -r "TURBO_REMOTE" .env* 2>/dev/null || echo "No TURBO_REMOTE variables foun
 ## 관련 파일
 
 - `turbo.json` - Remote Cache 설정
-- `.github/workflows/deploy-context-r2.yml` - R2 배포 워크플로우 (rclone 사용)
 - `.env*` - 환경변수 파일들
 - `CLAUDE.md` - 규칙 문서 (섹션 7, 8)
 
