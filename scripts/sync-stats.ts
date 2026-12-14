@@ -22,15 +22,7 @@ const ROOT_DIR = join(__dirname, '..');
 // Types
 // ============================================================================
 
-interface AppStats {
-  entries: number;
-  categories: number;
-  conversations: number;
-  routes: number;
-}
-
 interface AllStats {
-  context: AppStats;
   roots: {
     concepts: number;
     fields: number;
@@ -98,37 +90,6 @@ function readOptionalTextFile(filePath: string): string | undefined {
 }
 
 /**
- * Context 앱 통계 수집
- *
- * Context는 D1에서 데이터를 가져오므로, SSoT 파일(packages/data/src/metadata.ts)에서 값을 읽습니다.
- */
-function getContextStats(): AppStats {
-  // SSoT: packages/data/src/metadata.ts에서 값 읽기
-  const metadataPath = join(ROOT_DIR, 'packages/data/src/metadata.ts');
-  const metadataContent = readFileSync(metadataPath, 'utf-8');
-
-  // entries: 16836 형식에서 추출
-  const entriesMatch = metadataContent.match(/entries:\s*(\d+)/);
-  const entries = entriesMatch ? Number(entriesMatch[1]) : 0;
-
-  // categories: 52 형식에서 추출
-  const categoriesMatch = metadataContent.match(/categories:\s*(\d+)/);
-  const categories = categoriesMatch ? Number(categoriesMatch[1]) : 0;
-
-  // conversations: 53 형식에서 추출
-  const conversationsMatch = metadataContent.match(/conversations:\s*(\d+)/);
-  const conversations = conversationsMatch ? Number(conversationsMatch[1]) : 0;
-
-  // 라우트 계산: (entries * 2) + (categories * 2) + (conversations_categories * 2) + static
-  // conversation categories는 약 7개로 고정 (대화 카테고리 수)
-  const staticRoutes = 8;
-  const conversationCategories = 7; // greetings, food, shopping, directions, emergencies, etc.
-  const routes = entries * 2 + categories * 2 + conversationCategories * 2 + staticRoutes;
-
-  return { entries, categories, conversations, routes };
-}
-
-/**
  * Roots 앱 통계 수집
  */
 function getRootsStats() {
@@ -179,15 +140,13 @@ function getPermissiveStats() {
  * 모든 통계 수집
  */
 function getAllStats(): AllStats {
-  const context = getContextStats();
   const roots = getRootsStats();
   const permissive = getPermissiveStats();
 
   return {
-    context,
     roots,
     permissive,
-    totalRoutes: context.routes + roots.routes + permissive.routes,
+    totalRoutes: roots.routes + permissive.routes,
     generatedAt: new Date().toISOString(),
   };
 }
@@ -206,17 +165,6 @@ interface Replacement {
  */
 function getReadmeReplacements(stats: AllStats): Replacement[] {
   return [
-    // Context features line
-    {
-      pattern: /\| \*\*Features\*\* \| \d+ entries, \d+ categories, \d+ conversations \|/g,
-      replacement: `| **Features** | ${stats.context.entries} entries, ${stats.context.categories} categories, ${stats.context.conversations} conversations |`,
-    },
-    // Context table row
-    {
-      pattern:
-        /\| \*\*Context\*\* \| \d+ entries \+ \d+ categories \+ \d+ conversations \| [\d,]+ \| JSON \|/g,
-      replacement: `| **Context** | ${stats.context.entries} entries + ${stats.context.categories} categories + ${stats.context.conversations} conversations | ${stats.context.routes.toLocaleString()} | JSON |`,
-    },
     // Roots table row
     {
       pattern: /\| \*\*Roots\*\* \| \d+ concepts \+ \d+ fields \| [\d,]+ \| TypeScript \|/g,
@@ -226,11 +174,6 @@ function getReadmeReplacements(stats: AllStats): Replacement[] {
     {
       pattern: /\| \*\*Total\*\* \| — \| \*\*[\d,]+\*\* \| — \|/g,
       replacement: `| **Total** | — | **${stats.totalRoutes.toLocaleString()}** | — |`,
-    },
-    // Project structure comments
-    {
-      pattern: /│ {3}├── context\/\s+# \d+ Korean entries/g,
-      replacement: `│   ├── context/             # ${stats.context.entries} Korean entries`,
     },
     {
       pattern: /│ {3}├── roots\/\s+# \d+ math concepts/g,
@@ -246,11 +189,6 @@ function getReadmeReplacements(stats: AllStats): Replacement[] {
       pattern: /\| \*\*Features\*\* \| \d+ libraries, \d+ Web APIs \|/g,
       replacement: `| **Features** | ${stats.permissive.libraries} libraries, ${stats.permissive.webApis} Web APIs |`,
     },
-    // Context routes in header
-    {
-      pattern: /> \*\*학습자를 위한 한국어 사전\*\* \| [\d,]+ routes/g,
-      replacement: `> **학습자를 위한 한국어 사전** | ${stats.context.routes.toLocaleString()} routes`,
-    },
     // Roots routes in header
     {
       pattern: /> \*\*학습자를 위한 수학 문서\*\* \| [\d,]+ routes/g,
@@ -263,10 +201,6 @@ function getReadmeReplacements(stats: AllStats): Replacement[] {
     },
     // Project structure - apps routes
     {
-      pattern: /│ {3}├── context\/\s+# Korean dictionary \([\d,]+ routes\)/g,
-      replacement: `│   ├── context/             # Korean dictionary (${stats.context.routes.toLocaleString()} routes)`,
-    },
-    {
       pattern: /│ {3}└── roots\/\s+# Math documentation \([\d,]+ routes\)/g,
       replacement: `│   └── roots/               # Math documentation (${stats.roots.routes.toLocaleString()} routes)`,
     },
@@ -277,40 +211,11 @@ function getReadmeReplacements(stats: AllStats): Replacement[] {
  * CLAUDE.md 업데이트를 위한 치환 규칙 생성
  */
 function getClaudeMdReplacements(stats: AllStats): Replacement[] {
-  const entriesFormatted = stats.context.entries.toLocaleString();
   return [
-    // 엔트리 수 테이블 (| 엔트리 수 | 16,836 entries + 52 categories |)
-    {
-      pattern: /\| 엔트리 수 \| [\d,]+ entries \+ \d+ categories \|/g,
-      replacement: `| 엔트리 수 | ${entriesFormatted} entries + ${stats.context.categories} categories |`,
-    },
-    // routes line
-    {
-      pattern: /각 앱 라우트: Context \d+개, Roots \d+개, Permissive \d+개/g,
-      replacement: `각 앱 라우트: Context ${stats.context.routes}개, Roots ${stats.roots.routes}개, Permissive ${stats.permissive.routes}개`,
-    },
-    // Data directory entries comment
-    {
-      pattern: /│ {3}└── entries\/\s+# \d+개 한국어 단어/g,
-      replacement: `│   └── entries/       # ${stats.context.entries}개 한국어 단어`,
-    },
     // Roots concepts comment
     {
       pattern: /│ {3}└── concepts\/\s+# \d+개 수학 개념/g,
       replacement: `│   └── concepts/      # ${stats.roots.concepts}개 수학 개념`,
-    },
-  ];
-}
-
-/**
- * ARCHITECTURE.md 업데이트를 위한 치환 규칙 생성
- */
-function getArchitectureMdReplacements(stats: AllStats): Replacement[] {
-  return [
-    // Context entries in table (| **Context** | **SSR** | 16836 entries | Cloudflare D1 |)
-    {
-      pattern: /\| \*\*Context\*\* \| \*\*SSR\*\* \| \d+ entries \| Cloudflare D1 \|/g,
-      replacement: `| **Context** | **SSR** | ${stats.context.entries} entries | Cloudflare D1 |`,
     },
   ];
 }
@@ -430,11 +335,6 @@ function getPermissiveReadmeReplacements(stats: AllStats): Replacement[] {
       pattern: /\*\*Total:\*\* \d+ routes \(\d+ EN \+ \d+ KO\)/g,
       replacement: `**Total:** ${ssg} routes (${enRoutes} EN + ${koRoutes} KO)`,
     },
-    // Comparison table
-    {
-      pattern: /\| Routes \| \d+ \| \d+ \| \d+ \|/g,
-      replacement: `| Routes | ${stats.context.routes} | ${stats.roots.routes} | ${ssg} |`,
-    },
   ];
 }
 
@@ -474,13 +374,7 @@ function main() {
   const stats = getAllStats();
 
   // 통계 출력
-  console.log('Context App:');
-  console.log(`  - Entries: ${stats.context.entries}`);
-  console.log(`  - Categories: ${stats.context.categories}`);
-  console.log(`  - Conversations: ${stats.context.conversations}`);
-  console.log(`  - Routes: ${stats.context.routes}`);
-
-  console.log('\nRoots App:');
+  console.log('Roots App:');
   console.log(`  - Concepts: ${stats.roots.concepts}`);
   console.log(`  - Fields: ${stats.roots.fields}`);
   console.log(`  - Routes: ${stats.roots.routes}`);
@@ -497,34 +391,12 @@ function main() {
 
     const mismatches: string[] = [];
 
-    // README.md 검증
-    const readmePath = join(ROOT_DIR, 'README.md');
-    const readmeContent = readFileSync(readmePath, 'utf-8');
-
-    // Context entries 검증
-    const contextEntriesMatch = readmeContent.match(/\| \*\*Features\*\* \| (\d+) entries/);
-    if (contextEntriesMatch && Number(contextEntriesMatch[1]) !== stats.context.entries) {
-      mismatches.push(
-        `README.md: Context entries (${contextEntriesMatch[1]} → ${stats.context.entries})`,
-      );
-    }
-
     // metadata.json 검증
     const metadataPath = join(ROOT_DIR, 'docs/docs-site/src/data/metadata.json');
     const metadataContent = readOptionalTextFile(metadataPath);
     if (metadataContent) {
       const metadata = JSON.parse(metadataContent);
 
-      if (metadata.apps.context.entries !== stats.context.entries) {
-        mismatches.push(
-          `metadata.json: Context entries (${metadata.apps.context.entries} → ${stats.context.entries})`,
-        );
-      }
-      if (metadata.apps.context.categories !== stats.context.categories) {
-        mismatches.push(
-          `metadata.json: Context categories (${metadata.apps.context.categories} → ${stats.context.categories})`,
-        );
-      }
       if (metadata.apps.roots.concepts !== stats.roots.concepts) {
         mismatches.push(
           `metadata.json: Roots concepts (${metadata.apps.roots.concepts} → ${stats.roots.concepts})`,
@@ -560,16 +432,11 @@ function main() {
 
   const readmePath = join(ROOT_DIR, 'README.md');
   const claudeMdPath = join(ROOT_DIR, 'CLAUDE.md');
-  const architectureMdPath = join(ROOT_DIR, 'ARCHITECTURE.md');
   const rootsReadmePath = join(ROOT_DIR, 'apps/roots/README.md');
   const permissiveReadmePath = join(ROOT_DIR, 'apps/permissive/README.md');
 
   const readmeUpdated = updateFile(readmePath, getReadmeReplacements(stats));
   const claudeMdUpdated = updateFile(claudeMdPath, getClaudeMdReplacements(stats));
-  const architectureMdUpdated = updateFile(
-    architectureMdPath,
-    getArchitectureMdReplacements(stats),
-  );
   const rootsReadmeUpdated = updateFile(rootsReadmePath, getRootsReadmeReplacements(stats));
   const permissiveReadmeUpdated = updateFile(
     permissiveReadmePath,
@@ -586,12 +453,6 @@ function main() {
     console.log('✅ CLAUDE.md updated');
   } else {
     console.log('ℹ️  CLAUDE.md already in sync');
-  }
-
-  if (architectureMdUpdated) {
-    console.log('✅ ARCHITECTURE.md updated');
-  } else {
-    console.log('ℹ️  ARCHITECTURE.md already in sync');
   }
 
   if (rootsReadmeUpdated) {
@@ -631,11 +492,6 @@ function updateMetadataJson(filePath: string, stats: AllStats): boolean {
   const metadata = JSON.parse(content);
   const originalContent = JSON.stringify(metadata, null, 2);
 
-  // Context 통계 업데이트
-  metadata.apps.context.entries = stats.context.entries;
-  metadata.apps.context.categories = stats.context.categories;
-  metadata.apps.context.conversations = stats.context.conversations;
-
   // Permissive 통계 업데이트
   metadata.apps.permissive.libraries = stats.permissive.libraries;
   metadata.apps.permissive.webAPIs = stats.permissive.webApis;
@@ -643,39 +499,6 @@ function updateMetadataJson(filePath: string, stats: AllStats): boolean {
   // Roots 통계 업데이트
   metadata.apps.roots.concepts = stats.roots.concepts;
   metadata.apps.roots.fields = stats.roots.fields;
-
-  // i18n.appDetails.context 업데이트
-  if (metadata.i18n?.appDetails?.context) {
-    const entries = stats.context.entries.toLocaleString();
-    const categories = stats.context.categories;
-    const conversations = stats.context.conversations;
-
-    // description 업데이트
-    if (metadata.i18n.appDetails.context.description) {
-      metadata.i18n.appDetails.context.description.en = `${entries} entries served via SSR + Cloudflare D1 with context-based definitions, examples, and related expressions. Supports both English and Korean UI.`;
-      metadata.i18n.appDetails.context.description.ko = `맥락 기반 정의, 예문, 관련 표현이 포함된 ${entries}개 엔트리를 SSR + Cloudflare D1로 제공. 영어와 한국어 UI 지원.`;
-      metadata.i18n.appDetails.context.description.ja = `文脈ベースの定義、例文、関連表現を含む${entries}エントリをSSR + Cloudflare D1で提供。英語と韓国語UIをサポート。`;
-    }
-
-    // features 업데이트
-    if (metadata.i18n.appDetails.context.features) {
-      metadata.i18n.appDetails.context.features.en = [
-        `${entries} dictionary entries`,
-        `${categories} categories`,
-        `${conversations} example conversations`,
-      ];
-      metadata.i18n.appDetails.context.features.ko = [
-        `${entries}개 사전 항목`,
-        `${categories}개 카테고리`,
-        `${conversations}개 예문 대화`,
-      ];
-      metadata.i18n.appDetails.context.features.ja = [
-        `${entries}辞書エントリ`,
-        `${categories}カテゴリ`,
-        `${conversations}例文会話`,
-      ];
-    }
-  }
 
   const newContent = `${JSON.stringify(metadata, null, 2)}\n`;
 

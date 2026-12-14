@@ -9,7 +9,7 @@ export type AppCategory = 'main' | 'learning' | 'tools';
  * Apps that open in the same tab (monorepo apps)
  * External apps open in a new tab
  */
-export const SAME_TAB_APPS = ['context', 'roots', 'permissive'] as const;
+export const SAME_TAB_APPS = ['roots', 'permissive'] as const;
 
 export const FAMILY_APPS = [
   {
@@ -21,16 +21,6 @@ export const FAMILY_APPS = [
     url: 'https://soundbluemusic.com',
     icon: 'home',
     category: 'main' as AppCategory,
-  },
-  {
-    id: 'context',
-    name: 'Context',
-    nameKo: 'Context',
-    description: 'Korean Dictionary',
-    descriptionKo: '한국어 사전',
-    url: 'https://context.offline.observer',
-    icon: 'book-open',
-    category: 'learning' as AppCategory,
   },
   {
     id: 'roots',
