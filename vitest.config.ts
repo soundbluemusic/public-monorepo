@@ -20,6 +20,9 @@ export default defineConfig({
     },
   },
   test: {
+    // 통과한 시험 출력은 숨기고 실패한 시험과 요약만 보인다 (출력이 대화·로그에 쌓이지 않게)
+    reporters: ['minimal'],
+    silent: 'passed-only',
     globals: true,
     environment: 'jsdom',
     include: ['tests/**/*.{test,spec}.{ts,tsx}'],
@@ -27,7 +30,7 @@ export default defineConfig({
     setupFiles: ['./tests/setup.ts'],
     coverage: {
       provider: 'v8',
-      reporter: ['text', 'json', 'html', 'lcov'],
+      reporter: ['text-summary', 'json', 'html', 'lcov'],
       exclude: [
         'node_modules/',
         'build/',
