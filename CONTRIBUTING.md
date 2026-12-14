@@ -89,6 +89,16 @@ export default { ssr: true, ... }
 
 ---
 
+### 6. Test Output: Failures and Summary Only (시험 출력은 실패한 것과 요약만)
+
+- 통과한 시험의 출력은 숨기고, 실패한 시험의 출력과 마지막 요약만 보이게 한다.
+  - vitest: `vitest.config.ts`의 `reporters: ['minimal']`, `silent: 'passed-only'`
+- 스크립트가 시험을 돌릴 때는 출력을 파일에 저장하고, 실패할 때만 끝부분을 보여 준다.
+- 시험 중 경고·`console.log`는 숨기지 말고 원인을 고친다(예: React `act(...)` 경고는 상태 변경을 `act()`로 감싼다).
+- 이유: 시험 출력은 AI 도우미와의 대화에 그대로 들어가고, 도우미는 답할 때마다 대화 전체를 다시 읽는다. 통과한 시험의 긴 출력이 한 번 들어가면 그 뒤 모든 답에서 비용(토큰)이 계속 나간다.
+
+---
+
 ## Pull Request Process
 
 1. **Branch naming**: `feat/description`, `fix/description`, `docs/description`

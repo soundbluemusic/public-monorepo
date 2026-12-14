@@ -13,7 +13,10 @@ describe('ToastContainer', () => {
   });
 
   afterEach(() => {
-    clearToasts();
+    // 아직 화면에 있는 ToastContainer의 상태가 바뀌므로 act()로 감싼다 (act 경고 방지)
+    act(() => {
+      clearToasts();
+    });
     vi.useRealTimers();
   });
 
