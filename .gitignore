@@ -16,10 +16,6 @@ apps/roots/public/concept-names.json
 apps/roots/public/search-index.json
 apps/roots/public/concepts/
 apps/roots/public/sitemap*.xml
-apps/context/public/data/by-category/
-apps/context/public/data/chunks/
-apps/context/public/data/trie.bin
-apps/context/public/data/expression-trie.json
 
 # Cache
 .cache/
@@ -77,12 +73,9 @@ chrome/
 .wrangler/
 
 # Temporary/debug files
-apps/context/.tmp/
-apps/context/entry-mismatch-report.json
 lint_output.txt
 
 # Auto-generated browse meta (regenerated on build)
-apps/context/public/data/browse/meta.json
 
 # Generated link audit evidence
 link-reports/

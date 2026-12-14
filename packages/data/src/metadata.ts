@@ -9,23 +9,6 @@
  */
 
 export const APP_METADATA = {
-  context: {
-    name: 'Context',
-    subtitle: {
-      en: 'Korean Dictionary for Learners',
-      ko: '학습자를 위한 한국어 사전',
-      ja: '学習者のための韓国語辞書',
-    },
-    stats: {
-      entries: 16394,
-      categories: 52,
-      conversations: 53,
-    },
-    url: 'https://context.offline.observer',
-    devPort: 3003,
-    mode: 'SSR + D1' as const,
-    icon: 'open-book',
-  },
   permissive: {
     name: 'Permissive',
     subtitle: {
@@ -69,7 +52,7 @@ export const PROJECT_METADATA = {
     pnpm: '11.17.0',
   },
   totals: {
-    apps: 3,
+    apps: 2,
     packages: 10,
   },
 } as const;

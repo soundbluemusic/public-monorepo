@@ -62,8 +62,6 @@
       "!**/routeTree.gen.ts",
       "!**/*.min.js",
       "!**/data/**/*.json",
-      "!**/apps/context/app/data/generated",
-      "!**/apps/context/public/data/**/*.json",
       "!**/apps/roots/public/**/*.json",
       "!**/chrome",
       "!**/apps/**/*/public/search-index.json",
@@ -83,8 +81,6 @@
       "!**/apps/permissive/src/**/*.astro",
       "!**/apps/roots/.astro",
       "!**/apps/roots/src/**/*.astro",
-      "!**/apps/context/.astro",
-      "!**/apps/context/src/**/*.astro",
       "!**/apps/docs/.astro",
       "!**/tests",
       "!**/profiling"

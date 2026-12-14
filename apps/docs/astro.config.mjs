@@ -108,7 +108,6 @@ export default defineConfig({
           label: 'Apps',
           translations: { ko: '앱', ja: 'アプリ' },
           items: [
-            { label: 'Context', link: '/apps/context/' },
             { label: 'Permissive', link: '/apps/permissive/' },
             { label: 'Roots', link: '/apps/roots/' },
           ],

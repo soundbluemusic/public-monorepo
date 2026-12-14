@@ -7,18 +7,16 @@
  * ## 사용법
  *
  * ### 1. 대화형 모드 (사용자용)
- *   pnpm add-data context greetings
  *   pnpm add-data permissive library
  *
  * ### 2. JSON 직접 입력 (Claude용) - 권장
- *   pnpm add-data context greetings --json '{"id":"test",...}'
  *   pnpm add-data permissive library --json '{"id":"lib-id","name":"Lib",...}'
  *
  * ### 3. 파일에서 읽기
- *   pnpm add-data context greetings --file ./new-entry.json
+ *   pnpm add-data permissive library --file ./new-library.json
  */
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import * as readline from 'node:readline';
 import { fileURLToPath } from 'node:url';
@@ -29,33 +27,6 @@ const ROOT = join(__dirname, '..');
 // ============================================
 // 타입 정의
 // ============================================
-
-interface ContextEntry {
-  id: string;
-  korean: string;
-  romanization: string;
-  pronunciation?: string;
-  hanja?: string;
-  partOfSpeech: string;
-  categoryId: string;
-  difficulty: string;
-  frequency?: string;
-  tags: string[];
-  translations: {
-    ko: {
-      word: string;
-      explanation: string;
-      examples?: string[];
-      variations?: { formal?: string[]; casual?: string[]; short?: string[] };
-    };
-    en: {
-      word: string;
-      explanation: string;
-      examples?: string[];
-      variations?: { formal?: string[]; casual?: string[]; short?: string[] };
-    };
-  };
-}
 
 interface LibraryEntry {
   name: string;
@@ -105,58 +76,6 @@ function close(): void {
 // 유효성 검사
 // ============================================
 
-function validateContextEntry(entry: ContextEntry): string[] {
-  const errors: string[] = [];
-  const required = [
-    'id',
-    'korean',
-    'romanization',
-    'partOfSpeech',
-    'categoryId',
-    'difficulty',
-    'tags',
-    'translations',
-  ];
-
-  for (const field of required) {
-    if (!(field in entry) || entry[field as keyof ContextEntry] === undefined) {
-      errors.push(`필수 필드 누락: ${field}`);
-    }
-  }
-
-  if (entry.translations) {
-    if (!entry.translations.ko?.word || !entry.translations.ko?.explanation) {
-      errors.push('translations.ko.word와 explanation 필수');
-    }
-    if (!entry.translations.en?.word || !entry.translations.en?.explanation) {
-      errors.push('translations.en.word와 explanation 필수');
-    }
-  }
-
-  const validDifficulties = ['beginner', 'intermediate', 'advanced'];
-  if (entry.difficulty && !validDifficulties.includes(entry.difficulty)) {
-    errors.push(`difficulty는 ${validDifficulties.join('/')} 중 하나여야 함`);
-  }
-
-  const validPoS = [
-    'noun',
-    'verb',
-    'adjective',
-    'adverb',
-    'particle',
-    'interjection',
-    'conjunction',
-    'pronoun',
-    'determiner',
-    'expression',
-  ];
-  if (entry.partOfSpeech && !validPoS.includes(entry.partOfSpeech)) {
-    errors.push(`partOfSpeech는 ${validPoS.join('/')} 중 하나여야 함`);
-  }
-
-  return errors;
-}
-
 function validateLibraryEntry(id: string, entry: LibraryEntry): string[] {
   const errors: string[] = [];
   const required = [
@@ -184,87 +103,6 @@ function validateLibraryEntry(id: string, entry: LibraryEntry): string[] {
   }
 
   return errors;
-}
-
-// ============================================
-// Context 앱 데이터 추가
-// ============================================
-
-function addContextEntryDirect(
-  categoryId: string,
-  entry: ContextEntry,
-): { success: boolean; message: string } {
-  const filePath = join(ROOT, `apps/context/src/data/entries/${categoryId}.json`);
-  const dir = dirname(filePath);
-
-  // 디렉토리 확인
-  if (!existsSync(dir)) {
-    mkdirSync(dir, { recursive: true });
-  }
-
-  // categoryId 자동 설정
-  entry.categoryId = categoryId;
-
-  // 유효성 검사
-  const errors = validateContextEntry(entry);
-  if (errors.length > 0) {
-    return { success: false, message: `유효성 오류:\n  - ${errors.join('\n  - ')}` };
-  }
-
-  // 기존 데이터 로드
-  let entries: ContextEntry[] = [];
-  if (existsSync(filePath)) {
-    entries = JSON.parse(readFileSync(filePath, 'utf-8'));
-  }
-
-  // 중복 ID 검사
-  if (entries.some((e) => e.id === entry.id)) {
-    return { success: false, message: `중복 ID: ${entry.id}` };
-  }
-
-  // 추가 및 저장
-  entries.push(entry);
-  writeFileSync(filePath, JSON.stringify(entries, null, 2), 'utf-8');
-
-  return {
-    success: true,
-    message: `✅ "${entry.korean}" (${entry.id}) 추가됨\n   파일: ${filePath}\n   pnpm --filter context load-entries 실행하여 반영`,
-  };
-}
-
-async function addContextEntryInteractive(categoryId: string) {
-  console.log(`\n📝 Adding new entry to context/${categoryId}\n`);
-
-  const id = await question('ID (영문, 예: annyeong): ');
-  const korean = await question('한국어 (예: 안녕): ');
-  const romanization = await question('로마자 표기 (예: annyeong): ');
-  const partOfSpeech = await question('품사 (noun/verb/adjective/expression): ');
-  const difficulty = await question('난이도 (beginner/intermediate/advanced): ');
-  const tagsStr = await question('태그 (쉼표로 구분, 예: casual,greeting): ');
-  const koWord = await question('한국어 번역 단어: ');
-  const koExplanation = await question('한국어 설명: ');
-  const enWord = await question('영어 번역 (예: Hello): ');
-  const enExplanation = await question('영어 설명: ');
-
-  const newEntry: ContextEntry = {
-    id,
-    korean,
-    romanization,
-    partOfSpeech,
-    categoryId,
-    difficulty,
-    tags: tagsStr
-      .split(',')
-      .map((t) => t.trim())
-      .filter(Boolean),
-    translations: {
-      ko: { word: koWord, explanation: koExplanation },
-      en: { word: enWord, explanation: enExplanation },
-    },
-  };
-
-  const result = addContextEntryDirect(categoryId, newEntry);
-  console.log(`\n${result.message}\n`);
 }
 
 // ============================================
@@ -366,23 +204,9 @@ function printHelp(): void {
 
 예시:
   # 대화형 모드
-  pnpm add-data context greetings
   pnpm add-data permissive library
 
   # JSON 직접 입력 (Claude용)
-  pnpm add-data context greetings --json '{
-    "id": "gomapda",
-    "korean": "고맙다",
-    "romanization": "gomapda",
-    "partOfSpeech": "verb",
-    "difficulty": "beginner",
-    "tags": ["gratitude", "casual"],
-    "translations": {
-      "ko": { "word": "고맙다", "explanation": "감사를 표현하는 반말" },
-      "en": { "word": "Thanks", "explanation": "Casual way to express gratitude" }
-    }
-  }'
-
   pnpm add-data permissive library --json '{
     "id": "zustand",
     "name": "Zustand",
@@ -398,7 +222,6 @@ function printHelp(): void {
   }'
 
 지원하는 앱:
-  - context: 한국어 단어 사전 (카테고리: greetings, emotions, daily-life, food, travel, work, culture, numbers, music, art, sports, space, physics, math)
   - permissive: 오픈소스 라이브러리 목록 (타입: library)
 `);
 }
@@ -423,7 +246,7 @@ async function main(): Promise<void> {
   const jsonIdx = args.indexOf('--json');
   const fileIdx = args.indexOf('--file');
 
-  let jsonData: ContextEntry | (LibraryEntry & { id?: string }) | null = null;
+  let jsonData: (LibraryEntry & { id?: string }) | null = null;
 
   if (jsonIdx !== -1 && args[jsonIdx + 1]) {
     try {
@@ -447,17 +270,7 @@ async function main(): Promise<void> {
   }
 
   try {
-    if (app === 'context') {
-      if (jsonData) {
-        // Non-interactive 모드
-        const result = addContextEntryDirect(type, jsonData as ContextEntry);
-        console.log(result.message);
-        process.exit(result.success ? 0 : 1);
-      } else {
-        // Interactive 모드
-        await addContextEntryInteractive(type);
-      }
-    } else if (app === 'permissive' && type === 'library') {
+    if (app === 'permissive' && type === 'library') {
       if (jsonData) {
         // Non-interactive 모드
         const data = jsonData as LibraryEntry & { id?: string };

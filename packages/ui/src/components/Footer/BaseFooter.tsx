@@ -20,7 +20,7 @@ export interface FooterLink {
 
 export interface BaseFooterProps {
   /** Current app identifier for FamilySites */
-  appId: 'context' | 'roots' | 'permissive';
+  appId: 'roots' | 'permissive';
   /** Current locale */
   locale: 'en' | 'ko';
   /** Function to generate locale-prefixed paths */
@@ -45,7 +45,7 @@ export interface BaseFooterProps {
  * @example
  * ```tsx
  * <BaseFooter
- *   appId="context"
+ *   appId="roots"
  *   locale={locale}
  *   localePath={localePath}
  *   links={[

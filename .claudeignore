@@ -14,9 +14,6 @@ dist/
 *.log
 .DS_Store
 
-# 대용량 데이터 (필요시 @파일명으로 직접 지정)
-data/context/entries/
-
 # Git
 .git/
 
@@ -53,7 +50,6 @@ apps/*/.inlang-plugins/
 apps/roots/app/data/concepts/
 apps/permissive/app/data/libraries.ts
 apps/permissive/app/data/library-enrichment.ts
-apps/context/app/data/conversations.ts
 
 # 대형 일회성 생성기 (유지보수할 때 직접 열기)
 scripts/generate-examples-all.ts
