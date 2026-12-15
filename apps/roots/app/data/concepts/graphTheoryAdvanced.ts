@@ -16,9 +16,9 @@ export const graphTheoryAdvancedConcepts: MathConcept[] = [
     },
     latex: '\\chi(G) = \\min\\{k : G \\text{ is } k\\text{-colorable}\\}',
     relations: {
-      prerequisites: ['graph', 'vertex-edge'],
-      nextTopics: ['four-color-theorem', 'chromatic-polynomial'],
-      related: ['planar-graph', 'np-complete'],
+      prerequisites: [],
+      nextTopics: [],
+      related: ['planar-graph'],
       applications: ['scheduling', 'register-allocation', 'map-coloring'],
     },
     tags: ['graph-theory', 'combinatorics', 'np-hard'],
@@ -38,9 +38,9 @@ export const graphTheoryAdvancedConcepts: MathConcept[] = [
     },
     latex: 'V-E+F=2\\ \\text{(connected)};\\quad E\\leq 3V-6\\ \\text{(simple, }V\\geq3\\text{)}',
     relations: {
-      prerequisites: ['graph', 'euler-formula'],
-      nextTopics: ['kuratowski-theorem', 'four-color-theorem'],
-      related: ['graph-embedding', 'genus'],
+      prerequisites: [],
+      nextTopics: [],
+      related: [],
       applications: ['circuit-layout', 'geographic-maps'],
     },
     tags: ['graph-theory', 'topology', 'euler'],
@@ -61,9 +61,9 @@ export const graphTheoryAdvancedConcepts: MathConcept[] = [
     latex:
       '\\max |f| = \\min_{S-T\\text{ cut}} c(S,T),\\quad \\sum_{v:(u,v)\\in E}f(u,v)=\\sum_{v:(v,u)\\in E}f(v,u)\\quad(u\\notin\\{s,t\\})',
     relations: {
-      prerequisites: ['directed-graph', 'graph-algorithms'],
-      nextTopics: ['ford-fulkerson', 'bipartite-matching'],
-      related: ['linear-programming', 'min-cost-flow'],
+      prerequisites: [],
+      nextTopics: [],
+      related: ['linear-programming'],
       applications: ['transportation', 'assignment', 'image-segmentation'],
     },
     tags: ['graph-theory', 'optimization', 'algorithms'],
@@ -84,9 +84,9 @@ export const graphTheoryAdvancedConcepts: MathConcept[] = [
     latex:
       'L = D - A, \\quad 0 = \\lambda_1 \\le \\lambda_2 \\le \\cdots, \\quad \\lambda_2 > 0 \\Leftrightarrow G \\text{ connected}',
     relations: {
-      prerequisites: ['eigenvalue', 'graph', 'laplacian-matrix'],
-      nextTopics: ['cheeger-inequality', 'graph-partitioning'],
-      related: ['random-walks', 'expander-graphs'],
+      prerequisites: [],
+      nextTopics: [],
+      related: [],
       applications: ['clustering', 'community-detection', 'pagerank'],
     },
     tags: ['graph-theory', 'linear-algebra', 'spectral'],
@@ -107,9 +107,9 @@ export const graphTheoryAdvancedConcepts: MathConcept[] = [
     latex:
       'G(n,p): \\Pr[\\text{edge } (i,j)] = p, \\quad \\text{connectivity threshold scale: } \\frac{\\ln n}{n} \\quad (n\\to\\infty)',
     relations: {
-      prerequisites: ['probability', 'graph'],
-      nextTopics: ['small-world-networks', 'scale-free-networks'],
-      related: ['percolation-theory', 'probabilistic-method'],
+      prerequisites: ['probability'],
+      nextTopics: [],
+      related: ['probabilistic-method'],
       applications: ['social-networks', 'epidemiology', 'internet-modeling'],
     },
     tags: ['graph-theory', 'probability', 'complex-networks'],
@@ -130,9 +130,9 @@ export const graphTheoryAdvancedConcepts: MathConcept[] = [
     latex:
       '|N(S)|\\geq |S|\\ \\text{for all }S\\subseteq X\\ \\Longleftrightarrow\\ \\text{a matching covers }X',
     relations: {
-      prerequisites: ['bipartite-graph', 'graph'],
-      nextTopics: ['hungarian-algorithm', 'stable-matching'],
-      related: ['network-flow', 'vertex-cover'],
+      prerequisites: [],
+      nextTopics: [],
+      related: ['network-flow'],
       applications: ['job-assignment', 'kidney-exchange', 'marriage-problem'],
     },
     tags: ['graph-theory', 'combinatorics', 'optimization'],
@@ -152,9 +152,9 @@ export const graphTheoryAdvancedConcepts: MathConcept[] = [
     },
     latex: '\\text{MST: } \\min \\sum_{e \\in T} w(e), \\quad |E(T)| = |V| - 1',
     relations: {
-      prerequisites: ['tree', 'graph-algorithms'],
-      nextTopics: ['heavy-light-decomposition', 'centroid-decomposition'],
-      related: ['greedy-algorithm', 'dynamic-programming'],
+      prerequisites: ['trees'],
+      nextTopics: [],
+      related: ['optimization'],
       applications: ['network-design', 'clustering', 'phylogenetics'],
     },
     tags: ['graph-theory', 'algorithms', 'tree'],
@@ -175,9 +175,9 @@ export const graphTheoryAdvancedConcepts: MathConcept[] = [
     latex:
       'G_1 \\cong G_2 \\Leftrightarrow \\exists \\phi: V_1 \\to V_2 \\text{ bijective}, \\; \\forall u,v \\in V_1:\\; ((u,v) \\in E_1 \\Leftrightarrow (\\phi(u),\\phi(v)) \\in E_2)',
     relations: {
-      prerequisites: ['graph', 'bijection'],
-      nextTopics: ['weisfeiler-lehman', 'babai-algorithm'],
-      related: ['group-theory', 'complexity-theory'],
+      prerequisites: [],
+      nextTopics: [],
+      related: ['group-theory'],
       applications: ['chemical-structure', 'pattern-recognition'],
     },
     tags: ['graph-theory', 'complexity', 'algorithms'],

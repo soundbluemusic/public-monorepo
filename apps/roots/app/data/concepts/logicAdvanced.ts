@@ -17,9 +17,9 @@ export const logicAdvancedConcepts: MathConcept[] = [
     latex:
       '\\text{Con}(T) \\Rightarrow \\exists \\varphi: T \\nvdash \\varphi \\land T \\nvdash \\neg\\varphi',
     relations: {
-      prerequisites: ['first-order-logic', 'peano-arithmetic'],
-      nextTopics: ['proof-theory', 'recursion-theory'],
-      related: ['halting-problem', 'undecidability'],
+      prerequisites: [],
+      nextTopics: ['proof-theory'],
+      related: [],
       applications: ['foundations-of-mathematics', 'philosophy-of-math'],
     },
     tags: ['logic', 'foundations', 'incompleteness'],
@@ -40,9 +40,9 @@ export const logicAdvancedConcepts: MathConcept[] = [
     latex:
       'T \\models \\varphi \\Leftrightarrow T \\vdash \\varphi \\quad \\text{(first-order completeness)}',
     relations: {
-      prerequisites: ['first-order-logic', 'set-theory'],
-      nextTopics: ['stability-theory', 'categoricity'],
-      related: ['universal-algebra', 'ultraproducts'],
+      prerequisites: ['sets'],
+      nextTopics: [],
+      related: [],
       applications: ['algebraic-geometry', 'number-theory'],
     },
     tags: ['logic', 'model-theory', 'semantics'],
@@ -63,9 +63,9 @@ export const logicAdvancedConcepts: MathConcept[] = [
     latex:
       '\\frac{\\Gamma \\vdash A \\quad \\Delta, A \\vdash B}{\\Gamma, \\Delta \\vdash B} \\text{ (Cut)}',
     relations: {
-      prerequisites: ['first-order-logic', 'formal-systems'],
-      nextTopics: ['ordinal-analysis', 'reverse-mathematics'],
-      related: ['type-theory', 'constructive-mathematics'],
+      prerequisites: [],
+      nextTopics: [],
+      related: ['type-theory'],
       applications: ['automated-theorem-proving', 'program-verification'],
     },
     tags: ['logic', 'proof-theory', 'formal-methods'],
@@ -86,9 +86,9 @@ export const logicAdvancedConcepts: MathConcept[] = [
     latex:
       '\\text{HALT} = \\{\\langle M, w \\rangle : M \\text{ halts on } w\\} \\text{ is undecidable}',
     relations: {
-      prerequisites: ['turing-machine', 'formal-languages'],
-      nextTopics: ['complexity-theory', 'oracle-computation'],
-      related: ['godel-incompleteness', 'church-turing-thesis'],
+      prerequisites: [],
+      nextTopics: [],
+      related: ['godel-incompleteness'],
       applications: ['theoretical-computer-science', 'ai-limits'],
     },
     tags: ['logic', 'computability', 'turing'],
@@ -109,9 +109,9 @@ export const logicAdvancedConcepts: MathConcept[] = [
     latex:
       '\\Box\\varphi \\rightarrow \\varphi \\text{ (T)}, \\quad \\Box\\varphi \\rightarrow \\Box\\Box\\varphi \\text{ (4)}',
     relations: {
-      prerequisites: ['propositional-logic', 'first-order-logic'],
-      nextTopics: ['temporal-logic', 'epistemic-logic'],
-      related: ['kripke-frames', 'intuitionistic-logic'],
+      prerequisites: ['propositional-logic'],
+      nextTopics: [],
+      related: [],
       applications: ['program-verification', 'philosophy', 'linguistics'],
     },
     tags: ['logic', 'modal', 'possible-worlds'],
@@ -131,9 +131,9 @@ export const logicAdvancedConcepts: MathConcept[] = [
     },
     latex: '\\frac{\\Gamma, x:A \\vdash t:B}{\\Gamma \\vdash (\\lambda x.t) : A \\rightarrow B}',
     relations: {
-      prerequisites: ['lambda-calculus', 'first-order-logic'],
-      nextTopics: ['homotopy-type-theory', 'dependent-types'],
-      related: ['constructive-mathematics', 'category-theory'],
+      prerequisites: [],
+      nextTopics: [],
+      related: ['logic'],
       applications: ['proof-assistants', 'programming-languages'],
     },
     tags: ['logic', 'type-theory', 'curry-howard'],
@@ -153,9 +153,9 @@ export const logicAdvancedConcepts: MathConcept[] = [
     },
     latex: 'p \\Vdash \\varphi \\quad \\text{(p forces } \\varphi\\text{)}',
     relations: {
-      prerequisites: ['set-theory', 'model-theory'],
-      nextTopics: ['iterated-forcing', 'proper-forcing'],
-      related: ['independence-proofs'],
+      prerequisites: ['sets', 'model-theory'],
+      nextTopics: [],
+      related: [],
       applications: ['foundations-of-mathematics', 'infinite-combinatorics'],
     },
     tags: ['logic', 'set-theory', 'forcing'],
@@ -176,9 +176,9 @@ export const logicAdvancedConcepts: MathConcept[] = [
     latex:
       '\\Sigma^0_1 \\subset \\Sigma^0_2 \\subset \\cdots \\subset \\Sigma^1_1 \\subset \\Sigma^1_2 \\subset \\cdots',
     relations: {
-      prerequisites: ['set-theory', 'topology', 'measure-theory'],
-      nextTopics: ['determinacy', 'large-cardinals'],
-      related: ['computability-theory', 'polish-spaces'],
+      prerequisites: ['sets', 'topology', 'analysis'],
+      nextTopics: [],
+      related: ['computability-theory'],
       applications: ['analysis', 'dynamical-systems'],
     },
     tags: ['logic', 'set-theory', 'analysis'],

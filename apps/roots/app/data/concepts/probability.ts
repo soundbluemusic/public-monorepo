@@ -96,7 +96,7 @@ export const probabilityConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['fractions', 'ratios'],
       nextTopics: ['conditional-probability', 'expected-value'],
-      related: ['combinatorics'],
+      related: ['discrete'],
     },
     tags: ['확률', '기초', 'probability', 'basics'],
   },
@@ -171,7 +171,7 @@ export const probabilityConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['probability-basics'],
       nextTopics: ['bayes-theorem', 'independence'],
-      related: ['total-probability'],
+      related: [],
     },
     tags: ['조건부확률', '베이즈', 'conditional', 'probability'],
   },
@@ -254,8 +254,8 @@ export const probabilityConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['probability-basics'],
-      nextTopics: ['variance', 'law-of-large-numbers'],
-      related: ['weighted-average'],
+      nextTopics: ['variance'],
+      related: [],
     },
     tags: ['기댓값', '평균', 'expected value', 'mean'],
   },
@@ -331,7 +331,7 @@ export const probabilityConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['expected-value'],
       nextTopics: ['normal-distribution', 'central-limit-theorem'],
-      related: ['standard-score'],
+      related: [],
     },
     tags: ['분산', '표준편차', 'variance', 'standard deviation'],
   },
@@ -488,7 +488,7 @@ export const probabilityConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['probability-basics', 'combinations'],
       nextTopics: ['poisson-distribution', 'normal-distribution'],
-      related: ['bernoulli-trial'],
+      related: [],
     },
     tags: ['이항분포', '확률분포', 'binomial', 'distribution'],
   },
@@ -572,7 +572,7 @@ export const probabilityConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['normal-distribution', 'expected-value', 'variance'],
       nextTopics: ['hypothesis-testing', 'confidence-interval'],
-      related: ['law-of-large-numbers'],
+      related: [],
     },
     tags: ['중심극한정리', '정규분포', 'central limit theorem', 'CLT'],
   },
@@ -642,7 +642,7 @@ export const probabilityConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['probability-basics', 'exponential-function'],
-      nextTopics: ['exponential-distribution'],
+      nextTopics: [],
       related: ['binomial-distribution'],
     },
     tags: ['포아송', '분포', 'Poisson', 'distribution'],
@@ -710,7 +710,7 @@ export const probabilityConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['probability-basics'],
       nextTopics: ['conditional-probability'],
-      related: ['mutually-exclusive'],
+      related: [],
     },
     tags: ['독립', '사건', 'independent', 'events'],
   },
@@ -792,7 +792,7 @@ export const probabilityConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['conditional-probability'],
       nextTopics: ['bayesian-inference'],
-      related: ['total-probability'],
+      related: [],
     },
     tags: ['베이즈', '정리', 'Bayes', 'theorem'],
   },
@@ -944,7 +944,7 @@ export const probabilityConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['variance', 'expected-value'],
       nextTopics: ['regression'],
-      related: ['covariance'],
+      related: [],
     },
     tags: ['상관관계', '통계', 'correlation', 'statistics'],
   },
@@ -1024,8 +1024,8 @@ export const probabilityConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['correlation'],
-      nextTopics: ['multiple-regression'],
-      related: ['least-squares'],
+      nextTopics: [],
+      related: [],
     },
     tags: ['회귀', '분석', 'regression', 'analysis'],
   },

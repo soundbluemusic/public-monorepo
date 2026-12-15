@@ -80,9 +80,9 @@ export const numberTheoryConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['division', 'factors'],
-      nextTopics: ['fundamental-theorem-arithmetic', 'gcd-lcm'],
-      related: ['composite-numbers'],
+      prerequisites: [],
+      nextTopics: ['gcd-lcm'],
+      related: [],
     },
     tags: ['소수', '정수론', 'prime', 'number theory'],
   },
@@ -166,9 +166,9 @@ export const numberTheoryConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['division', 'prime-numbers'],
+      prerequisites: ['prime-numbers'],
       nextTopics: ['modular-arithmetic', 'diophantine-equations'],
-      related: ['euclidean-algorithm'],
+      related: [],
     },
     tags: ['최대공약수', '최소공배수', 'GCD', 'LCM'],
   },
@@ -249,7 +249,7 @@ export const numberTheoryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['modular-arithmetic', 'prime-numbers'],
-      nextTopics: ['eulers-theorem', 'rsa'],
+      nextTopics: [],
       related: ['chinese-remainder-theorem'],
     },
     tags: ['페르마', '소정리', 'Fermat', 'little theorem'],
@@ -334,9 +334,9 @@ export const numberTheoryConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['sequences'],
+      prerequisites: [],
       nextTopics: ['golden-ratio', 'recurrence-relations'],
-      related: ['lucas-numbers'],
+      related: [],
     },
     tags: ['피보나치', '수열', 'Fibonacci', 'sequence'],
   },
@@ -504,7 +504,7 @@ export const numberTheoryConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['division', 'integers'],
+      prerequisites: ['integers'],
       nextTopics: ['fermats-little-theorem', 'chinese-remainder-theorem'],
       related: ['gcd-lcm'],
     },
@@ -585,7 +585,7 @@ export const numberTheoryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['modular-arithmetic', 'gcd-lcm'],
-      nextTopics: ['eulers-theorem'],
+      nextTopics: [],
       related: ['fermats-little-theorem'],
     },
     tags: ['중국인나머지', '연립합동', 'CRT', 'Chinese remainder'],
@@ -688,7 +688,7 @@ export const numberTheoryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['gcd-lcm', 'prime-numbers'],
-      nextTopics: ['eulers-theorem', 'primitive-roots'],
+      nextTopics: [],
       related: ['fermats-little-theorem'],
     },
     tags: ['오일러', '피함수', 'totient', 'phi function'],
@@ -774,7 +774,7 @@ export const numberTheoryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['modular-arithmetic', 'fermats-little-theorem'],
-      nextTopics: ['quadratic-reciprocity'],
+      nextTopics: [],
       related: ['euler-totient'],
     },
     tags: ['이차잉여', '르장드르', 'quadratic residue', 'Legendre'],

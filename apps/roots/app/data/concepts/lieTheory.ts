@@ -17,9 +17,9 @@ export const lieTheoryConcepts: MathConcept[] = [
     latex:
       'G \\text{ is a Lie group if } \\mu: G \\times G \\to G, \\, \\iota: G \\to G \\text{ are smooth}',
     relations: {
-      prerequisites: ['group-theory', 'differentiable-manifold'],
+      prerequisites: ['group-theory'],
       nextTopics: ['lie-algebra', 'exponential-map-lie'],
-      related: ['matrix-groups', 'topological-groups'],
+      related: [],
       applications: ['physics', 'differential-equations', 'robotics'],
     },
     tags: ['lie-theory', 'group', 'manifold'],
@@ -40,8 +40,8 @@ export const lieTheoryConcepts: MathConcept[] = [
     latex: '\\mathfrak{g} = T_eG, \\quad [X,[Y,Z]] + [Y,[Z,X]] + [Z,[X,Y]] = 0',
     relations: {
       prerequisites: ['lie-group', 'vector-space'],
-      nextTopics: ['structure-constants', 'killing-form'],
-      related: ['bracket-operation', 'jacobi-identity'],
+      nextTopics: ['killing-form'],
+      related: [],
       applications: ['quantum-mechanics', 'particle-physics'],
     },
     tags: ['lie-theory', 'algebra', 'infinitesimal'],
@@ -63,8 +63,8 @@ export const lieTheoryConcepts: MathConcept[] = [
       '\\exp: \\mathfrak{g} \\to G, \\quad \\exp(X) = \\sum_{n=0}^{\\infty} \\frac{X^n}{n!} \\quad (\\text{matrix Lie group})',
     relations: {
       prerequisites: ['lie-group', 'lie-algebra'],
-      nextTopics: ['baker-campbell-hausdorff', 'one-parameter-subgroup'],
-      related: ['matrix-exponential', 'adjoint-representation'],
+      nextTopics: [],
+      related: ['adjoint-representation'],
       applications: ['quantum-mechanics', 'control-theory'],
     },
     tags: ['lie-theory', 'exponential', 'mapping'],
@@ -84,9 +84,9 @@ export const lieTheoryConcepts: MathConcept[] = [
     },
     latex: 'SO(n) = \\{A \\in GL(n,\\mathbb{R}) : A^TA = I, \\det A = 1\\}',
     relations: {
-      prerequisites: ['matrix', 'group-theory'],
-      nextTopics: ['lie-group', 'compact-lie-groups'],
-      related: ['rotation-group', 'unitary-group'],
+      prerequisites: ['group-theory'],
+      nextTopics: ['lie-group'],
+      related: [],
       applications: ['physics', 'computer-graphics', 'robotics'],
     },
     tags: ['lie-theory', 'matrix-group', 'classical'],
@@ -109,7 +109,7 @@ export const lieTheoryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['lie-group', 'lie-algebra', 'group-representation'],
       nextTopics: ['killing-form', 'root-system'],
-      related: ['conjugation', 'inner-automorphism'],
+      related: [],
       applications: ['gauge-theory', 'representation-theory'],
     },
     tags: ['lie-theory', 'representation', 'adjoint'],
@@ -130,8 +130,8 @@ export const lieTheoryConcepts: MathConcept[] = [
     latex: 'B(X,Y) = \\text{tr}(\\text{ad}_X \\circ \\text{ad}_Y)',
     relations: {
       prerequisites: ['lie-algebra', 'adjoint-representation'],
-      nextTopics: ['cartan-criterion', 'root-system'],
-      related: ['semisimple-lie-algebra', 'trace'],
+      nextTopics: ['root-system'],
+      related: ['semisimple-lie-algebra'],
       applications: ['classification', 'structure-theory'],
     },
     tags: ['lie-theory', 'bilinear-form', 'semisimple'],
@@ -152,9 +152,9 @@ export const lieTheoryConcepts: MathConcept[] = [
     latex:
       '\\Phi \\subset \\mathfrak{h}^*, \\quad \\alpha \\in \\Phi \\Rightarrow -\\alpha \\in \\Phi, \\quad \\langle \\alpha, \\beta^\\vee \\rangle \\in \\mathbb{Z}',
     relations: {
-      prerequisites: ['semisimple-lie-algebra', 'cartan-subalgebra'],
-      nextTopics: ['weyl-group', 'dynkin-diagram'],
-      related: ['simple-roots', 'cartan-matrix'],
+      prerequisites: ['semisimple-lie-algebra'],
+      nextTopics: [],
+      related: [],
       applications: ['representation-theory', 'algebraic-groups'],
     },
     tags: ['lie-theory', 'root', 'classification'],
@@ -175,9 +175,9 @@ export const lieTheoryConcepts: MathConcept[] = [
     latex:
       '\\mathfrak{g} = \\mathfrak{g}_1 \\oplus \\cdots \\oplus \\mathfrak{g}_k, \\quad \\mathfrak{g}_i \\text{ simple}',
     relations: {
-      prerequisites: ['lie-algebra', 'ideal'],
-      nextTopics: ['root-system', 'cartan-decomposition'],
-      related: ['simple-lie-algebra', 'radical'],
+      prerequisites: ['lie-algebra'],
+      nextTopics: ['root-system'],
+      related: [],
       applications: ['representation-theory', 'theoretical-physics'],
     },
     tags: ['lie-theory', 'semisimple', 'structure'],

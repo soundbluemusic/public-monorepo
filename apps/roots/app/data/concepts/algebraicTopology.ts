@@ -17,8 +17,8 @@ export const algebraicTopologyConcepts: MathConcept[] = [
     latex: '\\pi_1(X, x_0) = \\{[\\gamma] : \\gamma: [0,1] \\to X, \\gamma(0)=\\gamma(1)=x_0\\}',
     relations: {
       prerequisites: ['homotopy', 'group-theory'],
-      nextTopics: ['covering-space', 'higher-homotopy'],
-      related: ['path-connected', 'simply-connected'],
+      nextTopics: ['covering-space'],
+      related: [],
       applications: ['knot-theory', 'surface-classification'],
     },
     tags: ['topology', 'algebraic-topology', 'homotopy'],
@@ -39,8 +39,8 @@ export const algebraicTopologyConcepts: MathConcept[] = [
     latex: 'H_n(X) = \\ker \\partial_n / \\text{im } \\partial_{n+1} = Z_n / B_n',
     relations: {
       prerequisites: ['chain-complex', 'group-theory'],
-      nextTopics: ['cohomology', 'exact-sequence'],
-      related: ['euler-characteristic', 'betti-numbers'],
+      nextTopics: ['exact-sequence'],
+      related: ['euler-characteristic'],
       applications: ['data-analysis', 'image-processing', 'robotics'],
     },
     tags: ['topology', 'algebraic-topology', 'homology'],
@@ -61,9 +61,9 @@ export const algebraicTopologyConcepts: MathConcept[] = [
     latex:
       'H^n(X;K)\\cong\\operatorname{Hom}_K(H_n(X;K),K),\\quad \\smile:H^p(X;K)\\times H^q(X;K)\\to H^{p+q}(X;K)\\quad(K\\text{ a field})',
     relations: {
-      prerequisites: ['homology-group', 'dual-space'],
-      nextTopics: ['cup-product', 'de-rham-cohomology'],
-      related: ['poincare-duality', 'characteristic-classes'],
+      prerequisites: ['homology-group'],
+      nextTopics: [],
+      related: [],
       applications: ['algebraic-geometry', 'physics'],
     },
     tags: ['topology', 'algebraic-topology', 'cohomology'],
@@ -84,9 +84,9 @@ export const algebraicTopologyConcepts: MathConcept[] = [
     latex:
       '\\pi_n(X, x_0) = [(S^n, s_0), (X, x_0)], \\quad \\pi_n(S^n) \\cong \\mathbb{Z} \\quad (n\\geq 1)',
     relations: {
-      prerequisites: ['fundamental-group', 'spheres'],
-      nextTopics: ['fibration', 'exact-homotopy-sequence'],
-      related: ['whitehead-theorem', 'hurewicz-theorem'],
+      prerequisites: ['fundamental-group'],
+      nextTopics: [],
+      related: [],
       applications: ['obstruction-theory', 'stable-homotopy'],
     },
     tags: ['topology', 'algebraic-topology', 'homotopy'],
@@ -107,9 +107,9 @@ export const algebraicTopologyConcepts: MathConcept[] = [
     latex:
       'p: \\tilde{X} \\to X, \\quad p^{-1}(U) = \\bigsqcup_\\alpha V_\\alpha, \\quad p|_{V_\\alpha}: V_\\alpha \\xrightarrow{\\sim} U',
     relations: {
-      prerequisites: ['fundamental-group', 'continuous-function'],
-      nextTopics: ['deck-transformations', 'universal-cover'],
-      related: ['lifting-property', 'galois-correspondence'],
+      prerequisites: ['fundamental-group'],
+      nextTopics: [],
+      related: [],
       applications: ['riemann-surfaces', 'knot-theory'],
     },
     tags: ['topology', 'algebraic-topology', 'covering'],
@@ -129,9 +129,9 @@ export const algebraicTopologyConcepts: MathConcept[] = [
     },
     latex: '0 \\to A \\xrightarrow{f} B \\xrightarrow{g} C \\to 0, \\quad \\text{im } f = \\ker g',
     relations: {
-      prerequisites: ['group-homomorphism', 'kernel-image'],
-      nextTopics: ['snake-lemma', 'long-exact-sequence'],
-      related: ['split-exact', 'five-lemma'],
+      prerequisites: [],
+      nextTopics: [],
+      related: [],
       applications: ['homological-algebra', 'k-theory'],
     },
     tags: ['algebra', 'algebraic-topology', 'exact'],
@@ -152,9 +152,9 @@ export const algebraicTopologyConcepts: MathConcept[] = [
     latex:
       'X = X^0 \\subset X^1 \\subset X^2 \\subset \\cdots, \\quad X^n = X^{n-1} \\cup_\\phi \\bigsqcup_\\alpha D^n_\\alpha',
     relations: {
-      prerequisites: ['topology', 'cell'],
-      nextTopics: ['cellular-homology', 'whitehead-theorem'],
-      related: ['simplicial-complex', 'attaching-map'],
+      prerequisites: ['topology'],
+      nextTopics: [],
+      related: [],
       applications: ['homotopy-theory', 'classification'],
     },
     tags: ['topology', 'algebraic-topology', 'cell-complex'],
@@ -175,9 +175,9 @@ export const algebraicTopologyConcepts: MathConcept[] = [
     latex:
       '\\chi(X) = \\sum_{n\\geq 0} (-1)^n b_n, \\quad b_n=\\dim_{\\mathbb Q} H_n(X;\\mathbb Q) \\quad (X \\text{ finite CW})',
     relations: {
-      prerequisites: ['homology-group', 'betti-numbers'],
-      nextTopics: ['gauss-bonnet', 'lefschetz-fixed-point'],
-      related: ['genus', 'polyhedra'],
+      prerequisites: ['homology-group'],
+      nextTopics: [],
+      related: [],
       applications: ['surface-classification', 'graph-theory'],
     },
     tags: ['topology', 'invariant', 'euler'],

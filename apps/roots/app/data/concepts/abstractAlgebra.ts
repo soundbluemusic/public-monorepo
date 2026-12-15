@@ -105,9 +105,9 @@ export const abstractAlgebraConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['sets', 'binary-operations'],
+      prerequisites: ['sets'],
       nextTopics: ['rings', 'homomorphism'],
-      related: ['symmetry'],
+      related: [],
     },
     tags: ['군', '대칭', 'group', 'symmetry'],
   },
@@ -194,7 +194,7 @@ export const abstractAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['group-theory'],
-      nextTopics: ['fields', 'ideals'],
+      nextTopics: ['fields'],
       related: ['integers'],
     },
     tags: ['환', '대수구조', 'ring', 'algebraic structure'],
@@ -293,7 +293,7 @@ export const abstractAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['rings'],
-      nextTopics: ['galois-theory', 'field-extensions'],
+      nextTopics: [],
       related: ['vector-space'],
     },
     tags: ['체', '유한체', 'field', 'finite field'],
@@ -386,9 +386,9 @@ export const abstractAlgebraConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['group-theory', 'functions'],
-      nextTopics: ['isomorphism', 'kernel-image'],
-      related: ['category-theory'],
+      prerequisites: ['group-theory'],
+      nextTopics: ['isomorphism'],
+      related: ['logic'],
     },
     tags: ['준동형', '핵', 'homomorphism', 'kernel'],
   },
@@ -488,8 +488,8 @@ export const abstractAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['homomorphism'],
-      nextTopics: ['quotient-groups', 'galois-theory'],
-      related: ['bijection'],
+      nextTopics: [],
+      related: [],
     },
     tags: ['동형', '전단사', 'isomorphism', 'bijection'],
   },

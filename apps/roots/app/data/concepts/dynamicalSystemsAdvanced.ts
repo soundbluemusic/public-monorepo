@@ -18,8 +18,8 @@ export const dynamicalSystemsAdvancedConcepts: MathConcept[] = [
       '\\dot{x} = \\mu - x^2 \\quad \\text{(saddle-node)}, \\quad \\dot{z} = (\\mu + i)z - z|z|^2 \\quad \\text{(Hopf)}',
     relations: {
       prerequisites: ['differential-equations', 'fixed-points'],
-      nextTopics: ['chaos-theory', 'catastrophe-theory'],
-      related: ['stability-analysis', 'normal-forms'],
+      nextTopics: ['chaos-theory'],
+      related: [],
       applications: ['population-dynamics', 'climate-models', 'neuroscience'],
     },
     tags: ['dynamical-systems', 'bifurcation', 'qualitative'],
@@ -40,8 +40,8 @@ export const dynamicalSystemsAdvancedConcepts: MathConcept[] = [
     latex:
       "x_{n+1} = f(x_n)=rx_n(1-x_n), \\quad \\lambda = \\lim_{n\\to\\infty} \\frac{1}{n}\\sum_{i=0}^{n-1} \\ln|f'(x_i)|",
     relations: {
-      prerequisites: ['bifurcation-theory', 'iterated-maps'],
-      nextTopics: ['strange-attractors', 'fractal-dimension'],
+      prerequisites: ['bifurcation-theory'],
+      nextTopics: ['strange-attractors'],
       related: ['lyapunov-exponents', 'ergodic-theory'],
       applications: ['weather-prediction', 'cryptography', 'heart-dynamics'],
     },
@@ -63,9 +63,9 @@ export const dynamicalSystemsAdvancedConcepts: MathConcept[] = [
     latex:
       '\\lambda = \\lim_{t\\to\\infty} \\frac{1}{t} \\ln\\frac{|\\delta x(t)|}{|\\delta x(0)|}',
     relations: {
-      prerequisites: ['differential-equations', 'eigenvalue'],
-      nextTopics: ['chaos-theory', 'attractor-dimension'],
-      related: ['stability-analysis', 'oseledets-theorem'],
+      prerequisites: ['differential-equations'],
+      nextTopics: ['chaos-theory'],
+      related: [],
       applications: ['chaos-detection', 'predictability-analysis'],
     },
     tags: ['dynamical-systems', 'stability', 'chaos'],
@@ -85,9 +85,9 @@ export const dynamicalSystemsAdvancedConcepts: MathConcept[] = [
     },
     latex: '\\dot{x} = \\sigma(y-x), \\quad \\dot{y} = x(\\rho-z)-y, \\quad \\dot{z} = xy-\\beta z',
     relations: {
-      prerequisites: ['chaos-theory', 'fractal'],
-      nextTopics: ['fractal-dimension', 'hausdorff-dimension'],
-      related: ['lorenz-system', 'henon-map'],
+      prerequisites: ['chaos-theory', 'fractals'],
+      nextTopics: [],
+      related: [],
       applications: ['turbulence', 'electronic-circuits'],
     },
     tags: ['dynamical-systems', 'attractor', 'fractal'],
@@ -108,9 +108,9 @@ export const dynamicalSystemsAdvancedConcepts: MathConcept[] = [
     latex:
       '\\dot{q} = \\frac{\\partial H}{\\partial p}, \\quad \\dot{p} = -\\frac{\\partial H}{\\partial q}',
     relations: {
-      prerequisites: ['lagrangian-mechanics', 'symplectic-geometry'],
-      nextTopics: ['kam-theory', 'arnold-diffusion'],
-      related: ['canonical-transformations', 'poisson-brackets'],
+      prerequisites: ['geometry'],
+      nextTopics: [],
+      related: [],
       applications: ['celestial-mechanics', 'plasma-physics', 'molecular-dynamics'],
     },
     tags: ['dynamical-systems', 'hamiltonian', 'symplectic'],
@@ -131,9 +131,9 @@ export const dynamicalSystemsAdvancedConcepts: MathConcept[] = [
     latex:
       '\\lim_{n\\to\\infty} \\frac{1}{n}\\sum_{i=0}^{n-1} f(T^i x) = \\int f\\,d\\mu \\quad (f\\in L^1,\\; T \\text{ ergodic and probability-preserving},\\; \\mu\\text{-a.e. }x)',
     relations: {
-      prerequisites: ['measure-theory', 'dynamical-systems'],
-      nextTopics: ['mixing', 'entropy-dynamical'],
-      related: ['birkhoff-theorem', 'invariant-measure'],
+      prerequisites: ['analysis', 'dynamical-systems'],
+      nextTopics: [],
+      related: [],
       applications: ['statistical-mechanics', 'number-theory'],
     },
     tags: ['dynamical-systems', 'ergodic', 'measure-theory'],
@@ -153,9 +153,9 @@ export const dynamicalSystemsAdvancedConcepts: MathConcept[] = [
     },
     latex: 'T_0W^c=E^c,\\quad E^c=\\bigoplus_{\\operatorname{Re}\\lambda=0}E_\\lambda',
     relations: {
-      prerequisites: ['stable-manifold', 'eigenvalue'],
-      nextTopics: ['normal-forms', 'bifurcation-theory'],
-      related: ['invariant-manifolds', 'reduction-principle'],
+      prerequisites: [],
+      nextTopics: ['bifurcation-theory'],
+      related: [],
       applications: ['bifurcation-analysis', 'control-theory'],
     },
     tags: ['dynamical-systems', 'manifold', 'bifurcation'],
@@ -175,9 +175,9 @@ export const dynamicalSystemsAdvancedConcepts: MathConcept[] = [
     },
     latex: 'P: \\Sigma \\to \\Sigma, \\quad P(x) = \\phi_{\\tau(x)}(x)',
     relations: {
-      prerequisites: ['differential-equations', 'periodic-orbits'],
-      nextTopics: ['floquet-theory', 'chaos-theory'],
-      related: ['section-surface', 'return-map'],
+      prerequisites: ['differential-equations'],
+      nextTopics: ['chaos-theory'],
+      related: [],
       applications: ['celestial-mechanics', 'circuit-analysis'],
     },
     tags: ['dynamical-systems', 'discrete', 'periodic'],

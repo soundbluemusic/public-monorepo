@@ -1,6 +1,7 @@
 ---
 import katex from 'katex';
-import { conceptsById, getConceptById } from '../../../app/data/concepts';
+import { getConceptById } from '../../../app/data/concepts';
+import { resolveRelation } from '../../../app/data/relations';
 import { difficultyLabels } from '../../../app/data/types';
 import { fieldParents, fields } from '../../../app/data/fields';
 import AppShell from '../AppShell.astro';
@@ -39,10 +40,10 @@ const renderLatex = (latex: string, displayMode = false): string => {
   }
 };
 
-const getConceptName = (id: string): string => {
-  const c = conceptsById.get(id);
-  if (!c) return id;
-  return isKo ? c.name.ko : c.name.en;
+const relationName = (id: string): string => {
+  const link = resolveRelation(id);
+  if (!link) return id;
+  return isKo ? link.name.ko : link.name.en;
 };
 
 const canonical = `${baseUrl}${prefix}/concept/${conceptId}`;
@@ -231,15 +232,13 @@ const canonical = `${baseUrl}${prefix}/concept/${conceptId}`;
               <ul class="space-y-1">
                 {concept.relations.prerequisites.map((id) => (
                   <li>
-                    {conceptsById.has(id) ? (
+                    {resolveRelation(id) && (
                       <a
-                        href={`${prefix}/concept/${id}`}
+                        href={`${prefix}${resolveRelation(id)?.path}`}
                         class="text-sm text-(--accent-primary) hover:underline"
                       >
-                        {getConceptName(id)}
+                        {relationName(id)}
                       </a>
-                    ) : (
-                      <span class="text-sm text-(--text-secondary)">{getConceptName(id)}</span>
                     )}
                   </li>
                 ))}
@@ -254,15 +253,13 @@ const canonical = `${baseUrl}${prefix}/concept/${conceptId}`;
               <ul class="space-y-1">
                 {concept.relations.nextTopics.map((id) => (
                   <li>
-                    {conceptsById.has(id) ? (
+                    {resolveRelation(id) && (
                       <a
-                        href={`${prefix}/concept/${id}`}
+                        href={`${prefix}${resolveRelation(id)?.path}`}
                         class="text-sm text-(--accent-primary) hover:underline"
                       >
-                        {getConceptName(id)}
+                        {relationName(id)}
                       </a>
-                    ) : (
-                      <span class="text-sm text-(--text-secondary)">{getConceptName(id)}</span>
                     )}
                   </li>
                 ))}
@@ -277,15 +274,13 @@ const canonical = `${baseUrl}${prefix}/concept/${conceptId}`;
               <ul class="space-y-1">
                 {concept.relations.related.slice(0, 6).map((id) => (
                   <li>
-                    {conceptsById.has(id) ? (
+                    {resolveRelation(id) && (
                       <a
-                        href={`${prefix}/concept/${id}`}
+                        href={`${prefix}${resolveRelation(id)?.path}`}
                         class="text-sm text-(--accent-primary) hover:underline"
                       >
-                        {getConceptName(id)}
+                        {relationName(id)}
                       </a>
-                    ) : (
-                      <span class="text-sm text-(--text-secondary)">{getConceptName(id)}</span>
                     )}
                   </li>
                 ))}

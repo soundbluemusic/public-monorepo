@@ -161,7 +161,7 @@ export const trigonometryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['sine-cosine'],
       nextTopics: ['inverse-trig', 'trig-identities'],
-      related: ['cotangent', 'secant'],
+      related: [],
     },
     tags: ['삼각함수', '탄젠트', 'trigonometry', 'tangent'],
   },
@@ -300,7 +300,7 @@ export const trigonometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['circle-basics'],
-      nextTopics: ['unit-circle', 'trig-functions'],
+      nextTopics: ['unit-circle'],
       related: ['pi-constant'],
     },
     tags: ['라디안', '각도', 'radians', 'angle'],
@@ -383,8 +383,8 @@ export const trigonometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['sine-cosine', 'tangent'],
-      nextTopics: ['inverse-trig', 'trig-equations'],
-      related: ['euler-formula'],
+      nextTopics: ['inverse-trig'],
+      related: [],
     },
     tags: ['항등식', '삼각함수', 'identities', 'trigonometry'],
   },
@@ -469,8 +469,8 @@ export const trigonometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['sine-cosine', 'tangent'],
-      nextTopics: ['trig-equations'],
-      related: ['inverse-function'],
+      nextTopics: [],
+      related: [],
     },
     tags: ['역삼각함수', '아크사인', 'inverse trig', 'arcsine'],
   },
@@ -528,7 +528,7 @@ export const trigonometryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['sine-cosine', 'triangle-basics'],
       nextTopics: ['law-of-cosines'],
-      related: ['circumcircle'],
+      related: [],
     },
     tags: ['사인법칙', '삼각형', 'law of sines', 'triangle'],
   },
@@ -604,7 +604,7 @@ export const trigonometryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['pythagorean-theorem', 'sine-cosine'],
       nextTopics: ['law-of-sines'],
-      related: ['herons-formula'],
+      related: [],
     },
     tags: ['코사인법칙', '삼각형', 'law of cosines', 'triangle'],
   },
@@ -708,7 +708,7 @@ export const trigonometryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['exponential-function', 'sine-cosine'],
       nextTopics: ['inverse-hyperbolic'],
-      related: ['euler-formula'],
+      related: [],
       applications: ['applied-physics', 'applied-cs'],
     },
     tags: ['쌍곡선함수', 'sinh', 'cosh', 'tanh', 'hyperbolic'],

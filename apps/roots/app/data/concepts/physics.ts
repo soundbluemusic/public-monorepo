@@ -90,8 +90,8 @@ export const physicsConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['derivative', 'integral'],
-      nextTopics: ['dynamics', 'projectile-motion'],
+      prerequisites: ['derivative'],
+      nextTopics: ['dynamics'],
       related: ['differential-equations'],
     },
     tags: ['운동학', '역학', 'kinematics', 'motion'],
@@ -291,8 +291,8 @@ export const physicsConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['nabla-operator', 'vector-calculus', 'partial-derivative'],
-      nextTopics: ['electromagnetic-waves', 'special-relativity'],
+      prerequisites: ['nabla-operator', 'partial-derivative'],
+      nextTopics: [],
       related: ['wave-equation', 'stokes-theorem'],
     },
     tags: ['맥스웰', '전자기학', 'Maxwell', 'electromagnetism'],
@@ -387,8 +387,8 @@ export const physicsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['complex-numbers', 'partial-differential-equation', 'linear-algebra'],
-      nextTopics: ['quantum-harmonic-oscillator', 'hydrogen-atom'],
-      related: ['wave-equation', 'heisenberg-uncertainty'],
+      nextTopics: [],
+      related: ['wave-equation'],
     },
     tags: ['슈뢰딩거', '양자역학', 'Schrödinger', 'quantum'],
   },
@@ -496,8 +496,8 @@ export const physicsConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['kinematics', 'lorentz-transformation'],
-      nextTopics: ['general-relativity', 'four-vectors'],
+      prerequisites: ['kinematics'],
+      nextTopics: [],
       related: ['maxwell-equations'],
     },
     tags: ['상대성', '로렌츠', 'relativity', 'Einstein'],
@@ -591,7 +591,7 @@ export const physicsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['kinematics', 'derivative'],
-      nextTopics: ['work-energy', 'momentum'],
+      nextTopics: [],
       related: ['differential-equations'],
     },
     tags: ['뉴턴', '역학', 'Newton', 'mechanics'],

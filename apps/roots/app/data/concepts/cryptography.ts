@@ -36,7 +36,7 @@ export const cryptographyConcepts: MathConcept[] = [
     },
     latex: 'c \\equiv m^e \\pmod{n}',
     relations: {
-      prerequisites: ['modular-arithmetic', 'prime-numbers', 'eulers-totient'],
+      prerequisites: ['modular-arithmetic', 'prime-numbers'],
       nextTopics: ['elliptic-curve-crypto'],
       related: ['diffie-hellman'],
       applications: ['secure-communication', 'authentication'],
@@ -77,7 +77,7 @@ export const cryptographyConcepts: MathConcept[] = [
     latex: 'y^2 = x^3 + ax + b',
     relations: {
       prerequisites: ['group-theory', 'modular-arithmetic'],
-      nextTopics: ['ecdsa', 'ecdh'],
+      nextTopics: [],
       related: ['rsa-algorithm'],
       applications: ['cryptocurrency', 'secure-messaging'],
     },
@@ -119,7 +119,7 @@ export const cryptographyConcepts: MathConcept[] = [
     },
     latex: 'K = g^{ab} \\mod p',
     relations: {
-      prerequisites: ['modular-arithmetic', 'discrete-log'],
+      prerequisites: ['modular-arithmetic'],
       nextTopics: ['elliptic-curve-crypto'],
       related: ['rsa-algorithm'],
       applications: ['secure-communication'],
@@ -151,9 +151,9 @@ export const cryptographyConcepts: MathConcept[] = [
     },
     latex: 'C = E_K(P)',
     relations: {
-      prerequisites: ['binary-representation', 'galois-field'],
-      nextTopics: ['block-cipher-modes'],
-      related: ['des-encryption'],
+      prerequisites: ['binary-representation'],
+      nextTopics: [],
+      related: [],
       applications: ['data-security'],
     },
     tags: ['AES', '대칭키', 'symmetric', 'block-cipher'],
@@ -200,7 +200,7 @@ export const cryptographyConcepts: MathConcept[] = [
     latex: 'H: \\{0,1\\}^* \\rightarrow \\{0,1\\}^n',
     relations: {
       prerequisites: ['binary-representation'],
-      nextTopics: ['digital-signature', 'merkle-tree'],
+      nextTopics: ['digital-signature'],
       related: ['hashing-math'],
       applications: ['blockchain', 'authentication'],
     },
@@ -280,8 +280,8 @@ export const cryptographyConcepts: MathConcept[] = [
     },
     latex: '\\text{ZKP}: (P, V) \\rightarrow \\{\\text{accept}, \\text{reject}\\}',
     relations: {
-      prerequisites: ['probability', 'computational-complexity'],
-      nextTopics: ['zksnark', 'zkstark'],
+      prerequisites: ['probability'],
+      nextTopics: [],
       related: ['digital-signature'],
       applications: ['blockchain', 'privacy'],
     },
@@ -320,9 +320,9 @@ export const cryptographyConcepts: MathConcept[] = [
     },
     latex: 'a \\equiv b \\pmod{n}',
     relations: {
-      prerequisites: ['division-algorithm'],
+      prerequisites: [],
       nextTopics: ['rsa-algorithm', 'chinese-remainder-theorem'],
-      related: ['eulers-totient'],
+      related: [],
       applications: ['cryptography', 'computer-science'],
     },
     tags: ['모듈러', 'mod', 'modular', 'remainder'],

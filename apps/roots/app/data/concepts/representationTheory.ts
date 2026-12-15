@@ -29,7 +29,7 @@ export const representationTheoryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['group-theory', 'linear-algebra'],
       nextTopics: ['irreducible-representation', 'character-theory'],
-      related: ['module-theory'],
+      related: [],
       applications: ['physics', 'chemistry'],
     },
     tags: ['표현', 'representation', '군', 'group'],
@@ -69,7 +69,7 @@ export const representationTheoryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['group-representation'],
       nextTopics: ['character-theory'],
-      related: ['simple-module'],
+      related: [],
       applications: ['quantum-mechanics', 'particle-physics'],
     },
     tags: ['기약', 'irreducible', '단순', 'simple'],
@@ -109,9 +109,9 @@ export const representationTheoryConcepts: MathConcept[] = [
     },
     latex: '\\chi_V(g) = \\text{tr}(\\rho(g))',
     relations: {
-      prerequisites: ['group-representation', 'trace'],
+      prerequisites: ['group-representation'],
       nextTopics: ['induced-representation'],
-      related: ['harmonic-analysis'],
+      related: ['analysis'],
       applications: ['chemistry', 'physics'],
     },
     tags: ['지표', 'character', 'trace', '대각합'],
@@ -150,9 +150,9 @@ export const representationTheoryConcepts: MathConcept[] = [
     },
     latex: '\\dim V_\\lambda = \\frac{n!}{\\prod_{\\text{boxes}} \\text{hook length}}',
     relations: {
-      prerequisites: ['symmetric-group', 'partition-theory'],
-      nextTopics: ['schur-functions'],
-      related: ['combinatorics'],
+      prerequisites: ['partition-theory'],
+      nextTopics: [],
+      related: ['discrete'],
       applications: ['algebraic-combinatorics'],
     },
     tags: ['영타블로', 'Young', 'tableau', 'symmetric'],
@@ -183,7 +183,7 @@ export const representationTheoryConcepts: MathConcept[] = [
     latex: '\\rho([X,Y]) = [\\rho(X), \\rho(Y)]',
     relations: {
       prerequisites: ['lie-groups', 'linear-algebra'],
-      nextTopics: ['root-systems', 'weyl-group'],
+      nextTopics: ['root-systems'],
       related: ['group-representation'],
       applications: ['physics', 'geometry'],
     },
@@ -224,8 +224,8 @@ export const representationTheoryConcepts: MathConcept[] = [
       's_\\alpha(\\beta) = \\beta - \\frac{2\\langle\\alpha,\\beta\\rangle}{\\langle\\alpha,\\alpha\\rangle}\\alpha',
     relations: {
       prerequisites: ['lie-algebra-representation', 'linear-algebra'],
-      nextTopics: ['weyl-group', 'highest-weight'],
-      related: ['cartan-subalgebra'],
+      nextTopics: [],
+      related: [],
       applications: ['classification', 'physics'],
     },
     tags: ['근계', 'root', 'Dynkin', 'Cartan'],
@@ -266,7 +266,7 @@ export const representationTheoryConcepts: MathConcept[] = [
     latex: '\\chi_{V \\otimes W}(g) = \\chi_V(g) \\chi_W(g)',
     relations: {
       prerequisites: ['group-representation', 'tensor-product'],
-      nextTopics: ['clebsch-gordan'],
+      nextTopics: [],
       related: ['character-theory'],
       applications: ['quantum-physics'],
     },
@@ -306,8 +306,8 @@ export const representationTheoryConcepts: MathConcept[] = [
     latex: '\\text{Ind}_H^G V = \\mathbb{C}[G] \\otimes_{\\mathbb{C}[H]} V',
     relations: {
       prerequisites: ['group-representation', 'tensor-product'],
-      nextTopics: ['mackey-theory'],
-      related: ['restriction'],
+      nextTopics: [],
+      related: [],
       applications: ['number-theory', 'physics'],
     },
     tags: ['유도', 'induced', 'Frobenius', 'induction'],
