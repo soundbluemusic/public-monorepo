@@ -77,7 +77,7 @@ export const foundationsConcepts: MathConcept[] = [
     relations: {
       prerequisites: [],
       nextTopics: ['integers', 'arithmetic-operations'],
-      related: ['whole-numbers', 'counting'],
+      related: [],
       applications: ['applied-daily-life'],
     },
     tags: ['number', 'fundamental', 'counting', 'elementary'],
@@ -151,7 +151,7 @@ export const foundationsConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['natural-numbers'],
       nextTopics: ['rational-numbers', 'arithmetic-operations'],
-      related: ['number-line'],
+      related: [],
       applications: ['applied-daily-life', 'applied-finance'],
     },
     tags: ['number', 'fundamental', 'integer', 'elementary'],
@@ -323,7 +323,7 @@ export const foundationsConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['rational-numbers', 'square-roots'],
       nextTopics: ['real-numbers'],
-      related: ['pi', 'euler-number'],
+      related: [],
       applications: ['applied-physics'],
     },
     tags: ['number', 'fundamental', 'irrational', 'intermediate'],
@@ -405,7 +405,7 @@ export const foundationsConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['rational-numbers', 'irrational-numbers'],
       nextTopics: ['complex-numbers'],
-      related: ['number-line', 'intervals'],
+      related: [],
       applications: ['applied-physics', 'applied-engineering'],
     },
     tags: ['number', 'fundamental', 'real', 'intermediate'],
@@ -499,7 +499,7 @@ export const foundationsConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['natural-numbers'],
       nextTopics: ['exponents', 'fractions'],
-      related: ['order-of-operations'],
+      related: [],
       applications: ['applied-daily-life', 'applied-cs'],
     },
     tags: ['operation', 'fundamental', 'arithmetic', 'elementary'],
@@ -613,8 +613,8 @@ export const foundationsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['arithmetic-operations'],
-      nextTopics: ['square-roots', 'logarithms'],
-      related: ['scientific-notation'],
+      nextTopics: ['square-roots', 'logarithm'],
+      related: [],
       applications: ['applied-finance', 'applied-cs'],
     },
     tags: ['operation', 'fundamental', 'exponent', 'elementary'],
@@ -712,7 +712,7 @@ export const foundationsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['exponents'],
-      nextTopics: ['irrational-numbers', 'nth-roots'],
+      nextTopics: ['irrational-numbers'],
       related: ['pythagorean-theorem'],
       applications: ['applied-physics'],
     },
@@ -787,7 +787,7 @@ export const foundationsConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['natural-numbers'],
       nextTopics: ['gcd-lcm', 'prime-factorization'],
-      related: ['divisibility'],
+      related: [],
       applications: ['applied-cs', 'cryptographic-number-theory'],
     },
     tags: ['number', 'fundamental', 'prime', 'elementary'],
@@ -872,7 +872,7 @@ export const foundationsConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['prime-numbers'],
       nextTopics: ['modular-arithmetic'],
-      related: ['divisibility', 'fractions'],
+      related: ['fractions'],
       applications: ['applied-cs', 'cryptographic-number-theory'],
     },
     tags: ['number', 'fundamental', 'gcd', 'lcm', 'elementary'],
@@ -1158,7 +1158,7 @@ export const foundationsConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['fractions', 'decimals'],
       nextTopics: ['ratios', 'proportions'],
-      related: ['statistics-basics'],
+      related: ['probability'],
       applications: ['applied-finance', 'applied-daily-life'],
     },
     tags: ['number', 'fundamental', 'percentage', 'elementary'],
@@ -1326,7 +1326,7 @@ export const foundationsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['ratios'],
-      nextTopics: ['linear-equations', 'similar-triangles'],
+      nextTopics: ['linear-equation', 'similar-triangles'],
       related: ['percentages'],
       applications: ['applied-physics', 'applied-daily-life'],
     },
@@ -1543,7 +1543,7 @@ export const foundationsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['binary', 'octal'],
-      nextTopics: ['color-theory'],
+      nextTopics: [],
       related: ['exponents'],
       applications: ['applied-cs', 'applied-art'],
     },
@@ -1650,8 +1650,8 @@ export const foundationsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['real-numbers', 'square-roots'],
-      nextTopics: ['complex-analysis', 'polar-form'],
-      related: ['imaginary-unit', 'euler-formula'],
+      nextTopics: ['analysis'],
+      related: ['imaginary-unit'],
       applications: ['applied-physics', 'applied-engineering', 'applied-cs'],
     },
     tags: ['number', 'complex', 'imaginary', 'advanced'],

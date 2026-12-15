@@ -98,9 +98,9 @@ export const complexAnalysisConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['complex-numbers', 'functions'],
+      prerequisites: ['complex-numbers'],
       nextTopics: ['cauchy-riemann', 'analytic-functions'],
-      related: ['euler-formula'],
+      related: [],
     },
     tags: ['복소함수', '오일러', 'complex function', 'Euler'],
   },
@@ -198,7 +198,7 @@ export const complexAnalysisConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['complex-functions', 'partial-derivative'],
-      nextTopics: ['analytic-functions', 'harmonic-functions'],
+      nextTopics: ['analytic-functions'],
       related: ['laplace-equation'],
     },
     tags: ['코시리만', '해석적', 'Cauchy-Riemann', 'analytic'],
@@ -278,8 +278,8 @@ export const complexAnalysisConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['cauchy-riemann', 'taylor-series'],
-      nextTopics: ['residue-theorem', 'laurent-series'],
-      related: ['power-series'],
+      nextTopics: ['residue-theorem'],
+      related: [],
     },
     tags: ['해석함수', '정칙함수', 'analytic', 'holomorphic'],
   },
@@ -378,9 +378,9 @@ export const complexAnalysisConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['analytic-functions', 'laurent-series'],
-      nextTopics: ['argument-principle'],
-      related: ['contour-integration'],
+      prerequisites: ['analytic-functions'],
+      nextTopics: [],
+      related: [],
     },
     tags: ['유수', '복소적분', 'residue', 'contour integral'],
   },
@@ -487,7 +487,7 @@ export const complexAnalysisConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['analytic-functions', 'cauchy-riemann'],
-      nextTopics: ['riemann-surfaces'],
+      nextTopics: [],
       related: ['geometry'],
     },
     tags: ['등각사상', '뫼비우스', 'conformal', 'Möbius'],

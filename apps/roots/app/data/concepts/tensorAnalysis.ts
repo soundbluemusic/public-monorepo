@@ -19,7 +19,7 @@ export const tensorAnalysisConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['vector-space', 'linear-transformation'],
       nextTopics: ['tensor-product', 'covariant-derivative'],
-      related: ['multilinear-algebra', 'dual-space'],
+      related: [],
       applications: ['general-relativity', 'continuum-mechanics', 'machine-learning'],
     },
     tags: ['tensor', 'multilinear', 'algebra'],
@@ -39,9 +39,9 @@ export const tensorAnalysisConcepts: MathConcept[] = [
     },
     latex: 'V \\otimes W = \\text{span}\\{v \\otimes w : v \\in V, w \\in W\\}',
     relations: {
-      prerequisites: ['vector-space', 'bilinear-map'],
-      nextTopics: ['tensor-definition', 'exterior-algebra'],
-      related: ['kronecker-product', 'universal-property'],
+      prerequisites: ['vector-space'],
+      nextTopics: ['tensor-definition'],
+      related: [],
       applications: ['quantum-mechanics', 'multilinear-algebra'],
     },
     tags: ['tensor', 'algebra', 'product'],
@@ -62,9 +62,9 @@ export const tensorAnalysisConcepts: MathConcept[] = [
     latex:
       "T'^{i} = \\frac{\\partial x'^i}{\\partial x^j}T^j, \\quad T'_i = \\frac{\\partial x^j}{\\partial x'^i}T_j",
     relations: {
-      prerequisites: ['coordinate-transformation', 'basis'],
+      prerequisites: [],
       nextTopics: ['metric-tensor', 'christoffel-symbols'],
-      related: ['index-notation', 'einstein-summation'],
+      related: [],
       applications: ['differential-geometry', 'physics'],
     },
     tags: ['tensor', 'transformation', 'coordinates'],
@@ -84,9 +84,9 @@ export const tensorAnalysisConcepts: MathConcept[] = [
     },
     latex: 'ds^2 = g_{ij}dx^i dx^j, \\quad T^i = g^{ij}T_j',
     relations: {
-      prerequisites: ['tensor-definition', 'inner-product'],
-      nextTopics: ['christoffel-symbols', 'riemann-curvature'],
-      related: ['riemannian-manifold', 'pseudo-riemannian'],
+      prerequisites: ['tensor-definition'],
+      nextTopics: ['christoffel-symbols'],
+      related: [],
       applications: ['general-relativity', 'differential-geometry'],
     },
     tags: ['tensor', 'metric', 'geometry'],
@@ -109,7 +109,7 @@ export const tensorAnalysisConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['metric-tensor', 'partial-derivative'],
       nextTopics: ['covariant-derivative', 'geodesic'],
-      related: ['connection', 'parallel-transport'],
+      related: [],
       applications: ['general-relativity', 'geodesy'],
     },
     tags: ['tensor', 'connection', 'differential-geometry'],
@@ -130,8 +130,8 @@ export const tensorAnalysisConcepts: MathConcept[] = [
     latex: '\\nabla_i T^j_k = \\partial_i T^j_k + \\Gamma^j_{il}T^l_k - \\Gamma^l_{ik}T^j_l',
     relations: {
       prerequisites: ['christoffel-symbols', 'tensor-definition'],
-      nextTopics: ['riemann-curvature', 'geodesic-deviation'],
-      related: ['lie-derivative', 'exterior-derivative'],
+      nextTopics: [],
+      related: [],
       applications: ['general-relativity', 'gauge-theory'],
     },
     tags: ['tensor', 'derivative', 'connection'],
@@ -153,8 +153,8 @@ export const tensorAnalysisConcepts: MathConcept[] = [
       'R^\\rho_{\\sigma\\mu\\nu} = \\partial_\\mu\\Gamma^\\rho_{\\nu\\sigma} - \\partial_\\nu\\Gamma^\\rho_{\\mu\\sigma} + \\Gamma^\\rho_{\\mu\\lambda}\\Gamma^\\lambda_{\\nu\\sigma} - \\Gamma^\\rho_{\\nu\\lambda}\\Gamma^\\lambda_{\\mu\\sigma}',
     relations: {
       prerequisites: ['christoffel-symbols', 'covariant-derivative'],
-      nextTopics: ['ricci-tensor', 'einstein-field-equations'],
-      related: ['sectional-curvature', 'bianchi-identities'],
+      nextTopics: ['ricci-tensor'],
+      related: [],
       applications: ['general-relativity', 'differential-geometry'],
     },
     tags: ['tensor', 'curvature', 'riemannian'],
@@ -175,8 +175,8 @@ export const tensorAnalysisConcepts: MathConcept[] = [
     latex: 'R_{\\mu\\nu} = R^\\rho_{\\mu\\rho\\nu}, \\quad R = g^{\\mu\\nu}R_{\\mu\\nu}',
     relations: {
       prerequisites: ['riemann-curvature-tensor', 'metric-tensor'],
-      nextTopics: ['einstein-tensor', 'scalar-curvature'],
-      related: ['ricci-flow', 'einstein-manifold'],
+      nextTopics: [],
+      related: [],
       applications: ['general-relativity', 'geometric-analysis'],
     },
     tags: ['tensor', 'curvature', 'relativity'],

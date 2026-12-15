@@ -150,8 +150,8 @@ export const algebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['variables', 'exponents'],
-      nextTopics: ['factoring', 'polynomial-division'],
-      related: ['monomial', 'binomial'],
+      nextTopics: ['factoring'],
+      related: [],
       applications: ['applied-physics', 'applied-economics'],
     },
     tags: ['algebra', 'polynomial', 'fundamental'],
@@ -228,7 +228,7 @@ export const algebraConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['variables', 'arithmetic-operations'],
       nextTopics: ['quadratic-equation', 'system-of-equations'],
-      related: ['linear-function'],
+      related: [],
       applications: ['applied-daily-life'],
     },
     tags: ['algebra', 'equation', 'linear', 'elementary'],
@@ -354,7 +354,7 @@ export const algebraConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['polynomial'],
       nextTopics: ['quadratic-equation'],
-      related: ['expanding', 'gcf'],
+      related: [],
       applications: [],
     },
     tags: ['algebra', 'polynomial', 'factoring', 'fundamental'],
@@ -466,8 +466,8 @@ export const algebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['linear-equation', 'square-roots', 'factoring'],
-      nextTopics: ['polynomial-equation', 'quadratic-function'],
-      related: ['completing-the-square'],
+      nextTopics: ['polynomial'],
+      related: [],
       applications: ['applied-physics', 'applied-economics'],
     },
     tags: ['algebra', 'equation', 'quadratic', 'fundamental'],
@@ -560,8 +560,8 @@ export const algebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['linear-equation'],
-      nextTopics: ['quadratic-inequality', 'system-of-inequalities'],
-      related: ['absolute-value'],
+      nextTopics: [],
+      related: [],
       applications: ['linear-programming'],
     },
     tags: ['algebra', 'inequality', 'fundamental'],
@@ -640,8 +640,8 @@ export const algebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['linear-equation'],
-      nextTopics: ['matrix-methods', 'three-variable-systems'],
-      related: ['matrices'],
+      nextTopics: [],
+      related: ['linear-algebra'],
       applications: ['applied-physics', 'applied-economics'],
     },
     tags: ['algebra', 'system', 'equations', 'fundamental'],
@@ -735,7 +735,7 @@ export const algebraConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['exponents'],
       nextTopics: ['logarithm'],
-      related: ['euler-number'],
+      related: [],
       applications: ['applied-finance', 'applied-biology'],
     },
     tags: ['algebra', 'function', 'exponential', 'advanced'],
@@ -849,8 +849,8 @@ export const algebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['exponential-function'],
-      nextTopics: ['natural-logarithm', 'logarithmic-equations'],
-      related: ['euler-number'],
+      nextTopics: [],
+      related: [],
       applications: ['applied-cs', 'applied-physics'],
     },
     tags: ['algebra', 'function', 'logarithm', 'advanced'],
@@ -945,7 +945,7 @@ export const algebraConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['variables'],
       nextTopics: ['geometric-sequence', 'series'],
-      related: ['linear-function'],
+      related: [],
       applications: ['applied-finance', 'applied-physics'],
     },
     tags: ['algebra', 'sequence', 'arithmetic'],
@@ -1043,7 +1043,7 @@ export const algebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['arithmetic-sequence', 'exponents'],
-      nextTopics: ['series', 'limits-continuity'],
+      nextTopics: ['series', 'analysis'],
       related: ['exponential-function'],
       applications: ['applied-finance', 'applied-cs'],
     },
@@ -1138,8 +1138,8 @@ export const algebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['arithmetic-sequence', 'geometric-sequence'],
-      nextTopics: ['convergence', 'taylor-series'],
-      related: ['limits-continuity'],
+      nextTopics: ['taylor-series'],
+      related: ['analysis'],
       applications: ['applied-physics', 'applied-cs'],
     },
     tags: ['algebra', 'series', 'summation', 'advanced'],

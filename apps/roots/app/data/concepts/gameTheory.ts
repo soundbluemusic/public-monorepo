@@ -32,8 +32,8 @@ export const gameTheoryConcepts: MathConcept[] = [
     },
     latex: 'u_i(s^*_i, s^*_{-i}) \\geq u_i(s_i, s^*_{-i})',
     relations: {
-      prerequisites: ['game-theory-basics'],
-      nextTopics: ['mixed-strategy', 'subgame-perfect'],
+      prerequisites: [],
+      nextTopics: ['mixed-strategy'],
       related: ['pareto-efficiency'],
       applications: ['economics', 'strategy'],
     },
@@ -72,8 +72,8 @@ export const gameTheoryConcepts: MathConcept[] = [
     latex: '\\begin{pmatrix} R,R & S,T \\\\ T,S & P,P \\end{pmatrix}',
     relations: {
       prerequisites: [],
-      nextTopics: ['nash-equilibrium', 'repeated-games'],
-      related: ['chicken-game', 'stag-hunt'],
+      nextTopics: ['nash-equilibrium'],
+      related: [],
       applications: ['social-science', 'economics'],
     },
     tags: ['죄수', 'prisoner', '딜레마', 'dilemma'],
@@ -112,7 +112,7 @@ export const gameTheoryConcepts: MathConcept[] = [
     latex: '\\max_x \\min_y u(x,y) = \\min_y \\max_x u(x,y)',
     relations: {
       prerequisites: ['matrix-operations'],
-      nextTopics: ['alpha-beta-pruning'],
+      nextTopics: [],
       related: ['nash-equilibrium'],
       applications: ['game-ai', 'decision-theory'],
     },
@@ -143,8 +143,8 @@ export const gameTheoryConcepts: MathConcept[] = [
     },
     latex: '\\nexists y: u_i(y) \\geq u_i(x) \\; \\forall i, \\; u_j(y) > u_j(x) \\; \\exists j',
     relations: {
-      prerequisites: ['utility-function'],
-      nextTopics: ['welfare-theorems'],
+      prerequisites: [],
+      nextTopics: [],
       related: ['nash-equilibrium'],
       applications: ['welfare-economics'],
     },
@@ -177,7 +177,7 @@ export const gameTheoryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['probability', 'expected-value'],
       nextTopics: ['nash-equilibrium'],
-      related: ['pure-strategy'],
+      related: [],
       applications: ['randomized-algorithms'],
     },
     tags: ['혼합', 'mixed', '전략', 'strategy'],
@@ -217,8 +217,8 @@ export const gameTheoryConcepts: MathConcept[] = [
     },
     latex: 'b^*(v) = v - \\frac{\\int_0^v F(t)^{n-1} dt}{F(v)^{n-1}}',
     relations: {
-      prerequisites: ['expected-value', 'game-theory-basics'],
-      nextTopics: ['mechanism-design'],
+      prerequisites: ['expected-value'],
+      nextTopics: [],
       related: ['nash-equilibrium'],
       applications: ['market-design'],
     },
@@ -256,7 +256,7 @@ export const gameTheoryConcepts: MathConcept[] = [
     latex: '\\dot{x}_i = x_i(f_i - \\bar{f})',
     relations: {
       prerequisites: ['nash-equilibrium', 'differential-equations'],
-      nextTopics: ['population-dynamics'],
+      nextTopics: [],
       related: ['prisoners-dilemma'],
       applications: ['biology', 'sociology'],
     },
@@ -296,8 +296,8 @@ export const gameTheoryConcepts: MathConcept[] = [
     latex:
       '\\phi_i(v) = \\sum_{S \\subseteq N \\setminus \\{i\\}} \\frac{|S|!(n-|S|-1)!}{n!} [v(S \\cup \\{i\\}) - v(S)]',
     relations: {
-      prerequisites: ['set-theory', 'combinatorics'],
-      nextTopics: ['shapley-value', 'core'],
+      prerequisites: ['sets', 'discrete'],
+      nextTopics: [],
       related: ['nash-equilibrium'],
       applications: ['fair-division'],
     },

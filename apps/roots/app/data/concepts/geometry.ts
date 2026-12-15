@@ -71,7 +71,7 @@ export const geometryConcepts: MathConcept[] = [
     relations: {
       prerequisites: [],
       nextTopics: ['angles', 'distance-formula'],
-      related: ['coordinate-system'],
+      related: [],
       applications: ['applied-engineering'],
     },
     tags: ['geometry', 'fundamental', 'point', 'line', 'plane'],
@@ -165,7 +165,7 @@ export const geometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['point-line-plane'],
-      nextTopics: ['triangle-basics', 'parallel-lines'],
+      nextTopics: ['triangle-basics'],
       related: ['radians'],
       applications: ['applied-engineering'],
     },
@@ -243,7 +243,7 @@ export const geometryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['angles'],
       nextTopics: ['pythagorean-theorem', 'triangle-area', 'similar-triangles'],
-      related: ['polygon'],
+      related: [],
       applications: ['applied-engineering'],
     },
     tags: ['geometry', 'triangle', 'fundamental'],
@@ -463,7 +463,7 @@ export const geometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['triangle-basics'],
-      nextTopics: ['polygon-area'],
+      nextTopics: [],
       related: ['pythagorean-theorem', 'sine-cosine'],
       applications: ['applied-engineering'],
     },
@@ -608,7 +608,7 @@ export const geometryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['triangle-basics'],
       nextTopics: ['similar-triangles'],
-      related: ['isometry'],
+      related: [],
       applications: ['applied-engineering'],
     },
     tags: ['geometry', 'triangle', 'congruence'],
@@ -708,8 +708,8 @@ export const geometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['triangle-basics', 'angles'],
-      nextTopics: ['polygon'],
-      related: ['parallel-lines'],
+      nextTopics: [],
+      related: [],
       applications: ['applied-engineering'],
     },
     tags: ['geometry', 'quadrilateral', 'area'],
@@ -890,7 +890,7 @@ export const geometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['circle-basics', 'radians'],
-      nextTopics: ['circular-motion'],
+      nextTopics: [],
       related: ['angles'],
       applications: ['applied-engineering'],
     },
@@ -963,9 +963,9 @@ export const geometryConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['pythagorean-theorem', 'coordinate-system'],
+      prerequisites: ['pythagorean-theorem'],
       nextTopics: ['midpoint-formula', 'slope'],
-      related: ['euclidean-distance'],
+      related: [],
       applications: ['applied-cs', 'applied-physics'],
     },
     tags: ['geometry', 'coordinate', 'distance', 'analytic'],
@@ -1024,7 +1024,7 @@ export const geometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['point-line-plane'],
-      nextTopics: ['section-formula'],
+      nextTopics: [],
       related: ['distance-formula'],
       applications: ['applied-cs'],
     },
@@ -1112,8 +1112,8 @@ export const geometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['point-line-plane'],
-      nextTopics: ['linear-function', 'parallel-lines'],
-      related: ['derivatives'],
+      nextTopics: [],
+      related: ['derivative'],
       applications: ['applied-physics', 'applied-economics'],
     },
     tags: ['geometry', 'coordinate', 'slope', 'analytic'],
@@ -1216,8 +1216,8 @@ export const geometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['circle-basics', 'quadratic-equation'],
-      nextTopics: ['parametric-equations'],
-      related: ['polar-coordinates'],
+      nextTopics: [],
+      related: [],
       applications: ['applied-physics', 'applied-engineering'],
     },
     tags: ['geometry', 'conic', 'analytic', 'advanced'],
@@ -1321,7 +1321,7 @@ export const geometryConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['circle-basics', 'quadrilaterals'],
-      nextTopics: ['surface-area', 'volume-formulas'],
+      nextTopics: [],
       related: ['pi-constant'],
       applications: ['applied-engineering'],
     },

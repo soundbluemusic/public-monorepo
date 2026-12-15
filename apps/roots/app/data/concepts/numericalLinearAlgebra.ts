@@ -16,9 +16,9 @@ export const numericalLinearAlgebraConcepts: MathConcept[] = [
     },
     latex: 'PA = LU, \\quad L_{ij} = 0 \\text{ for } i < j, \\quad U_{ij} = 0 \\text{ for } i > j',
     relations: {
-      prerequisites: ['matrix', 'gaussian-elimination'],
+      prerequisites: [],
       nextTopics: ['cholesky-decomposition', 'qr-decomposition'],
-      related: ['determinant', 'matrix-inverse'],
+      related: ['determinant'],
       applications: ['solving-linear-systems', 'circuit-analysis'],
     },
     tags: ['numerical', 'matrix-decomposition', 'linear-systems'],
@@ -38,9 +38,9 @@ export const numericalLinearAlgebraConcepts: MathConcept[] = [
     },
     latex: 'A = QR, \\quad Q^TQ = I, \\quad R \\text{ upper triangular}',
     relations: {
-      prerequisites: ['orthogonal-matrix', 'gram-schmidt'],
-      nextTopics: ['svd', 'qr-algorithm'],
-      related: ['least-squares', 'eigenvalue'],
+      prerequisites: [],
+      nextTopics: ['svd'],
+      related: [],
       applications: ['regression', 'signal-processing'],
     },
     tags: ['numerical', 'matrix-decomposition', 'orthogonalization'],
@@ -61,9 +61,9 @@ export const numericalLinearAlgebraConcepts: MathConcept[] = [
     latex:
       'A = U\\Sigma V^T \\quad (A\\text{ real}), \\qquad A = U\\Sigma V^* \\quad (A\\text{ complex})',
     relations: {
-      prerequisites: ['eigenvalue', 'orthogonal-matrix'],
-      nextTopics: ['pca', 'low-rank-approximation'],
-      related: ['matrix-rank', 'pseudoinverse'],
+      prerequisites: [],
+      nextTopics: [],
+      related: [],
       applications: ['image-compression', 'recommendation-systems', 'nlp'],
     },
     tags: ['numerical', 'matrix-decomposition', 'data-science'],
@@ -83,9 +83,9 @@ export const numericalLinearAlgebraConcepts: MathConcept[] = [
     },
     latex: 'A = LL^T, \\quad L_{ii} = \\sqrt{A_{ii} - \\sum_{k=1}^{i-1} L_{ik}^2}',
     relations: {
-      prerequisites: ['positive-definite-matrix', 'lu-decomposition'],
+      prerequisites: ['lu-decomposition'],
       nextTopics: ['conjugate-gradient'],
-      related: ['covariance-matrix', 'kalman-filter'],
+      related: [],
       applications: ['optimization', 'statistics', 'finance'],
     },
     tags: ['numerical', 'matrix-decomposition', 'positive-definite'],
@@ -106,9 +106,9 @@ export const numericalLinearAlgebraConcepts: MathConcept[] = [
     latex:
       'x^{(k+1)} = Bx^{(k)} + c, \\quad \\text{Jacobi: } x_i^{(k+1)} = \\frac{1}{a_{ii}}\\left(b_i - \\sum_{j\\neq i} a_{ij}x_j^{(k)}\\right)',
     relations: {
-      prerequisites: ['matrix', 'convergence'],
-      nextTopics: ['conjugate-gradient', 'gmres'],
-      related: ['spectral-radius', 'preconditioning'],
+      prerequisites: [],
+      nextTopics: ['conjugate-gradient'],
+      related: [],
       applications: ['pde-solving', 'large-scale-systems'],
     },
     tags: ['numerical', 'iterative', 'sparse-matrix'],
@@ -129,9 +129,9 @@ export const numericalLinearAlgebraConcepts: MathConcept[] = [
     latex:
       '\\min_x \\frac{1}{2}x^TAx - b^Tx, \\quad r_k = b - Ax_k, \\quad p_{k+1} = r_{k+1} + \\beta_k p_k',
     relations: {
-      prerequisites: ['positive-definite-matrix', 'gradient-descent'],
-      nextTopics: ['preconditioned-cg', 'gmres'],
-      related: ['krylov-subspace', 'optimization'],
+      prerequisites: ['gradient-descent'],
+      nextTopics: [],
+      related: ['optimization'],
       applications: ['finite-element', 'machine-learning'],
     },
     tags: ['numerical', 'iterative', 'optimization'],
@@ -152,9 +152,9 @@ export const numericalLinearAlgebraConcepts: MathConcept[] = [
     latex:
       '\\text{Power: } v_{k+1} = \\frac{Av_k}{\\|Av_k\\|}, \\quad \\text{QR: } A_k = Q_kR_k, A_{k+1} = R_kQ_k',
     relations: {
-      prerequisites: ['eigenvalue', 'qr-decomposition'],
-      nextTopics: ['svd', 'schur-decomposition'],
-      related: ['spectral-theorem', 'matrix-diagonalization'],
+      prerequisites: ['qr-decomposition'],
+      nextTopics: ['svd'],
+      related: ['spectral-theorem'],
       applications: ['vibration-analysis', 'pca', 'google-pagerank'],
     },
     tags: ['numerical', 'eigenvalue', 'spectral'],
@@ -175,9 +175,9 @@ export const numericalLinearAlgebraConcepts: MathConcept[] = [
     latex:
       '\\kappa_2(A)=\\|A\\|_2\\,\\|A^{-1}\\|_2=\\frac{\\sigma_{\\max}(A)}{\\sigma_{\\min}(A)}\\quad(A\\text{ invertible})',
     relations: {
-      prerequisites: ['matrix-norm', 'svd'],
-      nextTopics: ['preconditioning', 'regularization'],
-      related: ['numerical-stability', 'floating-point'],
+      prerequisites: ['svd'],
+      nextTopics: [],
+      related: [],
       applications: ['error-analysis', 'algorithm-design'],
     },
     tags: ['numerical', 'stability', 'error-analysis'],

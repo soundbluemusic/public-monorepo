@@ -86,7 +86,7 @@ export const topologyConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['sets', 'real-analysis'],
+      prerequisites: ['sets', 'analysis'],
       nextTopics: ['continuity-topology', 'compactness'],
       related: ['metric-space'],
     },
@@ -149,9 +149,9 @@ export const topologyConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['topological-space', 'function'],
+      prerequisites: ['topological-space'],
       nextTopics: ['homeomorphism', 'compactness'],
-      related: ['limits'],
+      related: ['limit'],
     },
     tags: ['연속', '위상', 'continuity', 'topology'],
   },
@@ -221,8 +221,8 @@ export const topologyConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['continuity-topology', 'bijection'],
-      nextTopics: ['fundamental-group', 'manifolds'],
+      prerequisites: ['continuity-topology'],
+      nextTopics: ['fundamental-group', 'manifold'],
       related: ['isomorphism'],
     },
     tags: ['위상동형', '연속', 'homeomorphism', 'topology'],
@@ -290,8 +290,8 @@ export const topologyConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['topological-space'],
-      nextTopics: ['heine-borel', 'sequential-compactness'],
-      related: ['completeness'],
+      nextTopics: [],
+      related: [],
     },
     tags: ['컴팩트', '열린덮개', 'compact', 'open cover'],
   },
@@ -357,7 +357,7 @@ export const topologyConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['topological-space'],
-      nextTopics: ['path-connectedness', 'components'],
+      nextTopics: [],
       related: ['intermediate-value-theorem'],
     },
     tags: ['연결', '위상', 'connected', 'topology'],
@@ -451,8 +451,8 @@ export const topologyConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['graph-theory'],
-      nextTopics: ['genus', 'homology'],
-      related: ['polyhedra'],
+      nextTopics: [],
+      related: [],
     },
     tags: ['오일러', '위상불변량', 'Euler', 'characteristic'],
   },
@@ -535,9 +535,9 @@ export const topologyConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['real-numbers', 'functions'],
-      nextTopics: ['topological-space', 'completeness'],
-      related: ['norm'],
+      prerequisites: ['real-numbers'],
+      nextTopics: ['topological-space'],
+      related: [],
     },
     tags: ['거리공간', '거리함수', 'metric space', 'distance'],
   },
@@ -721,7 +721,7 @@ export const topologyConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['topological-space', 'group-theory'],
-      nextTopics: ['covering-spaces', 'homology'],
+      nextTopics: ['covering-spaces'],
       related: ['homotopy'],
     },
     tags: ['기본군', '푸앵카레', 'fundamental group', 'homotopy'],
@@ -809,7 +809,7 @@ export const topologyConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['continuity-topology', 'topological-space'],
-      nextTopics: ['fundamental-group', 'higher-homotopy-groups'],
+      nextTopics: ['fundamental-group'],
       related: ['homeomorphism'],
     },
     tags: ['호모토피', '변형', 'homotopy', 'deformation'],

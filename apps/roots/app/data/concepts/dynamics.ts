@@ -238,9 +238,9 @@ export const dynamicsConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['complex-numbers', 'iteration'],
-      nextTopics: ['mandelbrot-set', 'julia-sets'],
-      related: ['self-similarity'],
+      prerequisites: ['complex-numbers'],
+      nextTopics: [],
+      related: [],
     },
     tags: ['프랙탈', '자기유사', 'fractal', 'self-similar'],
   },
@@ -310,7 +310,7 @@ export const dynamicsConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['derivative', 'dynamical-systems'],
       nextTopics: ['bifurcation', 'attractors'],
-      related: ['equilibrium'],
+      related: [],
     },
     tags: ['고정점', '안정성', 'fixed point', 'stability'],
   },
@@ -372,7 +372,7 @@ export const dynamicsConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['fixed-points', 'dynamical-systems'],
       nextTopics: ['chaos-theory'],
-      related: ['phase-transition'],
+      related: [],
     },
     tags: ['분기', '주기배가', 'bifurcation', 'period doubling'],
   },
@@ -464,7 +464,7 @@ export const dynamicsConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['derivative', 'integration'],
+      prerequisites: ['derivative', 'analysis'],
       nextTopics: ['dynamical-systems', 'numerical-ode'],
       related: ['partial-differential-equation'],
     },
@@ -562,8 +562,8 @@ export const dynamicsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['partial-derivative', 'ordinary-differential-equation'],
-      nextTopics: ['fourier-series', 'finite-element'],
-      related: ['laplacian'],
+      nextTopics: ['fourier-series', 'finite-element-method'],
+      related: [],
     },
     tags: ['편미분방정식', 'PDE', 'partial differential', 'wave'],
   },
@@ -657,8 +657,8 @@ export const dynamicsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['dynamical-systems', 'derivative'],
-      nextTopics: ['attractors', 'liouville-theorem'],
-      related: ['hamiltonian-mechanics'],
+      nextTopics: ['attractors'],
+      related: [],
     },
     tags: ['위상공간', '상공간', 'phase space', 'trajectory'],
   },

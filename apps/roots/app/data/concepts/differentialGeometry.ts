@@ -36,9 +36,9 @@ export const differentialGeometryConcepts: MathConcept[] = [
     latex:
       '\\phi_\\beta \\circ \\phi_\\alpha^{-1}: \\phi_\\alpha(U_\\alpha \\cap U_\\beta) \\to \\phi_\\beta(U_\\alpha \\cap U_\\beta)',
     relations: {
-      prerequisites: ['topology', 'multivariable-calculus'],
+      prerequisites: ['topology'],
       nextTopics: ['tangent-space', 'riemannian-metric'],
-      related: ['surface'],
+      related: [],
       applications: ['general-relativity', 'machine-learning'],
     },
     tags: ['다양체', 'manifold', '미분기하', 'topology'],
@@ -73,7 +73,7 @@ export const differentialGeometryConcepts: MathConcept[] = [
     latex: "T_p M = \\{\\gamma'(0) : \\gamma(0) = p\\}",
     relations: {
       prerequisites: ['manifold', 'linear-algebra'],
-      nextTopics: ['tangent-bundle', 'vector-field'],
+      nextTopics: [],
       related: ['derivative'],
       applications: ['mechanics', 'optimization'],
     },
@@ -112,7 +112,7 @@ export const differentialGeometryConcepts: MathConcept[] = [
     },
     latex: 'ds^2 = g_{ij} dx^i dx^j',
     relations: {
-      prerequisites: ['manifold', 'tangent-space', 'inner-product'],
+      prerequisites: ['manifold', 'tangent-space'],
       nextTopics: ['geodesic', 'curvature-tensor'],
       related: ['metric-space'],
       applications: ['physics', 'geometry'],
@@ -153,8 +153,8 @@ export const differentialGeometryConcepts: MathConcept[] = [
     latex: '\\frac{d^2 x^k}{dt^2} + \\Gamma^k_{ij} \\frac{dx^i}{dt} \\frac{dx^j}{dt} = 0',
     relations: {
       prerequisites: ['riemannian-metric'],
-      nextTopics: ['exponential-map', 'curvature-tensor'],
-      related: ['shortest-path'],
+      nextTopics: ['curvature-tensor'],
+      related: [],
       applications: ['navigation', 'physics'],
     },
     tags: ['측지선', 'geodesic', '최단경로', 'shortest'],
@@ -194,7 +194,7 @@ export const differentialGeometryConcepts: MathConcept[] = [
       'R^\\rho_{\\sigma\\mu\\nu} = \\partial_\\mu \\Gamma^\\rho_{\\nu\\sigma} - \\partial_\\nu \\Gamma^\\rho_{\\mu\\sigma} + \\Gamma^\\rho_{\\mu\\lambda}\\Gamma^\\lambda_{\\nu\\sigma} - \\Gamma^\\rho_{\\nu\\lambda}\\Gamma^\\lambda_{\\mu\\sigma}',
     relations: {
       prerequisites: ['riemannian-metric', 'geodesic'],
-      nextTopics: ['einstein-field-equations'],
+      nextTopics: [],
       related: ['gaussian-curvature'],
       applications: ['general-relativity'],
     },
@@ -236,9 +236,9 @@ export const differentialGeometryConcepts: MathConcept[] = [
     latex:
       '\\omega = \\sum_I f_I dx^I, \\quad d\\omega = \\sum_{i,I} \\frac{\\partial f_I}{\\partial x^i} dx^i \\wedge dx^I',
     relations: {
-      prerequisites: ['manifold', 'multivariable-calculus'],
-      nextTopics: ['de-rham-cohomology', 'stokes-theorem'],
-      related: ['vectors', 'integration'],
+      prerequisites: ['manifold'],
+      nextTopics: ['stokes-theorem'],
+      related: ['linear-algebra', 'analysis'],
       applications: ['physics', 'topology'],
     },
     tags: ['미분형식', 'differential', 'forms', 'exterior'],
@@ -279,8 +279,8 @@ export const differentialGeometryConcepts: MathConcept[] = [
     latex: '[X, Y] = XY - YX \\quad (\\text{matrix Lie algebra})',
     relations: {
       prerequisites: ['group-theory', 'manifold'],
-      nextTopics: ['lie-algebra', 'representation-theory'],
-      related: ['symmetry'],
+      nextTopics: ['lie-algebra', 'algebra'],
+      related: [],
       applications: ['particle-physics', 'robotics'],
     },
     tags: ['리군', 'Lie', 'group', 'symmetry'],
@@ -318,9 +318,9 @@ export const differentialGeometryConcepts: MathConcept[] = [
     },
     latex: 'K = \\kappa_1 \\cdot \\kappa_2',
     relations: {
-      prerequisites: ['surface', 'curvature'],
-      nextTopics: ['gauss-bonnet-theorem'],
-      related: ['mean-curvature'],
+      prerequisites: [],
+      nextTopics: [],
+      related: [],
       applications: ['computer-graphics', 'physics'],
     },
     tags: ['가우스', 'Gaussian', '곡률', 'curvature'],

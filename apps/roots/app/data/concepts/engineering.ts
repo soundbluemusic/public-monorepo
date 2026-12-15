@@ -65,7 +65,7 @@ export const engineeringConcepts: MathConcept[] = [
     latex: 'H(s) = \\frac{Y(s)}{X(s)}',
     relations: {
       prerequisites: ['differential-equations', 'laplace-transform'],
-      nextTopics: ['state-space-model'],
+      nextTopics: [],
       related: ['signal-processing'],
       applications: ['robotics', 'automation'],
     },
@@ -109,9 +109,9 @@ export const engineeringConcepts: MathConcept[] = [
     },
     latex: '\\mathcal{L}\\{f(t)\\} = F(s) = \\int_0^{\\infty} f(t)e^{-st}dt',
     relations: {
-      prerequisites: ['improper-integrals', 'complex-numbers'],
+      prerequisites: ['complex-numbers'],
       nextTopics: ['control-theory', 'z-transform'],
-      related: ['fourier-transform'],
+      related: [],
       applications: ['differential-equations', 'circuit-analysis'],
     },
     tags: ['engineering', 'transform', 'analysis'],
@@ -147,9 +147,9 @@ export const engineeringConcepts: MathConcept[] = [
     },
     latex: 'X(z) = \\sum_{n=-\\infty}^{\\infty} x[n]z^{-n}',
     relations: {
-      prerequisites: ['laplace-transform', 'sequences-and-series'],
-      nextTopics: ['digital-signal-processing'],
-      related: ['fourier-transform'],
+      prerequisites: ['laplace-transform'],
+      nextTopics: [],
+      related: [],
       applications: ['digital-filters', 'control-systems'],
     },
     tags: ['engineering', 'discrete', 'transform'],
@@ -179,7 +179,7 @@ export const engineeringConcepts: MathConcept[] = [
     },
     latex: '\\sigma = E\\epsilon',
     relations: {
-      prerequisites: ['vectors', 'differential-equations'],
+      prerequisites: ['linear-algebra', 'differential-equations'],
       nextTopics: ['finite-element-method'],
       related: ['kinematics'],
       applications: ['civil-engineering', 'mechanical-engineering'],
@@ -211,8 +211,8 @@ export const engineeringConcepts: MathConcept[] = [
     },
     latex: '[K]\\{u\\} = \\{F\\}',
     relations: {
-      prerequisites: ['partial-differential-equations', 'linear-algebra'],
-      nextTopics: ['computational-fluid-dynamics'],
+      prerequisites: ['partial-differential-equation', 'linear-algebra'],
+      nextTopics: [],
       related: ['structural-mechanics'],
       applications: ['engineering-simulation', 'physics-modeling'],
     },
@@ -250,8 +250,8 @@ export const engineeringConcepts: MathConcept[] = [
     latex:
       '\\rho\\left(\\frac{\\partial \\mathbf{v}}{\\partial t} + \\mathbf{v} \\cdot \\nabla\\mathbf{v}\\right) = -\\nabla p + \\mu\\nabla^2\\mathbf{v}',
     relations: {
-      prerequisites: ['partial-differential-equations', 'vectors'],
-      nextTopics: ['computational-fluid-dynamics'],
+      prerequisites: ['partial-differential-equation', 'linear-algebra'],
+      nextTopics: [],
       related: ['kinematics'],
       applications: ['aerospace', 'hydraulics'],
     },
@@ -290,9 +290,9 @@ export const engineeringConcepts: MathConcept[] = [
     },
     latex: 'dS = \\frac{\\delta Q_{\\mathrm{rev}}}{T}',
     relations: {
-      prerequisites: ['partial-differential-equations', 'multivariable-calculus'],
-      nextTopics: ['statistical-mechanics'],
-      related: ['entropy'],
+      prerequisites: ['partial-differential-equation'],
+      nextTopics: [],
+      related: [],
       applications: ['power-generation', 'hvac'],
     },
     tags: ['engineering', 'thermodynamics', 'energy'],

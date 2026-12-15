@@ -87,7 +87,7 @@ export const linearAlgebraConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['pythagorean-theorem'],
       nextTopics: ['vector-operations', 'dot-product'],
-      related: ['coordinate-system'],
+      related: [],
       applications: ['applied-physics', 'applied-cs'],
     },
     tags: ['linear-algebra', 'vector', 'fundamental'],
@@ -164,7 +164,7 @@ export const linearAlgebraConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['vectors-basics'],
       nextTopics: ['dot-product', 'cross-product'],
-      related: ['linear-combination'],
+      related: [],
       applications: ['applied-physics', 'applied-cs'],
     },
     tags: ['linear-algebra', 'vector', 'operations'],
@@ -252,8 +252,8 @@ export const linearAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['vectors-basics'],
-      nextTopics: ['cross-product', 'orthogonality'],
-      related: ['projection'],
+      nextTopics: ['cross-product'],
+      related: [],
       applications: ['applied-physics', 'applied-cs'],
     },
     tags: ['linear-algebra', 'vector', 'dot-product'],
@@ -471,7 +471,7 @@ export const linearAlgebraConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['matrices-basics'],
       nextTopics: ['determinant', 'inverse-matrix'],
-      related: ['matrix-transpose'],
+      related: [],
       applications: ['applied-cs'],
     },
     tags: ['linear-algebra', 'matrix', 'operations'],
@@ -551,8 +551,8 @@ export const linearAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['matrices-basics'],
-      nextTopics: ['inverse-matrix', 'eigenvalues'],
-      related: ['cramers-rule'],
+      nextTopics: ['inverse-matrix'],
+      related: [],
       applications: ['applied-math'],
     },
     tags: ['linear-algebra', 'matrix', 'determinant'],
@@ -621,7 +621,7 @@ export const linearAlgebraConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['determinant'],
       nextTopics: ['systems-linear-equations'],
-      related: ['identity-matrix'],
+      related: [],
       applications: ['applied-cs'],
     },
     tags: ['linear-algebra', 'matrix', 'inverse'],
@@ -693,8 +693,8 @@ export const linearAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['inverse-matrix', 'system-of-equations'],
-      nextTopics: ['row-reduction'],
-      related: ['gaussian-elimination'],
+      nextTopics: [],
+      related: [],
       applications: ['applied-engineering'],
     },
     tags: ['linear-algebra', 'system', 'applications'],
@@ -772,8 +772,8 @@ export const linearAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['determinant', 'matrices-basics'],
-      nextTopics: ['diagonalization', 'spectral-theorem'],
-      related: ['characteristic-polynomial'],
+      nextTopics: ['spectral-theorem'],
+      related: [],
       applications: ['applied-cs', 'applied-physics'],
     },
     tags: ['linear-algebra', 'eigenvalue', 'eigenvector', 'advanced'],
@@ -850,7 +850,7 @@ export const linearAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['matrices-basics', 'vectors-basics'],
-      nextTopics: ['kernel-image'],
+      nextTopics: [],
       related: ['isomorphism'],
       applications: ['applied-cs'],
     },
@@ -919,8 +919,8 @@ export const linearAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['vectors-basics'],
-      nextTopics: ['basis', 'dimension'],
-      related: ['subspace'],
+      nextTopics: [],
+      related: [],
       applications: ['applied-physics'],
     },
     tags: ['linear-algebra', 'vector-space', 'abstract', 'advanced'],
@@ -998,8 +998,8 @@ export const linearAlgebraConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['vector-space'],
-      nextTopics: ['rank'],
-      related: ['linear-independence'],
+      nextTopics: [],
+      related: [],
       applications: ['applied-cs', 'applied-physics'],
     },
     tags: ['linear-algebra', 'basis', 'dimension', 'advanced'],

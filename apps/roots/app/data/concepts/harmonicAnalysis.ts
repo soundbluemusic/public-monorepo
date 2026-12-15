@@ -17,9 +17,9 @@ export const harmonicAnalysisConcepts: MathConcept[] = [
     latex:
       'f = \\sum_{n\\in\\mathbb Z} c_n e^{inx}\\ (L^2), \\quad \\sum_{n\\in\\mathbb Z}|c_n|^2 = \\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}|f(x)|^2 dx \\quad (f\\in L^2([-\\pi,\\pi]))',
     relations: {
-      prerequisites: ['fourier-series', 'convergence'],
+      prerequisites: ['fourier-series'],
       nextTopics: ['fourier-transform-advanced', 'distribution-theory'],
-      related: ['parseval-theorem', 'fejer-kernel'],
+      related: [],
       applications: ['signal-processing', 'heat-equation'],
     },
     tags: ['harmonic-analysis', 'fourier', 'series'],
@@ -40,9 +40,9 @@ export const harmonicAnalysisConcepts: MathConcept[] = [
     latex:
       '\\hat{f}(\\xi) = \\int_{\\mathbb{R}^n} f(x)e^{-2\\pi i x \\cdot \\xi}dx, \\quad \\|\\hat{f}\\|_2 = \\|f\\|_2 \\quad (f\\in L^1\\cap L^2)',
     relations: {
-      prerequisites: ['fourier-transform', 'lebesgue-integral'],
+      prerequisites: ['lebesgue-integral'],
       nextTopics: ['distribution-theory', 'wavelets'],
-      related: ['convolution-theorem', 'uncertainty-principle'],
+      related: [],
       applications: ['quantum-mechanics', 'image-processing', 'pde'],
     },
     tags: ['harmonic-analysis', 'fourier', 'transform'],
@@ -63,9 +63,9 @@ export const harmonicAnalysisConcepts: MathConcept[] = [
     latex:
       "\\langle T',\\phi\\rangle=-\\langle T,\\phi'\\rangle,\\quad \\frac{1}{\\epsilon}\\rho(x/\\epsilon)\\xrightarrow[\\epsilon\\to0^+]{}\\delta\\ \\text{in distributions}\\quad(\\rho\\in C_c^\\infty(\\mathbb{R}),\\ \\int\\rho=1)",
     relations: {
-      prerequisites: ['functional-analysis', 'test-functions'],
-      nextTopics: ['sobolev-spaces', 'pseudodifferential-operators'],
-      related: ['schwartz-space', 'tempered-distributions'],
+      prerequisites: ['analysis'],
+      nextTopics: [],
+      related: [],
       applications: ['pde', 'quantum-field-theory'],
     },
     tags: ['harmonic-analysis', 'distribution', 'generalized-function'],
@@ -86,9 +86,9 @@ export const harmonicAnalysisConcepts: MathConcept[] = [
     latex:
       '\\psi_{a,b}(t) = \\frac{1}{\\sqrt{|a|}}\\psi\\left(\\frac{t-b}{a}\\right), \\quad \\int \\psi(t)dt = 0',
     relations: {
-      prerequisites: ['fourier-transform-advanced', 'inner-product'],
-      nextTopics: ['multiresolution-analysis', 'discrete-wavelet'],
-      related: ['haar-wavelet', 'daubechies-wavelet'],
+      prerequisites: ['fourier-transform-advanced'],
+      nextTopics: [],
+      related: [],
       applications: ['image-compression', 'denoising', 'data-analysis'],
     },
     tags: ['harmonic-analysis', 'wavelet', 'time-frequency'],
@@ -108,9 +108,9 @@ export const harmonicAnalysisConcepts: MathConcept[] = [
     },
     latex: 'Y_l^m(\\theta, \\phi), \\quad \\Delta_{S^2} Y_l^m = -l(l+1)Y_l^m',
     relations: {
-      prerequisites: ['laplacian', 'orthonormal-basis'],
-      nextTopics: ['representation-theory', 'quantum-angular-momentum'],
-      related: ['legendre-polynomials', 'zonal-harmonics'],
+      prerequisites: [],
+      nextTopics: ['algebra'],
+      related: [],
       applications: ['quantum-mechanics', 'geophysics', 'computer-graphics'],
     },
     tags: ['harmonic-analysis', 'spherical', 'eigenfunction'],
@@ -130,9 +130,9 @@ export const harmonicAnalysisConcepts: MathConcept[] = [
     },
     latex: 'Tf(x) = \\text{p.v.} \\int K(x-y)f(y)dy, \\quad |K(x)| \\leq \\frac{C}{|x|^n}',
     relations: {
-      prerequisites: ['lebesgue-integral', 'operator-theory'],
-      nextTopics: ['calderon-zygmund', 'bmo-space'],
-      related: ['hilbert-transform', 'riesz-transform'],
+      prerequisites: ['lebesgue-integral'],
+      nextTopics: [],
+      related: [],
       applications: ['pde', 'complex-analysis'],
     },
     tags: ['harmonic-analysis', 'singular', 'operator'],
@@ -153,8 +153,8 @@ export const harmonicAnalysisConcepts: MathConcept[] = [
     latex: '\\hat{G} = \\text{Hom}_{\\mathrm{cont}}(G, S^1), \\quad \\hat{\\hat{G}} \\cong G',
     relations: {
       prerequisites: ['group-theory', 'fourier-transform-advanced'],
-      nextTopics: ['noncommutative-harmonic-analysis', 'representation-theory'],
-      related: ['character-group', 'haar-measure'],
+      nextTopics: ['algebra'],
+      related: [],
       applications: ['number-theory', 'signal-processing'],
     },
     tags: ['harmonic-analysis', 'group', 'duality'],
@@ -175,9 +175,9 @@ export const harmonicAnalysisConcepts: MathConcept[] = [
     latex:
       '\\|f\\|_{L^p} \\sim \\left\\|\\left(\\sum_j |P_j f|^2\\right)^{1/2}\\right\\|_{L^p}, \\quad 1<p<\\infty',
     relations: {
-      prerequisites: ['fourier-transform-advanced', 'functional-analysis'],
-      nextTopics: ['besov-spaces', 'triebel-lizorkin'],
-      related: ['dyadic-decomposition', 'square-function'],
+      prerequisites: ['fourier-transform-advanced', 'analysis'],
+      nextTopics: [],
+      related: [],
       applications: ['pde', 'interpolation-theory'],
     },
     tags: ['harmonic-analysis', 'decomposition', 'function-spaces'],

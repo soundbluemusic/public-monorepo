@@ -36,7 +36,7 @@ export const stochasticProcessesConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['probability', 'matrix-operations'],
       nextTopics: ['markov-decision-process', 'hidden-markov-model'],
-      related: ['random-walk'],
+      related: [],
       applications: ['machine-learning', 'finance'],
     },
     tags: ['마르코프', 'Markov', '체인', 'chain'],
@@ -72,9 +72,9 @@ export const stochasticProcessesConcepts: MathConcept[] = [
     },
     latex: 'W(t) - W(s) \\sim N(0, t-s), \\quad 0 \\le s < t',
     relations: {
-      prerequisites: ['normal-distribution', 'limits'],
+      prerequisites: ['normal-distribution', 'limit'],
       nextTopics: ['ito-calculus', 'stochastic-differential-equations'],
-      related: ['random-walk'],
+      related: [],
       applications: ['finance', 'physics'],
     },
     tags: ['브라운', 'Brownian', '위너', 'Wiener'],
@@ -109,8 +109,8 @@ export const stochasticProcessesConcepts: MathConcept[] = [
     },
     latex: 'P(N(t) = k) = \\frac{(\\lambda t)^k e^{-\\lambda t}}{k!}',
     relations: {
-      prerequisites: ['poisson-distribution', 'exponential-distribution'],
-      nextTopics: ['compound-poisson', 'renewal-process'],
+      prerequisites: ['poisson-distribution'],
+      nextTopics: [],
       related: ['queueing-theory'],
       applications: ['queueing', 'insurance'],
     },
@@ -150,9 +150,9 @@ export const stochasticProcessesConcepts: MathConcept[] = [
     latex:
       'dX=\\mu\\,dt+\\sigma\\,dW,\\quad df=\\left(\\frac{\\partial f}{\\partial t}+\\mu\\frac{\\partial f}{\\partial x}+\\frac{1}{2}\\sigma^2\\frac{\\partial^2 f}{\\partial x^2}\\right)dt+\\sigma\\frac{\\partial f}{\\partial x}dW',
     relations: {
-      prerequisites: ['brownian-motion', 'calculus'],
-      nextTopics: ['black-scholes', 'sde'],
-      related: ['measure-theory'],
+      prerequisites: ['brownian-motion'],
+      nextTopics: ['black-scholes'],
+      related: ['analysis'],
       applications: ['finance', 'physics'],
     },
     tags: ['이토', 'Itô', '확률적분', 'stochastic'],
@@ -192,8 +192,8 @@ export const stochasticProcessesConcepts: MathConcept[] = [
     },
     latex: 'E[X_{n+1}|\\mathcal{F}_n] = X_n',
     relations: {
-      prerequisites: ['conditional-expectation', 'filtration'],
-      nextTopics: ['optional-stopping', 'doob-martingale'],
+      prerequisites: [],
+      nextTopics: [],
       related: ['brownian-motion'],
       applications: ['finance', 'gambling'],
     },
@@ -233,7 +233,7 @@ export const stochasticProcessesConcepts: MathConcept[] = [
     },
     latex: '\\lim_{n\\to\\infty} \\frac{1}{n}\\sum_{i=0}^{n-1} f(T^i x) = \\int f \\, d\\mu',
     relations: {
-      prerequisites: ['measure-theory', 'dynamical-systems'],
+      prerequisites: ['analysis', 'dynamical-systems'],
       nextTopics: ['entropy-dynamics'],
       related: ['chaos-theory'],
       applications: ['statistical-mechanics', 'number-theory'],
@@ -274,7 +274,7 @@ export const stochasticProcessesConcepts: MathConcept[] = [
     latex: 'dX_t = \\mu(X_t, t)dt + \\sigma(X_t, t)dW_t',
     relations: {
       prerequisites: ['ito-calculus', 'differential-equations'],
-      nextTopics: ['black-scholes', 'feynman-kac'],
+      nextTopics: ['black-scholes'],
       related: ['brownian-motion'],
       applications: ['finance', 'physics'],
     },
@@ -316,8 +316,8 @@ export const stochasticProcessesConcepts: MathConcept[] = [
     latex: 'P(x_{1:T}, z_{1:T}) = P(z_1)\\prod_{t=2}^T P(z_t|z_{t-1})\\prod_{t=1}^T P(x_t|z_t)',
     relations: {
       prerequisites: ['markov-chain', 'bayesian-inference'],
-      nextTopics: ['kalman-filter', 'particle-filter'],
-      related: ['graphical-models'],
+      nextTopics: [],
+      related: [],
       applications: ['speech', 'nlp', 'bioinformatics'],
     },
     tags: ['HMM', '은닉', 'hidden', 'Markov'],

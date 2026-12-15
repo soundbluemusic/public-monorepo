@@ -35,8 +35,8 @@ export const algebraicGeometryConcepts: MathConcept[] = [
     },
     latex: 'V(I) = \\{x \\in k^n : f(x) = 0, \\; \\forall f \\in I\\}',
     relations: {
-      prerequisites: ['polynomial-ring', 'ideal'],
-      nextTopics: ['scheme', 'sheaf'],
+      prerequisites: [],
+      nextTopics: ['scheme', 'sheaf-theory'],
       related: ['manifold'],
       applications: ['cryptography', 'physics'],
     },
@@ -72,9 +72,9 @@ export const algebraicGeometryConcepts: MathConcept[] = [
     },
     latex: '\\mathbb{P}^n = (k^{n+1} - \\{0\\})/\\sim',
     relations: {
-      prerequisites: ['linear-algebra', 'equivalence-relation'],
-      nextTopics: ['algebraic-variety', 'grassmannian'],
-      related: ['affine-space'],
+      prerequisites: ['linear-algebra'],
+      nextTopics: ['algebraic-variety'],
+      related: [],
       applications: ['computer-graphics', 'geometry'],
     },
     tags: ['사영', 'projective', '동차좌표', 'homogeneous'],
@@ -114,8 +114,8 @@ export const algebraicGeometryConcepts: MathConcept[] = [
     },
     latex: '(X, \\mathcal{O}_X)',
     relations: {
-      prerequisites: ['algebraic-variety', 'commutative-algebra', 'sheaf'],
-      nextTopics: ['coherent-sheaf', 'morphism'],
+      prerequisites: ['algebraic-variety', 'sheaf-theory'],
+      nextTopics: [],
       related: ['manifold'],
       applications: ['number-theory', 'moduli'],
     },
@@ -161,8 +161,8 @@ export const algebraicGeometryConcepts: MathConcept[] = [
     latex: 'H^n(X, \\mathcal{F})',
     relations: {
       prerequisites: ['topology', 'category-definition'],
-      nextTopics: ['scheme', 'derived-category'],
-      related: ['cohomology'],
+      nextTopics: ['scheme'],
+      related: [],
       applications: ['algebraic-geometry', 'complex-analysis'],
     },
     tags: ['층', 'sheaf', '코호몰로지', 'cohomology'],
@@ -206,8 +206,8 @@ export const algebraicGeometryConcepts: MathConcept[] = [
     },
     latex: '\\deg(C_1) \\cdot \\deg(C_2) = \\sum_p m_p',
     relations: {
-      prerequisites: ['projective-space', 'polynomial-degree'],
-      nextTopics: ['intersection-multiplicity'],
+      prerequisites: ['projective-space'],
+      nextTopics: [],
       related: ['fundamental-theorem-algebra'],
       applications: ['intersection-theory'],
     },
@@ -249,7 +249,7 @@ export const algebraicGeometryConcepts: MathConcept[] = [
     latex:
       'I(V(I)) = \\sqrt{I}, \\quad I\\subseteq k[x_1,\\ldots,x_n],\\quad k\\text{ algebraically closed}',
     relations: {
-      prerequisites: ['ideal', 'polynomial-ring'],
+      prerequisites: [],
       nextTopics: ['algebraic-variety', 'scheme'],
       related: ['fundamental-theorem-algebra'],
       applications: ['algebraic-geometry'],
@@ -285,9 +285,9 @@ export const algebraicGeometryConcepts: MathConcept[] = [
     },
     latex: '\\ell(D) - \\ell(K-D) = \\deg(D) - g + 1',
     relations: {
-      prerequisites: ['algebraic-variety', 'divisor'],
-      nextTopics: ['grothendieck-riemann-roch'],
-      related: ['genus'],
+      prerequisites: ['algebraic-variety'],
+      nextTopics: [],
+      related: [],
       applications: ['curves', 'coding-theory'],
     },
     tags: ['리만로흐', 'Riemann-Roch', '종수', 'genus'],
@@ -328,7 +328,7 @@ export const algebraicGeometryConcepts: MathConcept[] = [
     latex: 'y^2 = x^3 + ax + b,\\quad 4a^3 + 27b^2 \\ne 0,\\quad \\operatorname{char}(k) \\ne 2,3',
     relations: {
       prerequisites: ['algebraic-variety', 'group-theory'],
-      nextTopics: ['abelian-variety', 'modular-forms'],
+      nextTopics: [],
       related: ['elliptic-curve-crypto'],
       applications: ['cryptography', 'number-theory'],
     },

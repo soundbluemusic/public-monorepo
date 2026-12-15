@@ -331,8 +331,8 @@ export const logicConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['natural-numbers', 'proof-methods'],
-      nextTopics: ['strong-induction', 'structural-induction'],
-      related: ['recursion'],
+      nextTopics: [],
+      related: [],
     },
     tags: ['귀납법', '증명', 'induction', 'proof'],
   },
@@ -415,8 +415,8 @@ export const logicConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['predicate-logic', 'proof-theory'],
-      nextTopics: ['computability'],
-      related: ['halting-problem'],
+      nextTopics: ['computability-theory'],
+      related: [],
     },
     tags: ['괴델', '불완전성', 'Gödel', 'incompleteness'],
   },

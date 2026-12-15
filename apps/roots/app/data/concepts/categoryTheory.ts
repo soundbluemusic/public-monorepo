@@ -40,9 +40,9 @@ export const categoryTheoryConcepts: MathConcept[] = [
     },
     latex: 'g \\circ f: A \\to C',
     relations: {
-      prerequisites: ['set-theory', 'group-theory'],
+      prerequisites: ['sets', 'group-theory'],
       nextTopics: ['functor', 'natural-transformation'],
-      related: ['abstract-algebra'],
+      related: ['algebra'],
       applications: ['programming-languages'],
     },
     tags: ['범주', 'category', '사상', 'morphism'],
@@ -113,7 +113,7 @@ export const categoryTheoryConcepts: MathConcept[] = [
     latex: 'G(f) \\circ \\eta_A = \\eta_B \\circ F(f)',
     relations: {
       prerequisites: ['functor'],
-      nextTopics: ['yoneda-lemma', 'monad'],
+      nextTopics: ['yoneda-lemma'],
       related: ['isomorphism'],
       applications: ['type-theory'],
     },
@@ -157,7 +157,7 @@ export const categoryTheoryConcepts: MathConcept[] = [
     latex: '\\mu \\circ T\\mu = \\mu \\circ \\mu T',
     relations: {
       prerequisites: ['functor', 'natural-transformation'],
-      nextTopics: ['kleisli-category', 'comonad'],
+      nextTopics: [],
       related: ['adjunction'],
       applications: ['haskell', 'effect-systems'],
     },
@@ -198,7 +198,7 @@ export const categoryTheoryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['functor', 'natural-transformation'],
       nextTopics: ['monad-category'],
-      related: ['universal-property'],
+      related: [],
       applications: ['algebra', 'logic'],
     },
     tags: ['수반', 'adjunction', 'adjoint', 'functor'],
@@ -234,7 +234,7 @@ export const categoryTheoryConcepts: MathConcept[] = [
     latex: '\\text{Nat}(\\text{Hom}(A,-), F) \\cong F(A)',
     relations: {
       prerequisites: ['functor', 'natural-transformation'],
-      nextTopics: ['representable-functor', 'presheaf'],
+      nextTopics: [],
       related: ['adjunction'],
       applications: ['topos-theory'],
     },
@@ -279,7 +279,7 @@ export const categoryTheoryConcepts: MathConcept[] = [
     latex: '\\text{Hom}(X, \\lim F) \\cong \\lim \\text{Hom}(X, F(-))',
     relations: {
       prerequisites: ['category-definition', 'functor'],
-      nextTopics: ['kan-extension'],
+      nextTopics: [],
       related: ['adjunction'],
       applications: ['homological-algebra'],
     },
@@ -311,8 +311,8 @@ export const categoryTheoryConcepts: MathConcept[] = [
     latex: '\\Omega: 1 \\to \\Omega',
     relations: {
       prerequisites: ['category-definition', 'limits-colimits'],
-      nextTopics: ['higher-topos'],
-      related: ['logic', 'set-theory'],
+      nextTopics: [],
+      related: ['logic', 'sets'],
       applications: ['foundations', 'geometry'],
     },
     tags: ['토포스', 'topos', '논리', 'logic'],

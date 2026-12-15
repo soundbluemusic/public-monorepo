@@ -40,7 +40,7 @@ export const informationTheoryConcepts: MathConcept[] = [
     relations: {
       prerequisites: ['probability', 'logarithm'],
       nextTopics: ['mutual-information', 'channel-capacity'],
-      related: ['thermodynamic-entropy'],
+      related: [],
       applications: ['compression', 'machine-learning'],
     },
     tags: ['섀넌', 'Shannon', '엔트로피', 'entropy'],
@@ -168,7 +168,7 @@ export const informationTheoryConcepts: MathConcept[] = [
     latex: 'D_{KL}(P||Q) = \\sum_x P(x) \\log \\frac{P(x)}{Q(x)}',
     relations: {
       prerequisites: ['probability', 'shannon-entropy'],
-      nextTopics: ['cross-entropy', 'js-divergence'],
+      nextTopics: [],
       related: ['mutual-information'],
       applications: ['machine-learning', 'statistics'],
     },
@@ -210,9 +210,9 @@ export const informationTheoryConcepts: MathConcept[] = [
     latex:
       'H(X) \\leq \\bar{L}_{\\mathrm{opt}} < H(X) + 1 \\quad (\\text{finite source, binary prefix code})',
     relations: {
-      prerequisites: ['shannon-entropy', 'coding-theory'],
-      nextTopics: ['huffman-coding', 'arithmetic-coding'],
-      related: ['data-compression'],
+      prerequisites: ['shannon-entropy'],
+      nextTopics: [],
+      related: [],
       applications: ['compression'],
     },
     tags: ['소스부호화', 'source', 'coding', 'compression'],
@@ -253,8 +253,8 @@ export const informationTheoryConcepts: MathConcept[] = [
     latex: 'd_{min} \\geq 2t + 1',
     relations: {
       prerequisites: ['linear-algebra', 'channel-capacity'],
-      nextTopics: ['ldpc-codes', 'turbo-codes'],
-      related: ['coding-theory'],
+      nextTopics: [],
+      related: [],
       applications: ['storage', 'communications'],
     },
     tags: ['오류정정', 'error-correcting', 'Hamming', 'coding'],
@@ -293,8 +293,8 @@ export const informationTheoryConcepts: MathConcept[] = [
     latex: 'R(D) = \\inf_{p(\\hat{x}|x):\\,\\mathbb{E}[d(X,\\hat{X})] \\le D} I(X;\\hat{X})',
     relations: {
       prerequisites: ['mutual-information', 'source-coding-theorem'],
-      nextTopics: ['quantization'],
-      related: ['lossy-compression'],
+      nextTopics: [],
+      related: [],
       applications: ['video-compression', 'audio-compression'],
     },
     tags: ['율왜곡', 'rate-distortion', '손실압축', 'lossy'],
@@ -333,9 +333,9 @@ export const informationTheoryConcepts: MathConcept[] = [
     },
     latex: 'h(X) = -\\int f(x) \\log f(x) \\, dx',
     relations: {
-      prerequisites: ['shannon-entropy', 'continuous-probability'],
-      nextTopics: ['gaussian-channel'],
-      related: ['entropy'],
+      prerequisites: ['shannon-entropy'],
+      nextTopics: [],
+      related: [],
       applications: ['continuous-communication'],
     },
     tags: ['미분', 'differential', 'continuous', 'entropy'],

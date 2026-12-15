@@ -84,7 +84,7 @@ export const symbolsConcepts: MathConcept[] = [
     relations: {
       prerequisites: [],
       nextTopics: ['product-notation', 'series'],
-      related: ['integral'],
+      related: [],
     },
     tags: ['시그마', '합', 'summation', 'sigma'],
   },
@@ -159,7 +159,7 @@ export const symbolsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: [],
-      nextTopics: ['factorial', 'combinations'],
+      nextTopics: ['combinations'],
       related: ['summation-notation'],
     },
     tags: ['파이', '곱', 'product', 'pi notation'],
@@ -245,8 +245,8 @@ export const symbolsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: [],
-      nextTopics: ['limits', 'improper-integrals'],
-      related: ['aleph-numbers'],
+      nextTopics: ['limit'],
+      related: [],
     },
     tags: ['무한', '극한', 'infinity', 'unbounded'],
   },
@@ -323,8 +323,8 @@ export const symbolsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['derivative'],
-      nextTopics: ['gradient', 'jacobian'],
-      related: ['total-derivative'],
+      nextTopics: [],
+      related: [],
     },
     tags: ['편미분', '다변수', 'partial', 'derivative'],
   },
@@ -421,8 +421,8 @@ export const symbolsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: [],
-      nextTopics: ['sets', 'venn-diagrams'],
-      related: ['logic-symbols'],
+      nextTopics: ['sets'],
+      related: [],
     },
     tags: ['집합', '원소', 'set', 'element'],
   },
@@ -514,8 +514,8 @@ export const symbolsConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['partial-derivative-symbol', 'vector-basics'],
-      nextTopics: ['divergence', 'curl', 'laplacian'],
+      prerequisites: ['partial-derivative-symbol'],
+      nextTopics: [],
       related: ['maxwell-equations'],
     },
     tags: ['나블라', '벡터미분', 'nabla', 'del'],
@@ -616,7 +616,7 @@ export const symbolsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['derivative'],
-      nextTopics: ['fundamental-theorem-calculus', 'integration-techniques'],
+      nextTopics: ['fundamental-theorem-calculus'],
       related: ['summation-notation'],
     },
     tags: ['적분', '미적분', 'integral', 'calculus'],
@@ -717,7 +717,7 @@ export const symbolsConcepts: MathConcept[] = [
       },
     },
     relations: {
-      prerequisites: ['logic-basics'],
+      prerequisites: [],
       nextTopics: ['predicate-logic', 'proof-methods'],
       related: ['set-notation'],
     },
@@ -820,7 +820,7 @@ export const symbolsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: [],
-      nextTopics: ['permutations', 'combinations', 'gamma-function'],
+      nextTopics: ['permutations', 'combinations'],
       related: ['product-notation'],
     },
     tags: ['팩토리얼', '계승', 'factorial', 'permutation'],
@@ -922,7 +922,7 @@ export const symbolsConcepts: MathConcept[] = [
     },
     relations: {
       prerequisites: ['factorial-notation'],
-      nextTopics: ['binomial-theorem', 'pascals-triangle'],
+      nextTopics: ['binomial-theorem'],
       related: ['combinations'],
     },
     tags: ['이항계수', '조합', 'binomial', 'choose'],
