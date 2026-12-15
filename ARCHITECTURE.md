@@ -13,7 +13,6 @@
 | App | Framework | Mode | 데이터 소스 | 배포 대상 |
 |:----|:----------|:-----|:-----------|:----------|
 | **Context** | **Astro 7** | **SSR** | Cloudflare D1 | **Cloudflare Workers** |
-| Permissive | Astro 7 | SSR | In-memory TypeScript | Cloudflare Workers |
 | Roots | Astro 7 | SSR | TypeScript JSON | Cloudflare Workers |
 
 > **모든 앱은 Astro 7 + Cloudflare Workers**로 배포됩니다 (`@astrojs/cloudflare` 어댑터).
@@ -146,7 +145,7 @@ SSR 모드에서 사이트맵은 D1에서 실시간 생성됩니다. 라우트 �
 
 ---
 
-## SSR Architecture - Roots / Permissive
+## SSR Architecture - Roots
 
 ### How It Works
 
@@ -170,13 +169,12 @@ Astro 7의 SSR 모드 + Cloudflare Workers로 **런타임에** 동적 페이지�
 | App | Dynamic Routes | Data Source |
 |:----|:---------------|:------------|
 | **Context** | 16,394 entries + 52 categories + 53 conversations | Cloudflare D1 |
-| **Permissive** | 120 libraries + 56 Web APIs + 25 categories + 153 tags | TypeScript (`app/data/libraries.ts`, `web-apis.ts`) |
 | **Roots** | 438 concepts + 18 fields | TypeScript (`app/data/concepts.ts`, `fields.ts`) |
 
 ### SSR Code Pattern (Astro)
 
 ```javascript
-// apps/permissive/astro.config.mjs (roots도 동일 구조)
+// apps/roots/astro.config.mjs
 import cloudflare from '@astrojs/cloudflare';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
@@ -251,7 +249,7 @@ const locale = getLocaleFromPath(Astro.url.pathname);
 
 ```
 Layer 3 (Apps + UI)     ┌─────────────────────────────────────────────┐
-                        │  apps/context, apps/roots, apps/permissive  │
+                        │  apps/context, apps/roots                   │
                         │  @soundblue/ui, @soundblue/features         │
                         └─────────────────────────────────────────────┘
                                             │
@@ -480,8 +478,8 @@ sitemap.xml (index)
 
 ```
 apps/context ─────────┬─── @soundblue/ui
-apps/roots ───────────┤    @soundblue/features
-apps/permissive ──────┘    @soundblue/pwa
+apps/roots ───────────┘    @soundblue/features
+                           @soundblue/pwa
                            │
                            ▼
                       @soundblue/i18n

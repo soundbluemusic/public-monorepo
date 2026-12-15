@@ -20,7 +20,7 @@ export interface FooterLink {
 
 export interface BaseFooterProps {
   /** Current app identifier for FamilySites */
-  appId: 'roots' | 'permissive';
+  appId: 'roots';
   /** Current locale */
   locale: 'en' | 'ko';
   /** Function to generate locale-prefixed paths */

@@ -186,20 +186,6 @@ test.describe('Mobile Dynamic Routes SEO', () => {
     expect(hasHorizontalScroll).toBe(false);
   });
 
-  test('Permissive: library page should work on mobile', async ({ page, baseURL }) => {
-    if (!baseURL?.includes('permissive')) {
-      test.skip();
-      return;
-    }
-
-    const response = await page.goto('/library/zod');
-    expect(response?.status()).toBe(200);
-
-    const hasHorizontalScroll = await page.evaluate(() => {
-      return document.documentElement.scrollWidth > document.documentElement.clientWidth;
-    });
-    expect(hasHorizontalScroll).toBe(false);
-  });
 });
 
 // =============================================================================

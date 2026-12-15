@@ -148,7 +148,6 @@ export const devServerDefaults = {
  */
 export const appPorts = {
   context: 3003,
-  permissive: 3004,
   roots: 3005,
 } as const;
 
@@ -182,7 +181,7 @@ import type { RuntimeCaching } from 'workbox-build';
  * PWA 런타임 캐싱 프리셋
  */
 export const pwaPresets: Record<string, RuntimeCaching[]> = {
-  /** Google Fonts 캐싱 (context, permissive 앱용) */
+  /** Google Fonts 캐싱 */
   googleFonts: [
     {
       urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
@@ -283,8 +282,8 @@ export function createAppViteConfig(options: AppViteConfigOptions) {
  * TanStack Start + Cloudflare Workers 앱 설정 옵션
  */
 export interface TanStackCloudflareConfigOptions {
-  /** 앱 이름 (context, roots, permissive) */
-  appName: 'context' | 'roots' | 'permissive';
+  /** 앱 이름 (context, roots) */
+  appName: 'context' | 'roots';
   /** SQLite alias 추가 (context만 필요) */
   sqliteAlias?: boolean;
 }

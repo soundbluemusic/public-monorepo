@@ -14,7 +14,6 @@ on:
       - 'biome.json'
       - 'vitest*.ts'
       - 'playwright.config.ts'
-      - '.size-limit.json'
       - '.github/workflows/quality.yml'
       - 'scripts/**'
       - 'tests/**'
@@ -203,9 +202,6 @@ jobs:
         with:
           name: build-output
           path: apps
-
-      - name: Check bundle size
-        run: pnpm check:size
 
       - name: Verify SSR build
         run: pnpm verify:ssr

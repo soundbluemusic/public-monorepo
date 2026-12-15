@@ -3,7 +3,7 @@
  * @environment universal
  *
  * UX Improvements:
- * - Same tab navigation for monorepo apps (context, roots, permissive)
+ * - Same tab navigation for monorepo apps (context, roots)
  * - External link indicator for outside apps
  * - Fade transition on same-tab navigation
  */

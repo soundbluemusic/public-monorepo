@@ -28,11 +28,6 @@ interface AllStats {
     fields: number;
     routes: number;
   };
-  permissive: {
-    libraries: number;
-    webApis: number;
-    routes: number;
-  };
   totalRoutes: number;
   generatedAt: string;
 }
@@ -109,44 +104,14 @@ function getRootsStats() {
 }
 
 /**
- * Permissive 앱 통계 수집.
- * SSoT는 apps/permissive/app/data/*.ts (TypeScript in-memory).
- * dynamic import는 빌드 부담이 크므로, 정규식으로 라이브러리/Web API
- * 항목을 카운트합니다.
- */
-function getPermissiveStats() {
-  const libraryOrderFile = join(
-    ROOT_DIR,
-    'apps/permissive/app/data/libraries/library-order.ts',
-  );
-  const webApisFile = join(ROOT_DIR, 'apps/permissive/app/data/web-apis.ts');
-
-  const libraries = countTsArrayItems(libraryOrderFile, /^ {2}'[^']+',?$/gm);
-  let webApis = 0;
-
-  const webApisContent = readOptionalTextFile(webApisFile);
-  if (webApisContent) {
-    const matches = webApisContent.match(/^ {4}name: '/gm);
-    webApis = matches ? matches.length : 0;
-  }
-
-  // 라우트: 정적 페이지만 (홈, libraries, web-api, tags, built-with x EN/KO + 404)
-  const routes = 9;
-
-  return { libraries, webApis, routes };
-}
-
-/**
  * 모든 통계 수집
  */
 function getAllStats(): AllStats {
   const roots = getRootsStats();
-  const permissive = getPermissiveStats();
 
   return {
     roots,
-    permissive,
-    totalRoutes: roots.routes + permissive.routes,
+    totalRoutes: roots.routes,
     generatedAt: new Date().toISOString(),
   };
 }
@@ -184,20 +149,10 @@ function getReadmeReplacements(stats: AllStats): Replacement[] {
       pattern: /\| \*\*Features\*\* \| \d+ concepts, \d+ fields \|/g,
       replacement: `| **Features** | ${stats.roots.concepts} concepts, ${stats.roots.fields} fields |`,
     },
-    // Permissive features
-    {
-      pattern: /\| \*\*Features\*\* \| \d+ libraries, \d+ Web APIs \|/g,
-      replacement: `| **Features** | ${stats.permissive.libraries} libraries, ${stats.permissive.webApis} Web APIs |`,
-    },
     // Roots routes in header
     {
       pattern: /> \*\*학습자를 위한 수학 문서\*\* \| [\d,]+ routes/g,
       replacement: `> **학습자를 위한 수학 문서** | ${stats.roots.routes.toLocaleString()} routes`,
-    },
-    // Permissive routes in header
-    {
-      pattern: /> \*\*무료 웹개발 자료 모음\*\* \| \d+ routes/g,
-      replacement: `> **무료 웹개발 자료 모음** | ${stats.permissive.routes} routes`,
     },
     // Project structure - apps routes
     {
@@ -285,60 +240,6 @@ function getRootsReadmeReplacements(stats: AllStats): Replacement[] {
 }
 
 /**
- * apps/permissive/README.md 업데이트를 위한 치환 규칙 생성
- */
-function getPermissiveReadmeReplacements(stats: AllStats): Replacement[] {
-  const libraries = stats.permissive.libraries;
-  const webApis = stats.permissive.webApis;
-  const ssg = stats.permissive.routes;
-  const enRoutes = Math.floor(ssg / 2);
-  const koRoutes = ssg - enRoutes;
-
-  return [
-    // Badge
-    {
-      pattern: /Routes-\d+-blue/g,
-      replacement: `Routes-${ssg}-blue`,
-    },
-    // Libraries count
-    {
-      pattern: /- \*\*\d+ Libraries\*\*/g,
-      replacement: `- **${libraries} Libraries**`,
-    },
-    // Web APIs count
-    {
-      pattern: /- \*\*\d+ Web APIs\*\*/g,
-      replacement: `- **${webApis} Web APIs**`,
-    },
-    // prerender routes
-    {
-      pattern: /├── prerender\(\) → \d+ static routes generated/g,
-      replacement: `├── prerender() → ${ssg} static routes generated`,
-    },
-    // Library routes
-    {
-      pattern: /│ {3}└── Library detail routes from data \(\d+ × 2 langs\)/g,
-      replacement: `│   └── Library detail routes from data (${libraries} × 2 langs)`,
-    },
-    // library html files
-    {
-      pattern: /├── library\/\{slug\}\/index\.html \(\d+ libraries × 2 langs\)/g,
-      replacement: `├── library/{slug}/index.html (${libraries} libraries × 2 langs)`,
-    },
-    // Route table library count
-    {
-      pattern: /\| `\/library\/:slug` \| ✓ \| ✓ \| \d+ \| Library detail page \|/g,
-      replacement: `| \`/library/:slug\` | ✓ | ✓ | ${libraries} | Library detail page |`,
-    },
-    // Total routes line
-    {
-      pattern: /\*\*Total:\*\* \d+ routes \(\d+ EN \+ \d+ KO\)/g,
-      replacement: `**Total:** ${ssg} routes (${enRoutes} EN + ${koRoutes} KO)`,
-    },
-  ];
-}
-
-/**
  * 파일 내용 업데이트
  */
 function updateFile(filePath: string, replacements: Replacement[]): boolean {
@@ -379,11 +280,6 @@ function main() {
   console.log(`  - Fields: ${stats.roots.fields}`);
   console.log(`  - Routes: ${stats.roots.routes}`);
 
-  console.log('\nPermissive App:');
-  console.log(`  - Libraries: ${stats.permissive.libraries}`);
-  console.log(`  - Web APIs: ${stats.permissive.webApis}`);
-  console.log(`  - Routes: ${stats.permissive.routes}`);
-
   console.log(`\nTotal Routes: ${stats.totalRoutes}`);
 
   if (isCheckOnly) {
@@ -400,11 +296,6 @@ function main() {
       if (metadata.apps.roots.concepts !== stats.roots.concepts) {
         mismatches.push(
           `metadata.json: Roots concepts (${metadata.apps.roots.concepts} → ${stats.roots.concepts})`,
-        );
-      }
-      if (metadata.apps.permissive.libraries !== stats.permissive.libraries) {
-        mismatches.push(
-          `metadata.json: Permissive libraries (${metadata.apps.permissive.libraries} → ${stats.permissive.libraries})`,
         );
       }
     }
@@ -433,15 +324,10 @@ function main() {
   const readmePath = join(ROOT_DIR, 'README.md');
   const claudeMdPath = join(ROOT_DIR, 'CLAUDE.md');
   const rootsReadmePath = join(ROOT_DIR, 'apps/roots/README.md');
-  const permissiveReadmePath = join(ROOT_DIR, 'apps/permissive/README.md');
 
   const readmeUpdated = updateFile(readmePath, getReadmeReplacements(stats));
   const claudeMdUpdated = updateFile(claudeMdPath, getClaudeMdReplacements(stats));
   const rootsReadmeUpdated = updateFile(rootsReadmePath, getRootsReadmeReplacements(stats));
-  const permissiveReadmeUpdated = updateFile(
-    permissiveReadmePath,
-    getPermissiveReadmeReplacements(stats),
-  );
 
   if (readmeUpdated) {
     console.log('✅ README.md updated');
@@ -459,12 +345,6 @@ function main() {
     console.log('✅ apps/roots/README.md updated');
   } else {
     console.log('ℹ️  apps/roots/README.md already in sync');
-  }
-
-  if (permissiveReadmeUpdated) {
-    console.log('✅ apps/permissive/README.md updated');
-  } else {
-    console.log('ℹ️  apps/permissive/README.md already in sync');
   }
 
   // GitHub Pages metadata.json 업데이트
@@ -491,10 +371,6 @@ function updateMetadataJson(filePath: string, stats: AllStats): boolean {
 
   const metadata = JSON.parse(content);
   const originalContent = JSON.stringify(metadata, null, 2);
-
-  // Permissive 통계 업데이트
-  metadata.apps.permissive.libraries = stats.permissive.libraries;
-  metadata.apps.permissive.webAPIs = stats.permissive.webApis;
 
   // Roots 통계 업데이트
   metadata.apps.roots.concepts = stats.roots.concepts;

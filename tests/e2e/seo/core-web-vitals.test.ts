@@ -416,18 +416,6 @@ test.describe('Dynamic Route Performance', () => {
     expect(loadTime).toBeLessThan(3000);
   });
 
-  test('Permissive: library page should load quickly', async ({ page, baseURL }) => {
-    if (!baseURL?.includes('3004')) {
-      test.skip();
-      return;
-    }
-
-    const startTime = Date.now();
-    await page.goto('/library/zod', { waitUntil: 'domcontentloaded' });
-    const loadTime = Date.now() - startTime;
-
-    expect(loadTime).toBeLessThan(3000);
-  });
 });
 
 // =============================================================================

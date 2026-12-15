@@ -9,22 +9,6 @@
  */
 
 export const APP_METADATA = {
-  permissive: {
-    name: 'Permissive',
-    subtitle: {
-      en: 'Web Development Resources',
-      ko: '웹 개발 리소스',
-      ja: 'Web開発リソース',
-    },
-    stats: {
-      libraries: 88,
-      webApis: 56,
-    },
-    url: 'https://permissive.soundbluemusic.com',
-    devPort: 3004,
-    mode: 'SSR' as const,
-    icon: 'setting',
-  },
   roots: {
     name: 'Roots',
     subtitle: {

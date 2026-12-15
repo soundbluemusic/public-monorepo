@@ -9,7 +9,7 @@ import { Aside } from '@astrojs/starlight/components';
 
 ```
 Layer 3 (Apps + UI)     ┌─────────────────────────────────────────────┐
-                        │  apps/context, apps/roots, apps/permissive  │
+                        │  apps/context, apps/roots                   │
                         │  @soundblue/ui, @soundblue/features         │
                         └─────────────────────────────────────────────┘
                                             │
@@ -62,8 +62,8 @@ import { Button } from '@soundblue/ui/components'; // L3 → L2 ❌
 
 ```
 apps/context ─────────┬─── @soundblue/ui
-apps/roots ───────────┤    @soundblue/features
-apps/permissive ──────┘    @soundblue/pwa
+apps/roots ───────────┘    @soundblue/features
+                           @soundblue/pwa
                            │
                            ▼
                       @soundblue/i18n

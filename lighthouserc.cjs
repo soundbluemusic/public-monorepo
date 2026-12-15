@@ -1,7 +1,6 @@
 // Lighthouse CI config for SSR apps (production URL testing)
 // Use APP environment variable to test different apps:
 // APP=context pnpm lhci
-// APP=permissive pnpm lhci
 // APP=roots pnpm lhci (default)
 //
 // Note: SSR apps don't have static index.html, so we test production URLs
@@ -10,7 +9,6 @@ const app = process.env.APP || 'roots';
 
 const PROD_URLS = {
   context: 'https://context.offline.observer',
-  permissive: 'https://permissive.soundbluemusic.com',
   roots: 'https://roots.soundbluemusic.com',
 };
 

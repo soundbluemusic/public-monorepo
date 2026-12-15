@@ -25,7 +25,6 @@
     "./schemas": "./src/schemas/index.ts",
     "./schemas/context": "./src/schemas/context/index.ts",
     "./schemas/roots": "./src/schemas/roots/index.ts",
-    "./schemas/permissive": "./src/schemas/permissive/index.ts",
     "./loaders": "./src/loaders/index.ts",
     "./metadata": "./src/metadata.ts"
   },

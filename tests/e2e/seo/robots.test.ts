@@ -32,11 +32,6 @@ const APPS = [
     path: 'apps/context/public/robots.txt',
     url: 'https://context.offline.observer',
   },
-  {
-    name: 'permissive',
-    path: 'apps/permissive/public/robots.txt',
-    url: 'https://permissive.soundbluemusic.com',
-  },
 ];
 
 for (const app of APPS) {

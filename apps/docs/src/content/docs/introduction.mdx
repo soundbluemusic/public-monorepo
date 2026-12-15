@@ -10,7 +10,6 @@ import { LinkCard, CardGrid } from '@astrojs/starlight/components';
 This is a monorepo containing three learning applications, all hosted on Cloudflare Workers:
 
 - **Context** — Korean dictionary for learners
-- **Permissive** — Web development resources
 - **Roots** — Math documentation
 
 All apps use **Server-Side Rendering (SSR)** for SEO optimization. No SPA mode.
@@ -19,7 +18,7 @@ All apps use **Server-Side Rendering (SSR)** for SEO optimization. No SPA mode.
 
 | Category | Technology |
 |:---------|:-----------|
-| Framework | Astro 7 + React 19 (Context/Permissive) |
+| Framework | Astro 7 + React 19 (Context) |
 | Language | TypeScript 6/7 |
 | Styling | Tailwind CSS v4 |
 | Database | Cloudflare D1 (Context) |
@@ -33,7 +32,7 @@ All apps use **Server-Side Rendering (SSR)** for SEO optimization. No SPA mode.
 <CardGrid>
   <LinkCard title="Quick Start" href="/public-monorepo/quick-start/" description="Get up and running in minutes" />
   <LinkCard title="Architecture" href="/public-monorepo/architecture/overview/" description="Learn about the project structure" />
-  <LinkCard title="Apps" href="/public-monorepo/apps/permissive/" description="Explore the three applications" />
+  <LinkCard title="Apps" href="/public-monorepo/apps/roots/" description="Explore the applications" />
   <LinkCard title="Contributing" href="/public-monorepo/contributing/guidelines/" description="How to contribute" />
 </CardGrid>
 

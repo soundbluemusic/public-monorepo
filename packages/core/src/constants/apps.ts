@@ -9,7 +9,7 @@ export type AppCategory = 'main' | 'learning' | 'tools';
  * Apps that open in the same tab (monorepo apps)
  * External apps open in a new tab
  */
-export const SAME_TAB_APPS = ['roots', 'permissive'] as const;
+export const SAME_TAB_APPS = ['roots'] as const;
 
 export const FAMILY_APPS = [
   {
@@ -31,16 +31,6 @@ export const FAMILY_APPS = [
     url: 'https://roots.soundbluemusic.com',
     icon: 'pi-square',
     category: 'learning' as AppCategory,
-  },
-  {
-    id: 'permissive',
-    name: 'Permissive',
-    nameKo: 'Permissive',
-    description: 'Free Web Dev Resources',
-    descriptionKo: '무료 웹개발 자료',
-    url: 'https://permissive.soundbluemusic.com',
-    icon: 'code',
-    category: 'tools' as AppCategory,
   },
   {
     id: 'tools',

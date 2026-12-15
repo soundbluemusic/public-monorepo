@@ -13,7 +13,6 @@ import { expect, test } from '@playwright/test';
 
 const apps = [
   { name: 'Context', baseUrl: 'http://localhost:3003', titlePattern: /Context/ },
-  { name: 'Permissive', baseUrl: 'http://localhost:3004', titlePattern: /Permissive/ },
   { name: 'Roots', baseUrl: 'http://localhost:3005', titlePattern: /Roots/ },
 ];
 
@@ -146,27 +145,5 @@ test.describe('Roots - Dynamic Concept Meta Tags', () => {
 
     const title = await page.title();
     expect(title).toMatch(/algebra|대수/i);
-  });
-});
-
-// Permissive 앱 전용: 동적 Library 페이지 메타 태그 검증
-test.describe('Permissive - Dynamic Library Meta Tags', () => {
-  const baseUrl = 'http://localhost:3004';
-
-  test('library page has dynamic meta tags', async ({ page }) => {
-    await page.goto(`${baseUrl}/library/react`);
-
-    const title = await page.title();
-    expect(title).toMatch(/react/i);
-
-    const description = await page.getAttribute('meta[name="description"]', 'content');
-    expect(description).toBeTruthy();
-  });
-
-  test('web-api page has correct meta tags', async ({ page }) => {
-    await page.goto(`${baseUrl}/web-api/fetch`);
-
-    const title = await page.title();
-    expect(title).toMatch(/fetch/i);
   });
 });

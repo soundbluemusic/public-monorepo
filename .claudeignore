@@ -48,8 +48,6 @@ apps/*/.inlang-plugins/
 
 # 대형 앱 데이터 (필요할 때 직접 열기)
 apps/roots/app/data/concepts/
-apps/permissive/app/data/libraries.ts
-apps/permissive/app/data/library-enrichment.ts
 
 # 대형 일회성 생성기 (유지보수할 때 직접 열기)
 scripts/generate-examples-all.ts

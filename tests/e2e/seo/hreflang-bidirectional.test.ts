@@ -177,57 +177,6 @@ test.describe('Context App - hreflang Bidirectional Validation', () => {
 });
 
 // =============================================================================
-// Permissive App - Bidirectional hreflang Tests
-// =============================================================================
-
-test.describe('Permissive App - hreflang Bidirectional Validation', () => {
-  test('homepage: bidirectional hreflang', async ({ page, baseURL }) => {
-    if (!baseURL?.includes('3004')) {
-      test.skip();
-      return;
-    }
-
-    await page.goto('/');
-    const enLinks = await getHreflangLinks(page);
-
-    await page.goto('/ko');
-    const koLinks = await getHreflangLinks(page);
-
-    expect(enLinks.length).toBeGreaterThanOrEqual(1);
-    expect(koLinks.length).toBeGreaterThanOrEqual(1);
-  });
-
-  test('library page: bidirectional hreflang', async ({ page, baseURL }) => {
-    if (!baseURL?.includes('3004')) {
-      test.skip();
-      return;
-    }
-
-    // English library page
-    await page.goto('/library/zod');
-    const enLinks = await getHreflangLinks(page);
-
-    // Korean library page
-    await page.goto('/ko/library/zod');
-    const koLinks = await getHreflangLinks(page);
-
-    const enToKo = enLinks.find((l) => l.hreflang === 'ko');
-    const koToEn = koLinks.find((l) => l.hreflang === 'en');
-
-    expect(enToKo).toBeDefined();
-    expect(koToEn).toBeDefined();
-
-    if (enToKo) {
-      expect(enToKo.href).toContain('/ko/library/zod');
-    }
-    if (koToEn) {
-      expect(koToEn.href).toContain('/library/zod');
-      expect(koToEn.href).not.toContain('/ko/library/');
-    }
-  });
-});
-
-// =============================================================================
 // Cross-Validation: All hreflang URLs Should Be Absolute HTTPS
 // =============================================================================
 
@@ -239,7 +188,6 @@ test.describe('hreflang URL Format Validation', () => {
       port: '3005',
       paths: ['/', '/ko', '/concept/sine-cosine', '/ko/concept/sine-cosine'],
     },
-    { app: 'permissive', port: '3004', paths: ['/', '/ko', '/library/zod', '/ko/library/zod'] },
   ];
 
   for (const { app, port, paths } of pages) {

@@ -1,6 +1,6 @@
 # 🎵 Public Monorepo
 
-**Three apps for learners (학습자를 위한 세 개의 앱)**
+**Apps for learners (학습자를 위한 앱)**
 
 🌐 **English** | [한국어](https://soundbluemusic.github.io/public-monorepo/ko/) | [日本語](https://soundbluemusic.github.io/public-monorepo/ja/)
 
@@ -15,7 +15,7 @@
 
 ## 📖 What is this?
 
-> 학습자를 위한 3개의 앱. Cloudflare Workers에서 호스팅됩니다.
+> 학습자를 위한 앱. Cloudflare Workers에서 호스팅됩니다.
 >
 > 📚 **[Documentation →](https://soundbluemusic.github.io/public-monorepo)**
 
@@ -24,16 +24,6 @@
 ---
 
 ## 🚀 Apps
-
-### 🔧 Permissive — Web Dev Resources
-> **오픈 웹개발 리소스** | SSR
-
-| | |
-|---|---|
-| **Live** | [permissive.soundbluemusic.com](https://permissive.soundbluemusic.com) |
-| **Source** | [apps/permissive/](apps/permissive) · [README](apps/permissive/README.md) · [config](apps/permissive/astro.config.mjs) |
-| **Data** | [apps/permissive/app/data/](apps/permissive/app/data) |
-| **Features** | 120 libraries, 56 Web APIs |
 
 ### 📐 Roots — Math Documentation
 > **학습자를 위한 수학 문서** | SSR
@@ -55,8 +45,7 @@ git clone https://github.com/soundbluemusic/public-monorepo.git
 cd public-monorepo && pnpm install
 
 # Run any app
-pnpm dev:permissive  # → http://localhost:3004
-pnpm dev:roots       # → http://localhost:3005
+pnpm dev:roots  # → http://localhost:3005
 ```
 
 > **Prerequisites:** Node.js ^22.23.4 / ^24.15.0 / ≥26, pnpm 12.21.0 · [package.json](package.json)
@@ -67,8 +56,7 @@ pnpm dev:roots       # → http://localhost:3005
 
 ```
 public-monorepo/
-├── apps/                → 2 applications (+ docs site)
-│   ├── permissive/      → Web dev resources (SSR)
+├── apps/                → 1 application (+ docs site)
 │   └── roots/           → Math documentation (SSR)
 ├── packages/            → 10 shared packages
 │   ├── core/            → [L0] validation, utils, types
@@ -93,11 +81,11 @@ public-monorepo/
 
 | Category | Technology | Source |
 |:---------|:-----------|:-------|
-| **Framework** | Astro 7 (SSR) | [apps/*/src/pages/](apps/permissive/src/pages) |
+| **Framework** | Astro 7 (SSR) | [apps/*/src/pages/](apps/roots/src/pages) |
 | **Language** | TypeScript 6.0.3 (apps) / 7.0.2 (shared packages) | [tsconfig.json](tsconfig.json) |
 | **Styling** | Tailwind CSS v4 | [packages/config/](packages/config) |
 | **Search** | MiniSearch | [packages/search/](packages/search) |
-| **i18n** | Astro built-in `i18n` config (`/ko/*`) | [astro.config.mjs](apps/permissive/astro.config.mjs) |
+| **i18n** | Astro built-in `i18n` config (`/ko/*`) | [astro.config.mjs](apps/roots/astro.config.mjs) |
 | **SEO** | Meta Factory | [packages/seo/](packages/seo) |
 | **Storage** | IndexedDB (Dexie) | [packages/platform/](packages/platform) |
 | **PWA** | Service Worker (Context only) | [packages/pwa/](packages/pwa) |
@@ -114,7 +102,6 @@ public-monorepo/
 
 | Command | Description |
 |:--------|:------------|
-| `pnpm dev:permissive` | Run Permissive → http://localhost:3004 |
 | `pnpm dev:roots` | Run Roots → http://localhost:3005 |
 
 ### Build
@@ -122,7 +109,6 @@ public-monorepo/
 | Command | Description |
 |:--------|:------------|
 | `pnpm build` | Build all apps ([Turborepo](turbo.json) cached) |
-| `pnpm build:permissive` | Build Permissive → `dist/client` |
 | `pnpm build:roots` | Build Roots → `dist/client` |
 
 ### Quality Checks

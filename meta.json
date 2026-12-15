@@ -4,11 +4,6 @@
     "fields": 18,
     "routes": 920
   },
-  "permissive": {
-    "libraries": 120,
-    "webApis": 56,
-    "routes": 9
-  },
-  "totalRoutes": 929,
-  "generatedAt": "2026-12-14T08:29:59.345Z"
+  "totalRoutes": 920,
+  "generatedAt": "2026-12-15T03:15:35.883Z"
 }
