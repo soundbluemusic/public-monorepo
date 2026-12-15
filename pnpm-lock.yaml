@@ -314,9 +314,6 @@ importers:
       '@rsbuild/core':
         specifier: ^2.3.2
         version: 2.3.2
-      '@size-limit/file':
-        specifier: ^14.3.0
-        version: 14.3.0(size-limit@14.3.0)
       '@tailwindcss/forms':
         specifier: ^0.5.11
         version: 0.5.11(tailwindcss@4.3.5)
@@ -407,9 +404,6 @@ importers:
       sharp:
         specifier: ^0.35.5
         version: 0.35.5(@types/node@26.6.6)
-      size-limit:
-        specifier: ^14.3.0
-        version: 14.3.0
       skott:
         specifier: ^0.35.12
         version: 0.35.12(supports-color@10.2.2)
@@ -3883,12 +3877,6 @@ packages:
     resolution: {integrity: sha512-P1Cz1dWaFfR4IR+U13mqqiGsLFf1KbayybWwdd2vfctdV6hDpUkgCY0nKOLLTMSoRd/jJNjtbqzf13K8DCCXQw==}
     engines: {node: '>=18'}
 
-  '@size-limit/file@14.3.0':
-    resolution: {integrity: sha512-GWKOi0rorXPbYmwbT926Z91t28rg5gd5hv8ywY1FNcaYf8NbibgK5K5YabYbLkV6KpGwuuixBRtIzl3ZpPzUfw==}
-    engines: {node: ^22.19.0 || ^24.5.0 || >=26.0.0}
-    peerDependencies:
-      size-limit: 14.3.0
-
   '@solid-primitives/event-listener@2.4.6':
     resolution: {integrity: sha512-5I0YJcTVYIWoMmgBSROBZGcz+ymhew/pGTg2dHW74BUjFKsV8Li4bOZYl0YAGP4mHw5o4UBd9/BEesqBci3wxw==}
     peerDependencies:
@@ -6520,10 +6508,6 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  lilconfig@3.1.5:
-    resolution: {integrity: sha512-aRAOI9Ia43ygL4o1EOmC/sc/0OFxrm7qcQngiIyWaqVnSnz932ybJ07zyCcgMNGSDP8Yxaf88Xj1zHEXmvQ4SA==}
-    engines: {node: '>=14'}
-
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
@@ -7474,11 +7458,6 @@ packages:
   sisteransi@2.0.0:
     resolution: {integrity: sha512-2WCqLdt12eN6ehLI50S2/ZxoowXU3DD1KVPRyVP0WEsFahrGZZmCdq1K59qjJljMRIDTwx1D9YaRK+hDneBUMg==}
     engines: {node: '>=20'}
-
-  size-limit@14.3.0:
-    resolution: {integrity: sha512-SoT7DtEYQ9AkOIyrNmmHu8IyJyA3P/Q6EUVjUUinT0iBuaI6IOpWxwyI+teUxg8WdLwcTwbu9moKvw/LGlCE7g==}
-    engines: {node: ^22.19.0 || ^24.5.0 || >=26.0.0}
-    hasBin: true
 
   skott-webapp@2.4.0:
     resolution: {integrity: sha512-RePxVb9NTUEhrSCATTKl8cQBBTetVCUCBauQvU0+3PAGLAopQnMRcYKM34l8XchoF3x42GbSYlPxzDG77CkwJA==}
@@ -11425,10 +11404,6 @@ snapshots:
 
   '@sindresorhus/is@7.2.0': {}
 
-  '@size-limit/file@14.3.0(size-limit@14.3.0)':
-    dependencies:
-      size-limit: 14.3.0
-
   '@solid-primitives/event-listener@2.4.6(solid-js@1.9.19)':
     dependencies:
       '@solid-primitives/utils': 6.4.1(solid-js@1.9.19)
@@ -14318,8 +14293,6 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  lilconfig@3.1.5: {}
-
   lines-and-columns@1.2.4: {}
 
   locate-path@5.0.0:
@@ -15428,11 +15401,6 @@ snapshots:
       totalist: 3.0.1
 
   sisteransi@2.0.0: {}
-
-  size-limit@14.3.0:
-    dependencies:
-      lilconfig: 3.1.5
-      nanospinner: 1.2.2
 
   skott-webapp@2.4.0:
     dependencies:
