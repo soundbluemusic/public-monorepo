@@ -7,12 +7,6 @@ const apps = [
     samplePath: '/entry/annyeong',
   },
   {
-    name: 'permissive',
-    baseURL:
-      process.env.PLAYWRIGHT_BASE_URL_PERMISSIVE ?? 'https://permissive.soundbluemusic.com',
-    samplePath: '/web-api/fetch-api',
-  },
-  {
     name: 'roots',
     baseURL: process.env.PLAYWRIGHT_BASE_URL_ROOTS ?? 'https://roots.soundbluemusic.com',
     samplePath: '/concept/pythagorean-theorem',

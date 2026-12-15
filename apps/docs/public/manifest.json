@@ -1,7 +1,7 @@
 {
   "name": "SoundBlue Docs",
   "short_name": "SB Docs",
-  "description": "Complete documentation for Context, Permissive, and Roots applications",
+  "description": "Complete documentation for Context and Roots applications",
   "start_url": "/public-monorepo/",
   "scope": "/public-monorepo/",
   "display": "standalone",

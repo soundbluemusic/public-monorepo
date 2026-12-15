@@ -9,14 +9,12 @@ Validates and loads structured learning data across three apps:
 
 - **Context** — 16,394 Korean dictionary entries, 52 categories
 - **Roots** — 438 math concepts, 18 fields
-- **Permissive** — 110 open-source libraries, 56 Web APIs
 
 ## Part of soundblue
 
 | App | Description | Live |
 |:----|:------------|:-----|
 | **Context** | Korean dictionary (16,394 entries) | [context.offline.observer](https://context.offline.observer) |
-| **Permissive** | Web dev resources (110 libraries) | [permissive.soundbluemusic.com](https://permissive.soundbluemusic.com) |
 | **Roots** | Math documentation (438 concepts) | [roots.soundbluemusic.com](https://roots.soundbluemusic.com) |
 
 ## Exports
@@ -26,7 +24,6 @@ Validates and loads structured learning data across three apps:
 import { EntrySchema, ConceptSchema } from '@soundblue/data/schemas';
 import { ContextEntrySchema } from '@soundblue/data/schemas/context';
 import { RootsConceptSchema } from '@soundblue/data/schemas/roots';
-import { PermissiveLibrarySchema } from '@soundblue/data/schemas/permissive';
 
 // Data loaders
 import { createDataLoader, loadJson, loadJsonDirectory } from '@soundblue/data/loaders';

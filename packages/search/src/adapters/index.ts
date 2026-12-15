@@ -5,5 +5,4 @@
  */
 
 export { contextSearchConfig } from './context';
-export { librarySearchConfig, webApiSearchConfig } from './permissive';
 export { rootsSearchConfig } from './roots';

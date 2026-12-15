@@ -227,60 +227,6 @@ test.describe('context - Specific Button Tests', () => {
   });
 });
 
-// Permissive app specific tests
-test.describe('permissive - Specific Button Tests', () => {
-  test.beforeEach(({}, testInfo) => {
-    test.skip(testInfo.project.name !== 'permissive', 'Permissive-only tests.');
-  });
-
-  test('menu button should open and close sidebar on mobile', async ({ page }) => {
-    await page.setViewportSize({ width: 375, height: 667 });
-    await page.goto('/');
-
-    const menuButton = page.getByRole('button', { name: 'Open Menu', exact: true });
-    const sidebar = page.locator('aside[data-sidebar]');
-    await expect(menuButton).toBeVisible();
-    await expect
-      .poll(() => sidebar.evaluate((el) => el.getBoundingClientRect().right))
-      .toBeLessThanOrEqual(0);
-
-    await menuButton.click();
-    await expect.poll(() => sidebar.evaluate((el) => el.getBoundingClientRect().left)).toBe(0);
-    await expect(sidebar.getByRole('navigation')).toBeVisible();
-
-    // Click the backdrop outside the sidebar and verify it moves off screen again.
-    await page.mouse.click(350, 400);
-    await expect
-      .poll(() => sidebar.evaluate((el) => el.getBoundingClientRect().right))
-      .toBeLessThanOrEqual(0);
-  });
-
-  test('navigation links should work', async ({ page }) => {
-    await page.goto('/');
-
-    // Test Web API link
-    const webApiLink = page.locator('a[href="/web-api"], a[href="/ko/web-api"]').first();
-    await webApiLink.click();
-
-    await page.waitForLoadState('networkidle');
-
-    // Check URL changed
-    const url = page.url();
-    expect(url).toContain('web-api');
-  });
-
-  test('external links should have correct attributes', async ({ page }) => {
-    await page.goto('/');
-
-    // Find GitHub link
-    const githubLink = page.locator('a[href*="github.com"]').first();
-
-    // Check attributes
-    await expect(githubLink).toHaveAttribute('target', '_blank');
-    await expect(githubLink).toHaveAttribute('rel', 'noopener noreferrer');
-  });
-});
-
 // Roots app specific tests
 test.describe('roots - Specific Button Tests', () => {
   test.beforeEach(({}, testInfo) => {

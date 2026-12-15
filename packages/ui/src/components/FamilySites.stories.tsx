@@ -11,7 +11,7 @@ const meta = {
   argTypes: {
     currentAppId: {
       control: 'select',
-      options: ['roots', 'permissive'],
+      options: ['roots'],
       description: 'Current app ID to exclude from the list',
     },
     variant: {
@@ -33,7 +33,7 @@ type Story = StoryObj<typeof meta>;
 // Footer variant - English
 export const FooterEnglish: Story = {
   args: {
-    currentAppId: 'permissive',
+    currentAppId: 'roots',
     variant: 'footer',
     locale: 'en',
   },
@@ -42,7 +42,7 @@ export const FooterEnglish: Story = {
 // Footer variant - Korean
 export const FooterKorean: Story = {
   args: {
-    currentAppId: 'permissive',
+    currentAppId: 'roots',
     variant: 'footer',
     locale: 'ko',
   },
@@ -67,7 +67,7 @@ export const SidebarEnglish: Story = {
 // Sidebar variant - Korean
 export const SidebarKorean: Story = {
   args: {
-    currentAppId: 'permissive',
+    currentAppId: 'roots',
     variant: 'sidebar',
     locale: 'ko',
   },

@@ -31,7 +31,7 @@
 
   <!-- Subtitle -->
   <text x="260" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="28" fill="#a0a0a0">
-    Complete documentation for Context, Permissive, and Roots
+    Complete documentation for Context and Roots
   </text>
 
   <!-- App badges -->
@@ -40,13 +40,9 @@
     <rect x="0" y="0" width="180" height="50" rx="25" fill="#1e3a5f"/>
     <text x="90" y="33" font-family="system-ui, sans-serif" font-size="20" fill="#60a5fa" text-anchor="middle">Context</text>
 
-    <!-- Permissive badge -->
-    <rect x="200" y="0" width="180" height="50" rx="25" fill="#1e3a5f"/>
-    <text x="290" y="33" font-family="system-ui, sans-serif" font-size="20" fill="#60a5fa" text-anchor="middle">Permissive</text>
-
     <!-- Roots badge -->
-    <rect x="400" y="0" width="180" height="50" rx="25" fill="#1e3a5f"/>
-    <text x="490" y="33" font-family="system-ui, sans-serif" font-size="20" fill="#60a5fa" text-anchor="middle">Roots</text>
+    <rect x="200" y="0" width="180" height="50" rx="25" fill="#1e3a5f"/>
+    <text x="290" y="33" font-family="system-ui, sans-serif" font-size="20" fill="#60a5fa" text-anchor="middle">Roots</text>
   </g>
 
   <!-- Stats at bottom -->

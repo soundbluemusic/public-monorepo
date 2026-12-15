@@ -20,23 +20,11 @@ jobs:
             --account "$CLOUDFLARE_ACCOUNT_ID" \
             --yes || echo "ro0ts deployments deletion done"
 
-          echo "=== Step 2: Delete ALL permissive deployments ==="
-          cf-bulk-delete delete pages permissive \
-            --token "$CLOUDFLARE_API_TOKEN" \
-            --account "$CLOUDFLARE_ACCOUNT_ID" \
-            --yes || echo "permissive deployments deletion done"
-
-          echo "=== Step 3: Destroy ro0ts project ==="
+          echo "=== Step 2: Destroy ro0ts project ==="
           cf-bulk-delete destroy pages ro0ts \
             --token "$CLOUDFLARE_API_TOKEN" \
             --account "$CLOUDFLARE_ACCOUNT_ID" \
             --yes || echo "ro0ts project destruction done"
-
-          echo "=== Step 4: Destroy permissive project ==="
-          cf-bulk-delete destroy pages permissive \
-            --token "$CLOUDFLARE_API_TOKEN" \
-            --account "$CLOUDFLARE_ACCOUNT_ID" \
-            --yes || echo "permissive project destruction done"
 
       - name: Verify deletion
         env:

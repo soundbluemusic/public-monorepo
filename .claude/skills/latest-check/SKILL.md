@@ -71,7 +71,7 @@ allowed_domains:
 
 | 주제 | 데이터 소스 | 프로젝트 관련성 |
 |------|------------|----------------|
-| Cloudflare Workers | 공식 문서 (절대 날짜) | Context, Permissive 앱 호스팅 |
+| Cloudflare Workers | 공식 문서 (절대 날짜) | Roots 앱 호스팅 |
 | Cloudflare D1 | 공식 문서 (절대 날짜) | Context 앱 데이터베이스 |
 | TanStack Router/Start | GitHub API | 모든 앱 라우팅 |
 | Tailwind CSS v4 | GitHub API | UI 스타일링 |

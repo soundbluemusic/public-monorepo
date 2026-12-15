@@ -247,25 +247,6 @@ test.describe('Roots App - Concept URL Handling', () => {
 });
 
 // =============================================================================
-// Permissive App Specific Redirects
-// =============================================================================
-
-test.describe('Permissive App - Library URL Handling', () => {
-  test('library URLs should be consistent', async ({ page, baseURL }) => {
-    if (!baseURL?.includes('3004')) {
-      test.skip();
-      return;
-    }
-
-    const response = await page.goto('/library/zod');
-    expect(response?.status()).toBe(200);
-
-    const finalUrl = page.url();
-    expect(finalUrl).toContain('/library/zod');
-  });
-});
-
-// =============================================================================
 // Response Headers for Redirects
 // =============================================================================
 

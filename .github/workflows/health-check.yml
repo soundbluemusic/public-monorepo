@@ -11,34 +11,6 @@ jobs:
     name: Production Health Check
     runs-on: ubuntu-latest
     steps:
-      - name: Check Permissive App
-        run: |
-          echo "🔍 Checking Permissive App..."
-          FAILED=0
-
-          # Homepage
-          HTTP_CODE=$(curl -sL -o /dev/null -w "%{http_code}" "https://permissive.soundbluemusic.com/")
-          if [ "$HTTP_CODE" != "200" ]; then
-            echo "❌ Permissive homepage returned HTTP $HTTP_CODE"
-            FAILED=1
-          else
-            echo "✅ Permissive homepage: HTTP 200"
-          fi
-
-          # Library page
-          HTTP_CODE=$(curl -sL -o /dev/null -w "%{http_code}" "https://permissive.soundbluemusic.com/library/react")
-          if [ "$HTTP_CODE" != "200" ]; then
-            echo "❌ Permissive library page returned HTTP $HTTP_CODE"
-            FAILED=1
-          else
-            echo "✅ Permissive library page: HTTP 200"
-          fi
-
-          if [ "$FAILED" -eq 1 ]; then
-            echo "::error::Permissive App health check failed"
-            exit 1
-          fi
-
       - name: Check Roots App
         run: |
           echo "🔍 Checking Roots App..."
@@ -72,7 +44,6 @@ jobs:
           echo "🔍 Checking response times..."
 
           for URL in \
-            "https://permissive.soundbluemusic.com/" \
             "https://roots.soundbluemusic.com/"
           do
             TIME=$(curl -sL -o /dev/null -w "%{time_total}" "$URL")

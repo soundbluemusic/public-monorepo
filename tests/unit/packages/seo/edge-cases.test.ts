@@ -629,17 +629,4 @@ describe('App-Specific SEO Scenarios', () => {
     });
   });
 
-  describe('Permissive App - Web Dev Resources', () => {
-    it('should generate valid SEO for library page', () => {
-      const meta = generateSEOMeta({
-        title: 'React - Permissive Web Development Resources',
-        description:
-          'A JavaScript library for building user interfaces. MIT licensed, open source.',
-        url: 'https://permissive.soundbluemusic.com/library/react',
-        locale: 'en_US',
-      });
-
-      expect(meta.find((m) => 'title' in m)).toBeDefined();
-    });
-  });
 });

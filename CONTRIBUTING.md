@@ -29,7 +29,6 @@ pnpm dev:context     # → http://localhost:3003
 | App | Mode | Data Source |
 |:----|:-----|:------------|
 | Context | SSR + D1 | Cloudflare D1 |
-| Permissive | SSR | Cloudflare D1 |
 | Roots | SSR | Cloudflare D1 |
 
 | Prohibited | Why |
