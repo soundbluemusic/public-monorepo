@@ -23,14 +23,6 @@ user_agent = "Mozilla/5.0 (compatible; lychee/0.22; +https://github.com/lycheeve
 # 허용할 HTTP 상태 코드
 accept = [200, 204, 206, 301, 302, 307, 308]
 
-# 다른 주소로 바꿔서 검사할 URL
-remap = [
-  # npm 웹사이트(www.npmjs.com)는 자동 검사기를 403으로 막는다.
-  # 같은 패키지를 공식 조회 주소(registry.npmjs.org)로 확인한다.
-  # 패키지가 있으면 200, 없으면 404라서 깨진 링크는 그대로 잡힌다.
-  "^https://www\\.npmjs\\.com/package/(.+)$ https://registry.npmjs.org/$1",
-]
-
 # 제외할 URL 패턴
 exclude = [
   # 소셜 미디어 (rate limit 자주 발생)

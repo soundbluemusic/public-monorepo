@@ -8,7 +8,6 @@
  *
  * ⚠️ SPA 금지: 이 프로젝트는 SSR만 사용합니다 (SEO 필수).
  *   - Context: SSR + D1
- *   - Permissive: SSR
  *   - Roots: SSR
  * output: 'static'으로 바뀌면 빈 HTML이 생성되어 검색 엔진 노출이 불가능합니다.
  */
@@ -24,12 +23,6 @@ interface AppConfig {
 }
 
 const apps: AppConfig[] = [
-  {
-    name: 'permissive',
-    serverDir: 'apps/permissive/dist/server',
-    clientDir: 'apps/permissive/dist/client',
-    astroConfig: 'apps/permissive/astro.config.mjs',
-  },
   {
     name: 'roots',
     serverDir: 'apps/roots/dist/server',

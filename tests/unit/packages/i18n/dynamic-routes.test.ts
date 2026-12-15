@@ -377,24 +377,5 @@ describe('i18n Dynamic Routes', () => {
       });
     });
 
-    describe('Permissive app', () => {
-      const permissiveRoutes = [
-        '/library/:slug',
-        '/ko/library/:slug',
-        '/web-api/:slug',
-        '/ko/web-api/:slug',
-        '/libraries',
-        '/ko/libraries',
-      ];
-
-      it('should have matching en/ko route pairs', () => {
-        const enRoutes = permissiveRoutes.filter((r) => !r.startsWith('/ko'));
-        const koRoutes = permissiveRoutes
-          .filter((r) => r.startsWith('/ko'))
-          .map((r) => r.slice(3));
-
-        expect(enRoutes.sort()).toEqual(koRoutes.sort());
-      });
-    });
   });
 });

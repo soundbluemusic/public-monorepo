@@ -3,20 +3,19 @@ name: Production E2E Tests
 on:
   # 배포 후 자동 실행
   workflow_run:
-    workflows: ['Deploy Permissive', 'Deploy Roots']
+    workflows: ['Deploy Roots']
     types:
       - completed
   # 수동 실행
   workflow_dispatch:
     inputs:
       app:
-        description: 'App to test (permissive, roots, all)'
+        description: 'App to test (roots, all)'
         required: true
         default: 'all'
         type: choice
         options:
           - all
-          - permissive
           - roots
 
 jobs:
@@ -48,16 +47,10 @@ jobs:
       - name: Run E2E tests against production
         run: |
           # 프로덕션 URL 설정
-          export PLAYWRIGHT_BASE_URL_PERMISSIVE="https://permissive.soundbluemusic.com"
           export PLAYWRIGHT_BASE_URL_ROOTS="https://roots.soundbluemusic.com"
 
           # 테스트 대상 결정
           APP="${{ github.event.inputs.app || 'all' }}"
-
-          if [ "$APP" = "all" ] || [ "$APP" = "permissive" ]; then
-            echo "🧪 Testing Permissive (production)..."
-            pnpm exec playwright test --project=permissive-prod || FAILED=1
-          fi
 
           if [ "$APP" = "all" ] || [ "$APP" = "roots" ]; then
             echo "🧪 Testing Roots (production)..."

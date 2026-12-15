@@ -1,6 +1,6 @@
 /**
  * @fileoverview 공통 사이드바 컴포넌트
- * roots/context/permissive 앱에서 공통으로 사용
+ * roots/context 앱에서 공통으로 사용
  *
  * NOTE: TanStack Start 앱은 LinkComponent prop으로 TanStack Router의 Link를 전달해야 함
  */

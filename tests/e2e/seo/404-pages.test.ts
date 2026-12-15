@@ -176,32 +176,6 @@ test.describe('Roots App - 404 for Invalid Concept', () => {
 });
 
 // =============================================================================
-// Permissive App - 404 for Invalid Library
-// =============================================================================
-
-test.describe('Permissive App - 404 for Invalid Library', () => {
-  test('should return 404 for non-existent library', async ({ page, baseURL }) => {
-    if (!baseURL?.includes('3004')) {
-      test.skip();
-      return;
-    }
-
-    const response = await page.goto('/library/fake-library-that-does-not-exist');
-    expect(response?.status()).toBe(404);
-  });
-
-  test('should return 404 for non-existent web API', async ({ page, baseURL }) => {
-    if (!baseURL?.includes('3004')) {
-      test.skip();
-      return;
-    }
-
-    const response = await page.goto('/web-api/non-existent-api');
-    expect(response?.status()).toBe(404);
-  });
-});
-
-// =============================================================================
 // Security: 404 Should Not Leak Information
 // =============================================================================
 

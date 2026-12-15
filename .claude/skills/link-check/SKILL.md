@@ -17,7 +17,7 @@ description: 프로덕션 URL 링크 무결성 검사. lychee로 깨진 링크, 
 
 ```bash
 # 전체 앱 검사
-lychee --config .lychee.toml https://context.offline.observer https://permissive.soundbluemusic.com https://roots.soundbluemusic.com
+lychee --config .lychee.toml https://roots.soundbluemusic.com
 
 # 개별 앱 검사 (인자로 앱 이름 전달 시)
 lychee --config .lychee.toml https://context.offline.observer
@@ -28,7 +28,6 @@ lychee --config .lychee.toml https://context.offline.observer
 | 앱         | URL                                   |
 | ---------- | ------------------------------------- |
 | context    | https://context.offline.observer    |
-| permissive | https://permissive.soundbluemusic.com |
 | roots      | https://roots.soundbluemusic.com      |
 
 ## 오류 발견 시 자동 처리

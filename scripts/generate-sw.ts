@@ -5,7 +5,7 @@
  * This is used instead of VitePWA because VitePWA doesn't work well with SSR frameworks.
  *
  * Usage: tsx scripts/generate-sw.ts <app-name>
- * Example: tsx scripts/generate-sw.ts permissive
+ * Example: tsx scripts/generate-sw.ts roots
  */
 
 import path from 'node:path';
@@ -15,7 +15,7 @@ const appName = process.argv[2];
 
 if (!appName) {
   console.error('Usage: tsx scripts/generate-sw.ts <app-name>');
-  console.error('Example: tsx scripts/generate-sw.ts permissive');
+  console.error('Example: tsx scripts/generate-sw.ts roots');
   process.exit(1);
 }
 

@@ -2,7 +2,7 @@
  * Paraglide Message Generator
  *
  * Generates minimal Paraglide-compatible message functions from JSON files.
- * Used by context and permissive apps.
+ * Used by context app.
  *
  * @module @soundblue/i18n/build
  * @environment build-only

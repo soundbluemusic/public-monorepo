@@ -2,10 +2,7 @@
 import { resolve } from 'node:path';
 import { auditSite } from './lib/link-audit';
 
-for (const [site, port] of [
-  ['permissive', 3004],
-  ['roots', 3005],
-] as const) {
+for (const [site, port] of [['roots', 3005]] as const) {
   try {
     const report = await auditSite(
       `http://localhost:${port}`,

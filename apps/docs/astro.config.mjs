@@ -7,7 +7,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'SoundBlue Docs',
-      description: 'Documentation for Context, Permissive, and Roots applications',
+      description: 'Documentation for Context and Roots applications',
       head: [
         // Open Graph image
         {
@@ -107,10 +107,7 @@ export default defineConfig({
         {
           label: 'Apps',
           translations: { ko: '앱', ja: 'アプリ' },
-          items: [
-            { label: 'Permissive', link: '/apps/permissive/' },
-            { label: 'Roots', link: '/apps/roots/' },
-          ],
+          items: [{ label: 'Roots', link: '/apps/roots/' }],
         },
         {
           label: 'Architecture',

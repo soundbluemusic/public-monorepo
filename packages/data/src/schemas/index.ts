@@ -40,9 +40,6 @@ export {
   TranslationsSchema,
   VariationsSchema,
 } from './context';
-export type { Library, WebAPI } from './permissive';
-// Permissive App
-export { LibrarySchema, WebAPISchema } from './permissive';
 export type {
   Application,
   ChartData,

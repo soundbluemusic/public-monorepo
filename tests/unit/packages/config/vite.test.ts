@@ -44,7 +44,6 @@ const devServerDefaults = {
 
 const appPorts = {
   context: 3003,
-  permissive: 3004,
   roots: 3005,
 } as const;
 
@@ -192,10 +191,6 @@ describe('@soundblue/config - Vite', () => {
   describe('appPorts', () => {
     it('should have correct port for context', () => {
       expect(appPorts.context).toBe(3003);
-    });
-
-    it('should have correct port for permissive', () => {
-      expect(appPorts.permissive).toBe(3004);
     });
 
     it('should have correct port for roots', () => {
@@ -441,14 +436,6 @@ describe('@soundblue/config - Vite', () => {
       });
 
       expect(config.server.port).toBe(3003);
-    });
-
-    it('should create valid config for permissive app', () => {
-      const config = createAppViteConfig({
-        port: appPorts.permissive,
-      });
-
-      expect(config.server.port).toBe(3004);
     });
 
     it('should create valid config for roots app', () => {

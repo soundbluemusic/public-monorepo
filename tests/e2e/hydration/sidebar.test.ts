@@ -248,38 +248,3 @@ test.describe('Roots Sidebar Hydration', () => {
     expect(htmlClass).toContain('sidebar-collapsed');
   });
 });
-
-// Permissive 앱 사이드바 테스트
-test.describe('Permissive Sidebar Hydration', () => {
-  test.beforeEach(async ({ page }) => {
-    await page.addInitScript(() => {
-      localStorage.removeItem('settings-storage');
-    });
-  });
-
-  test('sidebar state persists in Permissive app', async ({ page }, testInfo) => {
-    test.skip(testInfo.project.name !== 'permissive', 'Permissive-only sidebar tests');
-
-    await page.setViewportSize({ width: 1280, height: 800 });
-    await page.goto('/');
-    await page.waitForLoadState('networkidle');
-
-    const collapseButton = page.locator('[data-sidebar-collapse]');
-    if ((await collapseButton.count()) === 0) {
-      test.skip(true, 'No sidebar collapse button found');
-      return;
-    }
-
-    // 사이드바 접기
-    await collapseButton.click();
-    await page.waitForTimeout(300);
-
-    // 페이지 이동
-    await page.goto('/libraries');
-    await page.waitForLoadState('networkidle');
-
-    // 상태 유지 확인
-    const htmlClass = await page.locator('html').getAttribute('class');
-    expect(htmlClass).toContain('sidebar-collapsed');
-  });
-});

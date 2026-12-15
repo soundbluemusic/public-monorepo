@@ -66,11 +66,7 @@ const DEPRECATED_PATTERNS: DeprecatedPattern[] = [
 /**
  * 검사할 파일 패턴
  */
-const FILE_PATTERNS = [
-  'apps/roots/app/**/*.{ts,tsx}',
-  'apps/permissive/app/**/*.{ts,tsx}',
-  'packages/**/src/**/*.{ts,tsx}',
-];
+const FILE_PATTERNS = ['apps/roots/app/**/*.{ts,tsx}', 'packages/**/src/**/*.{ts,tsx}'];
 
 /**
  * 제외할 파일 패턴

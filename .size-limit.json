@@ -1,7 +1,7 @@
 [
   {
-    "name": "permissive-js",
-    "path": "apps/permissive/dist/client/_astro/*.js",
+    "name": "roots-js",
+    "path": "apps/roots/dist/client/_astro/*.js",
     "limit": "500 KB"
   }
 ]

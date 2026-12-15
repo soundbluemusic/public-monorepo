@@ -36,12 +36,6 @@ import { Steps, Tabs, TabItem, Code } from '@astrojs/starlight/components';
        # → http://localhost:3003
        ```
      </TabItem>
-     <TabItem label="Permissive">
-       ```bash
-       pnpm dev:permissive
-       # → http://localhost:3004
-       ```
-     </TabItem>
      <TabItem label="Roots">
        ```bash
        pnpm dev:roots
@@ -58,7 +52,6 @@ import { Steps, Tabs, TabItem, Code } from '@astrojs/starlight/components';
 public-monorepo/
 ├── apps/                → 3 applications
 │   ├── context/         → Korean dictionary (SSR + D1)
-│   ├── permissive/      → Web dev resources (SSR)
 │   └── roots/           → Math documentation (SSR)
 ├── packages/            → 10 shared packages
 │   ├── core/            → [L0] validation, utils, types
@@ -73,7 +66,6 @@ public-monorepo/
 | Command | Description |
 |:--------|:------------|
 | `pnpm dev:context` | Run Context app |
-| `pnpm dev:permissive` | Run Permissive app |
 | `pnpm dev:roots` | Run Roots app |
 | `pnpm build` | Build all apps |
 | `pnpm lint` | Check code with Biome |
@@ -83,5 +75,5 @@ public-monorepo/
 ## Next Steps
 
 - Learn about the [Architecture](/public-monorepo/architecture/overview/)
-- Explore the [Apps](/public-monorepo/apps/permissive/)
+- Explore the [Apps](/public-monorepo/apps/roots/)
 - Read the [Contributing Guidelines](/public-monorepo/contributing/guidelines/)

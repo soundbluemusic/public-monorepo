@@ -19,7 +19,6 @@ const viewports = [
 
 const apps = [
   { name: 'context', baseUrl: 'http://localhost:3003' },
-  { name: 'permissive', baseUrl: 'http://localhost:3004' },
   { name: 'roots', baseUrl: 'http://localhost:3005' },
 ];
 
@@ -152,35 +151,6 @@ test.describe('Roots - Concept Page Visual Regression', () => {
     await page.waitForTimeout(500);
 
     await expect(page).toHaveScreenshot('roots-field.png', {
-      maxDiffPixelRatio: 0.02,
-    });
-  });
-});
-
-// Permissive 앱 전용: Library 페이지 시각적 회귀 테스트
-test.describe('Permissive - Library Page Visual Regression', () => {
-  const baseUrl = 'http://localhost:3004';
-
-  for (const viewport of viewports) {
-    test(`library page - ${viewport.name}`, async ({ page }) => {
-      await page.setViewportSize({ width: viewport.width, height: viewport.height });
-      await page.goto(`${baseUrl}/library/react`);
-      await page.waitForLoadState('networkidle');
-      await page.waitForTimeout(500);
-
-      await expect(page).toHaveScreenshot(`permissive-library-${viewport.name}.png`, {
-        maxDiffPixelRatio: 0.02,
-      });
-    });
-  }
-
-  test('web-api page - desktop', async ({ page }) => {
-    await page.setViewportSize({ width: 1280, height: 720 });
-    await page.goto(`${baseUrl}/web-api/fetch`);
-    await page.waitForLoadState('networkidle');
-    await page.waitForTimeout(500);
-
-    await expect(page).toHaveScreenshot('permissive-webapi.png', {
       maxDiffPixelRatio: 0.02,
     });
   });

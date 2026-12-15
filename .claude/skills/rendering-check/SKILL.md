@@ -28,7 +28,6 @@ description: SSR 규칙 위반 검사. 모든 앱이 SSR 모드로 동작하는�
 | App | Mode | 배포 대상 | 데이터 소스 |
 |:----|:-----|:----------|:-----------|
 | **Context** | SSR + D1 | Cloudflare Workers | Cloudflare D1 |
-| **Permissive** | SSR | Cloudflare Workers | Cloudflare D1 |
 | **Roots** | SSR | Cloudflare Workers | Cloudflare D1 |
 
 **모든 앱은 SSR + Cloudflare Workers로 배포됩니다.**
