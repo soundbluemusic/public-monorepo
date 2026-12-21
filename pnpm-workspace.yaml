@@ -50,4 +50,3 @@ overrides:
 
 patchedDependencies:
   'depcheck@1.4.7': patches/depcheck@1.4.7.patch
-  '@cloudflare/vite-plugin@1.69.1': patches/@cloudflare__vite-plugin@1.69.1.patch

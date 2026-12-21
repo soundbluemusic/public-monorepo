@@ -6,6 +6,8 @@ export default defineConfig({
   adapter: cloudflare({
     imageService: 'passthrough',
   }),
+  // 어댑터가 기본으로 켜는 SESSION KV 바인딩은 쓰지 않으므로 끈다(배포 때 빈 KV가 생기지 않게).
+  session: { driver: { entrypoint: 'unstorage/drivers/null' } },
   output: 'server',
   server: { port: 3005 },
   srcDir: './src',

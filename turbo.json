@@ -7,7 +7,7 @@
     "build": {
       "dependsOn": ["^build", "prebuild"],
       "inputs": ["$TURBO_DEFAULT$", ".env*"],
-      "outputs": ["dist/**"]
+      "outputs": ["dist/**", ".cloudflare/**"]
     },
     "typecheck": {
       "dependsOn": ["^typecheck", "^build"],

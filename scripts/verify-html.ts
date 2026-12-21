@@ -3,8 +3,8 @@
  *
  * 검사 항목:
  * 1. Astro SSR 모드 확인 (astro.config.mjs의 output: 'server')
- * 2. 서버 번들 존재 확인 (dist/server/)
- * 3. 클라이언트 자산 존재 확인 (dist/client/)
+ * 2. 서버 번들 존재 확인 (.cloudflare/output/v1/workers/default/bundle/)
+ * 3. 클라이언트 자산 존재 확인 (.cloudflare/output/v1/workers/default/assets/)
  *
  * ⚠️ SPA 금지: 이 프로젝트는 SSR만 사용합니다 (SEO 필수).
  *   - Context: SSR + D1
@@ -25,8 +25,8 @@ interface AppConfig {
 const apps: AppConfig[] = [
   {
     name: 'roots',
-    serverDir: 'apps/roots/dist/server',
-    clientDir: 'apps/roots/dist/client',
+    serverDir: 'apps/roots/.cloudflare/output/v1/workers/default/bundle',
+    clientDir: 'apps/roots/.cloudflare/output/v1/workers/default/assets',
     astroConfig: 'apps/roots/astro.config.mjs',
   },
 ];
@@ -56,7 +56,7 @@ function verifyAstroSSR(astroConfig: string): {
 
 /**
  * 서버 번들 존재 여부 확인
- * SSR 앱은 dist/server/ 디렉토리에 번들이 있어야 함
+ * SSR 앱은 .cloudflare/output/.../bundle/ 디렉토리에 번들이 있어야 함
  */
 function verifyServerBundle(serverDir: string): {
   passed: boolean;
@@ -80,7 +80,7 @@ function verifyServerBundle(serverDir: string): {
 
 /**
  * 클라이언트 자산 존재 여부 확인
- * SSR 앱도 dist/client/assets/ 디렉토리에 정적 자산이 있어야 함
+ * SSR 앱도 .cloudflare/output/.../assets/_astro 디렉토리에 정적 자산이 있어야 함
  */
 function verifyClientAssets(clientDir: string): {
   passed: boolean;

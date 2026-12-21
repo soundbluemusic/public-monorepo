@@ -9,6 +9,7 @@ packages/*/build/
 .vinxi/
 .output/
 dist/
+.cloudflare/
 
 # Generated data files (regenerated on build)
 apps/roots/public/concepts.json

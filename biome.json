@@ -58,6 +58,7 @@
       "!**/.vinxi",
       "!**/.output",
       "!**/dist",
+      "!**/.cloudflare",
       "!**/build",
       "!**/routeTree.gen.ts",
       "!**/*.min.js",

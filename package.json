@@ -45,7 +45,7 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@biomejs/biome": "^2.6.8",
-    "@cloudflare/vite-plugin": "^1.69.1",
+    "@cloudflare/vite-plugin": "^2.2.0",
     "@formkit/auto-animate": "^0.10.3",
     "@hookform/resolvers": "^7.0.23",
     "@inlang/paraglide-js": "^3.5.1",

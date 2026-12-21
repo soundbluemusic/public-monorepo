@@ -32,7 +32,7 @@ const CONFIG = {
   appName: 'Roots',
   appSubtitle: 'Roots - Math Documentation for Learners',
   outputDir: join(__dirname, '../public'),
-  buildOutputDir: join(__dirname, '../dist/client'),
+  buildOutputDir: join(__dirname, '../.cloudflare/output/v1/workers/default/assets'),
 };
 
 const STATIC_PAGES: StaticPage[] = [
