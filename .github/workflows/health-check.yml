@@ -1,9 +1,9 @@
 name: Scheduled Health Check
 
 on:
-  schedule:
-    # 매 6시간마다 실행 (UTC 0, 6, 12, 18시)
-    - cron: '0 */6 * * *'
+  # 2026-12-21 roots 사이트 운영 중단: 정기 점검을 끈다(410을 고장으로 보고 이슈를 만들기 때문). 다시 열 때 되살린다:
+  # schedule:
+  #   - cron: '0 */6 * * *'
   workflow_dispatch: # 수동 실행 허용
 
 jobs:

@@ -1,17 +1,11 @@
 name: Deploy Roots Workers
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'apps/roots/**'
-      - 'packages/**'
-      - 'data/roots/**'
-      - 'package.json'
-      - 'pnpm-lock.yaml'
-      - 'pnpm-workspace.yaml'
-      - 'scripts/smoke-worker.sh'
-      - '.github/workflows/deploy-roots.yml'
+  # 2026-12-21 roots 사이트 운영 중단: 자동 배포를 끈다. main 에 올려도 410 중단 안내(Worker roots)를 덮어쓰지 않는다.
+  # 다시 열 때 아래 push 설정을 되살린다:
+  # push:
+  #   branches: [main]
+  #   paths: ['apps/roots/**', 'packages/**', 'data/roots/**', 'package.json', 'pnpm-lock.yaml', 'pnpm-workspace.yaml', 'scripts/smoke-worker.sh', '.github/workflows/deploy-roots.yml']
   workflow_dispatch:
 
 concurrency:
