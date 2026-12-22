@@ -6,14 +6,16 @@
 # - pnpm-lock.yaml 하위 반영 안 됨 (Issue #4993)
 # - 문제 발생 시 수동 `pnpm update` 필요
 
+# 2026-12-22: 하루 1회 검사. interval 의 daily 는 평일에만 돌아서 cron 으로 적는다.
+
 version: 2
 updates:
   # npm 의존성 업데이트
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "daily"
-      time: "04:00"
+      interval: "cron"
+      cronjob: "0 4 * * *"
       timezone: "Asia/Seoul"
     open-pull-requests-limit: 5
     groups:
@@ -53,8 +55,8 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
-      time: "04:00"
+      interval: "cron"
+      cronjob: "0 4 * * *"
       timezone: "Asia/Seoul"
     open-pull-requests-limit: 3
     ignore:
