@@ -37,7 +37,7 @@
     "build-storybook": "storybook build"
   },
   "peerDependencies": {
-    "@tanstack/react-table": "^9.3.3",
+    "@tanstack/react-table": "^9.3.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -60,6 +60,6 @@
     "react-dom": "^19.3.1",
     "storybook": "^10.6.11",
     "typescript": "^7.1.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.5"
   }
 }

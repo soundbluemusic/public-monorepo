@@ -100,7 +100,7 @@
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.16",
     "turbo": "^2.11.17",
-    "vite": "^8.3.8",
+    "vite": "^8.4.5",
     "vitest": "5.1.2",
     "workbox-build": "^7.4.1",
     "zod": "^4.6.7"
@@ -113,6 +113,6 @@
     "@tanstack/react-query": "^5.108.9",
     "@tanstack/react-query-devtools": "^5.108.9",
     "@tanstack/react-router": "^1.171.0",
-    "@tanstack/react-table": "^9.3.3"
+    "@tanstack/react-table": "^9.3.4"
   }
 }
