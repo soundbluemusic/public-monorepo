@@ -46,7 +46,7 @@
     "@axe-core/playwright": "^4.14.1",
     "@biomejs/biome": "^2.6.11",
     "@cloudflare/vite-plugin": "^1.69.1",
-    "@formkit/auto-animate": "^0.10.3",
+    "@formkit/auto-animate": "^0.11.0",
     "@hookform/resolvers": "^7.0.23",
     "@inlang/paraglide-js": "^3.5.1",
     "@inlang/plugin-message-format": "^4.6.4",
