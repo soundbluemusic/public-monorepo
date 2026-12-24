@@ -37,12 +37,12 @@
     "build-storybook": "storybook build"
   },
   "peerDependencies": {
-    "@tanstack/react-table": "^9.3.1",
+    "@tanstack/react-table": "^9.3.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "dependencies": {
-    "@formkit/auto-animate": "^0.10.3",
+    "@formkit/auto-animate": "^0.11.0",
     "@soundblue/core": "workspace:*",
     "@tanstack/react-virtual": "^3.15.4",
     "class-variance-authority": "^0.7.1",
