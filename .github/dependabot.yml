@@ -19,6 +19,9 @@ updates:
       timezone: "Asia/Seoul"
     # 이미 닫은 PR 이 한도에 계속 세어지는 듯해(2026-12-24, 추정) 5 에서 올렸다.
     open-pull-requests-limit: 10
+    # apps/docs 는 pnpm 이 아니라 npm 잠금 파일을 따로 쓴다. 여기서 같이 올리면 잠금 파일이 안 바뀌어 실패한다.
+    exclude-paths:
+      - "apps/docs/**"
     groups:
       tanstack:
         patterns:
@@ -53,6 +56,26 @@ updates:
       # update-types 를 적어 버전 업데이트만 뺀다(보안 업데이트는 그대로 온다).
       - dependency-name: "@cloudflare/vite-plugin"
         update-types: ["version-update:semver-major", "version-update:semver-minor", "version-update:semver-patch"]
+    commit-message:
+      prefix: "chore(deps)"
+
+  # 문서 사이트 (npm, package-lock.json)
+  - package-ecosystem: "npm"
+    directory: "/apps/docs"
+    schedule:
+      interval: "cron"
+      cronjob: "0 4 * * *"
+      timezone: "Asia/Seoul"
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        applies-to: version-updates
+        update-types:
+          - "minor"
+          - "patch"
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     commit-message:
       prefix: "chore(deps)"
 
