@@ -17,7 +17,8 @@ updates:
       interval: "cron"
       cronjob: "0 4 * * *"
       timezone: "Asia/Seoul"
-    open-pull-requests-limit: 5
+    # 이미 닫은 PR 이 한도에 계속 세어지는 듯해(2026-12-24, 추정) 5 에서 올렸다.
+    open-pull-requests-limit: 10
     groups:
       tanstack:
         patterns:
