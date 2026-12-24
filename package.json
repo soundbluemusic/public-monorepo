@@ -93,7 +93,7 @@
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.94.0",
     "rollup-plugin-visualizer": "^7.3.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "skott": "^0.35.12",
     "syncpack": "^15.6.0",
     "tailwind-merge": "^3.7.3",
