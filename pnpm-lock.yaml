@@ -262,8 +262,8 @@ importers:
         specifier: ^1.69.1
         version: 1.69.1(patch_hash=b1e197d97f9104e2af690126ed4eddbf6ed0dc9f53ca78b5a697a2a51fa805e6)(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.16)(yaml@2.9.1))(workerd@1.20261216.1)(wrangler@4.176.0(@types/node@26.6.12)(vitest@5.1.2))
       '@formkit/auto-animate':
-        specifier: ^0.10.3
-        version: 0.10.3
+        specifier: ^0.11.0
+        version: 0.11.0
       '@hookform/resolvers':
         specifier: ^7.0.23
         version: 7.0.23(@standard-schema/spec@1.1.0)(ajv-formats@3.0.1(ajv@8.20.0))(ajv@8.20.0)(fp-ts@2.16.11)(io-ts@2.2.22(fp-ts@2.16.11))(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(valibot@1.6.0(typescript@5.9.3))(zod@4.6.7)
@@ -660,8 +660,8 @@ importers:
   packages/ui:
     dependencies:
       '@formkit/auto-animate':
-        specifier: ^0.10.3
-        version: 0.10.3
+        specifier: ^0.11.0
+        version: 0.11.0
       '@soundblue/core':
         specifier: workspace:*
         version: link:../core
@@ -1983,8 +1983,8 @@ packages:
   '@formatjs/intl-localematcher@0.6.2':
     resolution: {integrity: sha512-XOMO2Hupl0wdd172Y06h6kLpBz6Dv+J4okPLl4LPtzbr8f66WbIoy4ev98EBuZ6ZK4h5ydTN6XneT4QVpD7cdA==}
 
-  '@formkit/auto-animate@0.10.3':
-    resolution: {integrity: sha512-Ud/PlDomzpikVyDp15yeF6jvKbTrG3W5EwvoOsBGaZv3c/tPxZAOldUclf/9Ril6vB7098x40IKAhHIXTm950g==}
+  '@formkit/auto-animate@0.11.0':
+    resolution: {integrity: sha512-UgxBCHi9eh+PvDbuh+E8tLuqIjhewypZ6ueDFSu8cf3BjdGmTUcrt0AGQzKzoZ/TADlX0vS1xQftZpKx084Wpw==}
 
   '@hookform/resolvers@7.0.23':
     resolution: {integrity: sha512-TdAofDEffta6BVjZU7LPps75kYc8A89UBPSaL4dGt7DTI5/Z/R6yJn6/+cRNPvKvXd3WmUPlFxt08ozLTHm/5w==}
@@ -10417,7 +10417,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@formkit/auto-animate@0.10.3': {}
+  '@formkit/auto-animate@0.11.0': {}
 
   '@hookform/resolvers@7.0.23(@standard-schema/spec@1.1.0)(ajv-formats@3.0.1(ajv@8.20.0))(ajv@8.20.0)(fp-ts@2.16.11)(io-ts@2.2.22(fp-ts@2.16.11))(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(valibot@1.6.0(typescript@5.9.3))(zod@4.6.7)':
     dependencies:
