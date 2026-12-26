@@ -31,7 +31,7 @@
     "@soundblue/core": "workspace:*"
   },
   "peerDependencies": {
-    "@tanstack/react-router": "^1.171.0",
+    "@tanstack/react-router": "^1.172.1",
     "react": "^19.3.1"
   },
   "peerDependenciesMeta": {
