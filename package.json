@@ -61,7 +61,7 @@
     "@radix-ui/react-separator": "^1.2.5",
     "@radix-ui/react-slot": "^1.5.5",
     "@radix-ui/react-switch": "^1.4.6",
-    "@radix-ui/react-tabs": "^1.2.6",
+    "@radix-ui/react-tabs": "^1.2.8",
     "@resvg/resvg-js": "^2.6.2",
     "@rsbuild/core": "^2.3.10",
     "@tailwindcss/forms": "^0.5.11",
