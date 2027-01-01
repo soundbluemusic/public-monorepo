@@ -22,7 +22,7 @@
     "@soundblue/i18n": "workspace:*",
     "@soundblue/seo": "workspace:*",
     "@soundblue/ui": "workspace:*",
-    "astro": "7.5.3",
+    "astro": "7.5.4",
     "katex": "^0.19.4"
   },
   "devDependencies": {
