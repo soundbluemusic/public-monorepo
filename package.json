@@ -98,7 +98,7 @@
     "syncpack": "^15.6.0",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "turbo": "^2.11.17",
     "vite": "^8.4.6",
     "vitest": "5.1.2",
