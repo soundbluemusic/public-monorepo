@@ -23,7 +23,7 @@
     "@soundblue/seo": "workspace:*",
     "@soundblue/ui": "workspace:*",
     "astro": "7.5.4",
-    "katex": "^0.19.4"
+    "katex": "^0.19.6"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
