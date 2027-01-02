@@ -22,12 +22,12 @@
     "@soundblue/i18n": "workspace:*",
     "@soundblue/seo": "workspace:*",
     "@soundblue/ui": "workspace:*",
-    "astro": "7.5.4",
-    "katex": "^0.19.4"
+    "astro": "7.5.5",
+    "katex": "^0.19.6"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@cloudflare/workers-types": "^5.20261225.1",
+    "@cloudflare/workers-types": "^5.20261227.1",
     "@tailwindcss/vite": "^4.3.5",
     "@types/katex": "^0.16.8",
     "@types/node": "^26.6.12",
